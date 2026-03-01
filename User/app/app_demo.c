@@ -15,10 +15,8 @@
 
 int32_t app_demo_init(void)
 {
-   // int32_t ret = 0;
-   // int32_t ret = 0;
-   // int32_t ret = 0;
-    int32_t ret = 0000000;
+
+    int32_t ret = 0;
 
 
 #if (APP_ENABLE_LOG && !APP_ENABLE_ADC_KEY)
