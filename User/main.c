@@ -5,6 +5,9 @@
 #include "app/app_config.h"
 #include "app/log_uart.h"
 #include "app/app_demo.h"
+#if APP_ENABLE_SEG188
+#include "app/seg188_app.h"
+#endif
 
 static volatile uint32_t g_rtos_heartbeat_counter = 0U;
 static volatile uint8_t g_rtos_app_ready = 0U;
@@ -71,6 +74,13 @@ static void rtos_heartbeat_task(void *pvParameters)
 #endif
         vTaskDelay(pdMS_TO_TICKS(1000U));
     }
+}
+
+void vApplicationTickHook(void)
+{
+#if APP_ENABLE_SEG188
+    seg188_app_scan_tick();
+#endif
 }
 
 int main(void)

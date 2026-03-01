@@ -13,7 +13,7 @@
 
 /* Feature switches. */
 #ifndef APP_ENABLE_GUN_MODULE
-#define APP_ENABLE_GUN_MODULE 0U
+#define APP_ENABLE_GUN_MODULE 1U
 #endif
 
 #ifndef APP_ENABLE_ADC_KEY
@@ -26,6 +26,10 @@
 
 #ifndef APP_ENABLE_LOG
 #define APP_ENABLE_LOG APP_ENABLE_BIZ_A
+#endif
+
+#ifndef APP_ENABLE_SEG188
+#define APP_ENABLE_SEG188 APP_ENABLE_BIZ_A
 #endif
 
 /* OLED boot behavior. */

@@ -4,6 +4,8 @@
 ".\objects\main.o"
 ".\objects\adc_key.o"
 ".\objects\adc_key_app.o"
+".\objects\seg188.o"
+".\objects\seg188_app.o"
 ".\objects\app_demo.o"
 ".\objects\gun_module.o"
 ".\objects\log_uart.o"

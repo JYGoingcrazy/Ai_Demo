@@ -415,6 +415,16 @@
               <FilePath>..\User\app\adc_key_app.c</FilePath>
             </File>
             <File>
+              <FileName>seg188.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\app\seg188.c</FilePath>
+            </File>
+            <File>
+              <FileName>seg188_app.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\app\seg188_app.c</FilePath>
+            </File>
+            <File>
               <FileName>app_demo.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\User\app\app_demo.c</FilePath>

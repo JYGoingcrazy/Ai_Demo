@@ -1,7 +1,7 @@
 Dependencies for Project 'GD32F407', Target 'Target 1': (DO NOT MODIFY !)
 CompilerVersion: 6220000::V6.22::ARMCLANG
-F (..\User\gd32f4xx_it.c)(0x69A3EC7A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/gd32f4xx_it.o -MMD)
-I (..\User\gd32f4xx_it.h)(0x65A4D76D)
+F (..\User\gd32f4xx_it.c)(0x69A42D75)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/gd32f4xx_it.o -MMD)
+I (..\User\gd32f4xx_it.h)(0x69A42D79)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
 I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
 I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
@@ -37,15 +37,15 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
 I (..\User\systick.h)(0x6640C56A)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x673E67AC)
-I (..\User\FreeRTOSConfig.h)(0x69A3EC73)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x673E67AC)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x69A3FDF9)
+I (..\User\FreeRTOSConfig.h)(0x69A4384B)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x69A3FDF9)
 F (..\User\systick.c)(0x6640CCA7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/systick.o -MMD)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
 I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
@@ -82,7 +82,7 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
 I (..\User\systick.h)(0x6640C56A)
-F (..\User\main.c)(0x69A3F381)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/main.o -MMD)
+F (..\User\main.c)(0x69A43850)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/main.o -MMD)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
 I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
 I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
@@ -117,18 +117,20 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x673E67AC)
-I (..\User\FreeRTOSConfig.h)(0x69A3EC73)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x673E67AC)
-I (..\User\app\app_config.h)(0x69A3FAF6)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x69A3FDF9)
+I (..\User\FreeRTOSConfig.h)(0x69A4384B)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x69A3FDF9)
+I (..\User\app\app_config.h)(0x69A42CCB)
 I (..\User\app\log_uart.h)(0x69A3BC60)
 I (..\User\app\app_demo.h)(0x69A3C882)
+I (..\User\app\seg188_app.h)(0x69A4383C)
+I (..\User\app\seg188.h)(0x69A43765)
 F (..\User\app\adc_key.c)(0x69A3BDF3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/adc_key.o -MMD)
 I (..\User\app\adc_key.h)(0x69A3BDC7)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
@@ -203,13 +205,128 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
 I (..\User\app\log_uart.h)(0x69A3BC60)
-F (..\User\app\app_demo.c)(0x69A3F98D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/app_demo.o -MMD)
+F (..\User\app\seg188.c)(0x69A43786)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/seg188.o -MMD)
+I (..\User\app\seg188.h)(0x69A43765)
+I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
+I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\core_cmFunc.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\core_cm4_simd.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x65A4D76E)
+I (..\User\gd32f4xx_libopt.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_crc.h)(0x65A4D76E)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_ctc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dac.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dci.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exti.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fwdgt.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_syscfg.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_i2c.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_iref.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rtc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_sdio.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_spi.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_trng.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_usart.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
+F (..\User\app\seg188_app.c)(0x69A43872)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/seg188_app.o -MMD)
+I (..\User\app\seg188_app.h)(0x69A4383C)
+I (..\User\app\seg188.h)(0x69A43765)
+I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
+I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\core_cmFunc.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\core_cm4_simd.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x65A4D76E)
+I (..\User\gd32f4xx_libopt.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_crc.h)(0x65A4D76E)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_ctc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dac.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dci.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exti.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fwdgt.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_syscfg.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_i2c.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_iref.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rtc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_sdio.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_spi.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_trng.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_usart.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
+I (..\User\FreeRTOSConfig.h)(0x69A4384B)
+I (..\User\app\log_uart.h)(0x69A3BC60)
+F (..\User\app\app_demo.c)(0x69A3FDF9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/app_demo.o -MMD)
 I (..\User\app\app_demo.h)(0x69A3C882)
-I (..\User\app\app_config.h)(0x69A3FAF6)
-I (..\User\app\gun_module.h)(0x69A3F92B)
-F (..\User\app\gun_module.c)(0x69A3F95C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/gun_module.o -MMD)
-I (..\User\app\gun_module.h)(0x69A3F92B)
-I (..\User\app\app_config.h)(0x69A3FAF6)
+I (..\User\app\app_config.h)(0x69A42CCB)
+I (..\User\app\gun_module.h)(0x69A40B66)
+F (..\User\app\gun_module.c)(0x69A42CD2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/gun_module.o -MMD)
+I (..\User\app\gun_module.h)(0x69A40B66)
+I (..\User\app\app_config.h)(0x69A42CCB)
+I (..\User\app\adc_key_app.h)(0x69A3BF22)
+I (..\User\app\adc_key.h)(0x69A3BDC7)
+I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
+I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\core_cmFunc.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\core_cm4_simd.h)(0x65A4D76E)
+I (..\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x65A4D76E)
+I (..\User\gd32f4xx_libopt.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_crc.h)(0x65A4D76E)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_ctc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dac.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dci.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exti.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fwdgt.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_syscfg.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_i2c.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_iref.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rtc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_sdio.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_spi.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_trng.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_usart.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
+I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
+I (..\User\app\oled_i2c.h)(0x69A3FDF9)
+I (..\User\app\seg188_app.h)(0x69A4383C)
+I (..\User\app\seg188.h)(0x69A43765)
+I (..\User\app\log_uart.h)(0x69A3BC60)
 F (..\User\app\log_uart.c)(0x69A3BC6C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/log_uart.o -MMD)
 I (..\User\app\log_uart.h)(0x69A3BC60)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
@@ -246,8 +363,8 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
-F (..\User\app\oled_i2c.c)(0x69A3F6EE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/oled_i2c.o -MMD)
-I (..\User\app\oled_i2c.h)(0x69A3F65E)
+F (..\User\app\oled_i2c.c)(0x69A3FDF9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/oled_i2c.o -MMD)
+I (..\User\app\oled_i2c.h)(0x69A3FDF9)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
 I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
 I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
@@ -633,9 +750,9 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
-F (..\FreeRTOSv202411.00\FreeRTOS\Source\tasks.c)(0x673E67AC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/tasks.o -MMD)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x673E67AC)
-I (..\User\FreeRTOSConfig.h)(0x69A3EC73)
+F (..\FreeRTOSv202411.00\FreeRTOS\Source\tasks.c)(0x69A3FDF9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/tasks.o -MMD)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x69A3FDF9)
+I (..\User\FreeRTOSConfig.h)(0x69A4384B)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
 I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
 I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
@@ -670,18 +787,18 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\timers.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\stack_macros.h)(0x673E67AC)
-F (..\FreeRTOSv202411.00\FreeRTOS\Source\queue.c)(0x673E67AC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/queue.o -MMD)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x673E67AC)
-I (..\User\FreeRTOSConfig.h)(0x69A3EC73)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\timers.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\stack_macros.h)(0x69A3FDF9)
+F (..\FreeRTOSv202411.00\FreeRTOS\Source\queue.c)(0x69A3FDF9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/queue.o -MMD)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x69A3FDF9)
+I (..\User\FreeRTOSConfig.h)(0x69A4384B)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
 I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
 I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
@@ -716,17 +833,17 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\queue.h)(0x673E67AC)
-F (..\FreeRTOSv202411.00\FreeRTOS\Source\list.c)(0x673E67AC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/list.o -MMD)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x673E67AC)
-I (..\User\FreeRTOSConfig.h)(0x69A3EC73)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\queue.h)(0x69A3FDF9)
+F (..\FreeRTOSv202411.00\FreeRTOS\Source\list.c)(0x69A3FDF9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/list.o -MMD)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x69A3FDF9)
+I (..\User\FreeRTOSConfig.h)(0x69A4384B)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
 I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
 I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
@@ -761,15 +878,15 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x673E67AC)
-F (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\port.c)(0x673E67AC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/port.o -MMD)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x673E67AC)
-I (..\User\FreeRTOSConfig.h)(0x69A3EC73)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x69A3FDF9)
+F (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\port.c)(0x69A3FDF9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/port.o -MMD)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x69A3FDF9)
+I (..\User\FreeRTOSConfig.h)(0x69A4384B)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
 I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
 I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
@@ -804,16 +921,16 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x673E67AC)
-F (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\MemMang\heap_4.c)(0x673E67AC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/heap_4.o -MMD)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x673E67AC)
-I (..\User\FreeRTOSConfig.h)(0x69A3EC73)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x69A3FDF9)
+F (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\MemMang\heap_4.c)(0x69A3FDF9)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../User -I ../User/app -I ../Firmware/CMSIS/GD/GD32F4xx/Include -I ../Firmware/GD32F4xx_standard_peripheral/Include -I ../Firmware/CMSIS -I ../FreeRTOSv202411.00/FreeRTOS/Source/include -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ../FreeRTOSv202411.00/FreeRTOS/Source/portable/MemMang-ID:/Keil_32/Packs/GigaDevice/GD32F4xx_DFP/3.0.3/Device/F4XX/Include-D__UVISION_VERSION="540" -DGD32F407 -DUSE_STDPERIPH_DRIVER -DGD32F407-o ./objects/heap_4.o -MMD)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h)(0x69A3FDF9)
+I (..\User\FreeRTOSConfig.h)(0x69A4384B)
 I (..\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6640CD4B)
 I (..\Firmware\CMSIS\core_cm4.h)(0x65A4D76E)
 I (..\Firmware\CMSIS\core_cmInstr.h)(0x65A4D76E)
@@ -848,11 +965,11 @@ I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_wwdgt.h)(0x65A4D76D
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h)(0x65A4D76D)
 I (..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h)(0x65A4D76D)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x673E67AC)
-I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x673E67AC)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h)(0x69A3FDF9)
+I (..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h)(0x69A3FDF9)
 F (..\Doc\readme.txt)(0x00000000)()

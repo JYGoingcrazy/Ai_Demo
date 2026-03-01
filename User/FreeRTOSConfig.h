@@ -38,7 +38,7 @@ extern uint32_t SystemCoreClock;
 
 /* Hooks and debug behavior. */
 #define configUSE_IDLE_HOOK                        0
-#define configUSE_TICK_HOOK                        0
+#define configUSE_TICK_HOOK                        1
 #define configUSE_MALLOC_FAILED_HOOK               0
 #define configCHECK_FOR_STACK_OVERFLOW             0
 
