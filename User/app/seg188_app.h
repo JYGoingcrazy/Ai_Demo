@@ -68,4 +68,7 @@ void seg188_app_update(uint32_t elapsed_ms, uint8_t mode, uint8_t intensity, uin
 const seg188_app_status_t *seg188_app_get_status(void);
 void seg188_app_scan_tick(void);
 
+/* Release all seg188 pins to input before driving a shared line (e.g. WS2812). */
+void seg188_app_release(void);
+
 #endif /* SEG188_APP_H */

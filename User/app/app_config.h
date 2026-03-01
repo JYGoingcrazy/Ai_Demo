@@ -44,7 +44,7 @@
 #define APP_ENABLE_XL7219 APP_ENABLE_BIZ_A
 #endif
 
-/* WS2812 data pin is PA7 in current hardware design. */
+/* If enabled, run a WS2812 reset pulse on boot using ws2812_app pin config. */
 #ifndef APP_WS2812_DATA_HOLD_LOW
 #define APP_WS2812_DATA_HOLD_LOW 0U
 #endif

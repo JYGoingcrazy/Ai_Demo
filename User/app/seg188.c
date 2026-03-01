@@ -196,6 +196,14 @@ uint32_t seg188_get_state(void)
     return s_seg188.state;
 }
 
+void seg188_release(void)
+{
+    if(0U == s_seg188.inited) {
+        return;
+    }
+    seg188_set_input_all();
+}
+
 void seg188_scan_step(void)
 {
     uint8_t source_pin_idx;

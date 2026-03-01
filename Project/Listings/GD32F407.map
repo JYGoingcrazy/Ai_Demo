@@ -261,6 +261,9 @@ Section Cross References
     seg188.o(.ARM.exidx.text.seg188_set_state) refers to seg188.o(.text.seg188_set_state) for [Anonymous Symbol]
     seg188.o(.text.seg188_get_state) refers to seg188.o(.bss.s_seg188) for s_seg188
     seg188.o(.ARM.exidx.text.seg188_get_state) refers to seg188.o(.text.seg188_get_state) for [Anonymous Symbol]
+    seg188.o(.text.seg188_release) refers to seg188.o(.bss.s_seg188) for s_seg188
+    seg188.o(.text.seg188_release) refers to gd32f4xx_gpio.o(.text.gpio_mode_set) for gpio_mode_set
+    seg188.o(.ARM.exidx.text.seg188_release) refers to seg188.o(.text.seg188_release) for [Anonymous Symbol]
     seg188.o(.text.seg188_scan_step) refers to seg188.o(.bss.s_seg188) for s_seg188
     seg188.o(.text.seg188_scan_step) refers to gd32f4xx_gpio.o(.text.gpio_mode_set) for gpio_mode_set
     seg188.o(.text.seg188_scan_step) refers to gd32f4xx_gpio.o(.text.gpio_bit_set) for gpio_bit_set
@@ -286,6 +289,8 @@ Section Cross References
     seg188_app.o(.ARM.exidx.text.seg188_app_scan_tick) refers to seg188_app.o(.text.seg188_app_scan_tick) for [Anonymous Symbol]
     seg188_app.o(.text.seg188_app_get_status) refers to seg188_app.o(.data.g_seg188_app_status) for g_seg188_app_status
     seg188_app.o(.ARM.exidx.text.seg188_app_get_status) refers to seg188_app.o(.text.seg188_app_get_status) for [Anonymous Symbol]
+    seg188_app.o(.text.seg188_app_release) refers to seg188.o(.text.seg188_release) for seg188_release
+    seg188_app.o(.ARM.exidx.text.seg188_app_release) refers to seg188_app.o(.text.seg188_app_release) for [Anonymous Symbol]
     app_demo.o(.text.app_demo_init) refers to gun_module.o(.text.gun_module_init) for gun_module_init
     app_demo.o(.ARM.exidx.text.app_demo_init) refers to app_demo.o(.text.app_demo_init) for [Anonymous Symbol]
     app_demo.o(.text.app_demo_task) refers to gun_module.o(.text.gun_module_task) for gun_module_task
@@ -337,6 +342,7 @@ Section Cross References
     gun_module.o(.text.gun_module_task) refers to gun_module.o(.text.gun_module_log_snapshot) for gun_module_log_snapshot
     gun_module.o(.text.gun_module_task) refers to seg188_app.o(.text.seg188_app_update) for seg188_app_update
     gun_module.o(.text.gun_module_task) refers to xl7219_app.o(.text.xl7219_app_task) for xl7219_app_task
+    gun_module.o(.text.gun_module_task) refers to seg188_app.o(.text.seg188_app_release) for seg188_app_release
     gun_module.o(.text.gun_module_task) refers to ws2812_app.o(.text.ws2812_app_task) for ws2812_app_task
     gun_module.o(.text.gun_module_task) refers to gun_module.o(.text.gun_module_oled_refresh) for gun_module_oled_refresh
     gun_module.o(.ARM.exidx.text.gun_module_task) refers to gun_module.o(.text.gun_module_task) for [Anonymous Symbol]
@@ -416,11 +422,8 @@ Section Cross References
     ws2812.o(.ARM.exidx.text.ws2812_clear) refers to ws2812.o(.text.ws2812_clear) for [Anonymous Symbol]
     ws2812.o(.text.ws2812_write) refers to ws2812.o(.bss.s_ws2812) for s_ws2812
     ws2812.o(.text.ws2812_write) refers to port.o(.text.vPortEnterCritical) for vPortEnterCritical
-    ws2812.o(.text.ws2812_write) refers to ws2812.o(.text.ws2812_send_byte) for ws2812_send_byte
     ws2812.o(.text.ws2812_write) refers to port.o(.text.vPortExitCritical) for vPortExitCritical
     ws2812.o(.ARM.exidx.text.ws2812_write) refers to ws2812.o(.text.ws2812_write) for [Anonymous Symbol]
-    ws2812.o(.text.ws2812_send_byte) refers to ws2812.o(.bss.s_ws2812) for s_ws2812
-    ws2812.o(.ARM.exidx.text.ws2812_send_byte) refers to ws2812.o(.text.ws2812_send_byte) for [Anonymous Symbol]
     ws2812.o(.text.ws2812_is_inited) refers to ws2812.o(.bss.s_ws2812) for s_ws2812
     ws2812.o(.ARM.exidx.text.ws2812_is_inited) refers to ws2812.o(.text.ws2812_is_inited) for [Anonymous Symbol]
     ws2812_app.o(.text.ws2812_app_init) refers to ws2812_app.o(.rodata.s_ws2812_config) for s_ws2812_config
@@ -428,17 +431,23 @@ Section Cross References
     ws2812_app.o(.text.ws2812_app_init) refers to ws2812_app.o(.bss.s_frame) for s_frame
     ws2812_app.o(.text.ws2812_app_init) refers to log_uart.o(.text.log_uart_write_str) for log_uart_write_str
     ws2812_app.o(.text.ws2812_app_init) refers to log_uart.o(.text.log_uart_write_u32) for log_uart_write_u32
+    ws2812_app.o(.text.ws2812_app_init) refers to ws2812_app.o(.bss.s_run_elapsed_ms) for s_run_elapsed_ms
+    ws2812_app.o(.text.ws2812_app_init) refers to ws2812_app.o(.bss.s_run_pos) for s_run_pos
     ws2812_app.o(.text.ws2812_app_init) refers to ws2812.o(.text.ws2812_write) for ws2812_write
     ws2812_app.o(.ARM.exidx.text.ws2812_app_init) refers to ws2812_app.o(.text.ws2812_app_init) for [Anonymous Symbol]
-    ws2812_app.o(.text.ws2812_app_set_all) refers to ws2812_app.o(.bss.s_frame) for s_frame
-    ws2812_app.o(.text.ws2812_app_set_all) refers to ws2812.o(.text.ws2812_write) for ws2812_write
-    ws2812_app.o(.ARM.exidx.text.ws2812_app_set_all) refers to ws2812_app.o(.text.ws2812_app_set_all) for [Anonymous Symbol]
-    ws2812_app.o(.ARM.exidx.text.ws2812_app_task) refers to ws2812_app.o(.text.ws2812_app_task) for [Anonymous Symbol]
-    ws2812_app.o(.text.ws2812_app_set_led) refers to ws2812_app.o(.bss.s_frame) for s_frame
-    ws2812_app.o(.ARM.exidx.text.ws2812_app_set_led) refers to ws2812_app.o(.text.ws2812_app_set_led) for [Anonymous Symbol]
     ws2812_app.o(.text.ws2812_app_show) refers to ws2812_app.o(.bss.s_frame) for s_frame
     ws2812_app.o(.text.ws2812_app_show) refers to ws2812.o(.text.ws2812_write) for ws2812_write
     ws2812_app.o(.ARM.exidx.text.ws2812_app_show) refers to ws2812_app.o(.text.ws2812_app_show) for [Anonymous Symbol]
+    ws2812_app.o(.text.ws2812_app_task) refers to ws2812_app.o(.bss.s_run_elapsed_ms) for s_run_elapsed_ms
+    ws2812_app.o(.text.ws2812_app_task) refers to ws2812_app.o(.bss.s_run_pos) for s_run_pos
+    ws2812_app.o(.text.ws2812_app_task) refers to ws2812_app.o(.bss.s_frame) for s_frame
+    ws2812_app.o(.text.ws2812_app_task) refers to ws2812.o(.text.ws2812_write) for ws2812_write
+    ws2812_app.o(.ARM.exidx.text.ws2812_app_task) refers to ws2812_app.o(.text.ws2812_app_task) for [Anonymous Symbol]
+    ws2812_app.o(.text.ws2812_app_set_all) refers to ws2812_app.o(.bss.s_frame) for s_frame
+    ws2812_app.o(.text.ws2812_app_set_all) refers to ws2812.o(.text.ws2812_write) for ws2812_write
+    ws2812_app.o(.ARM.exidx.text.ws2812_app_set_all) refers to ws2812_app.o(.text.ws2812_app_set_all) for [Anonymous Symbol]
+    ws2812_app.o(.text.ws2812_app_set_led) refers to ws2812_app.o(.bss.s_frame) for s_frame
+    ws2812_app.o(.ARM.exidx.text.ws2812_app_set_led) refers to ws2812_app.o(.text.ws2812_app_set_led) for [Anonymous Symbol]
     startup_gd32f407_427.o(RESET) refers to startup_gd32f407_427.o(STACK) for __initial_sp
     startup_gd32f407_427.o(RESET) refers to startup_gd32f407_427.o(.text) for Reset_Handler
     startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.NMI_Handler) for NMI_Handler
@@ -1513,6 +1522,7 @@ Removing Unused input sections from the image.
     Removing seg188.o(.ARM.exidx.text.seg188_is_inited), (8 bytes).
     Removing seg188.o(.ARM.exidx.text.seg188_set_state), (8 bytes).
     Removing seg188.o(.ARM.exidx.text.seg188_get_state), (8 bytes).
+    Removing seg188.o(.ARM.exidx.text.seg188_release), (8 bytes).
     Removing seg188.o(.ARM.exidx.text.seg188_scan_step), (8 bytes).
     Removing seg188_app.o(.text), (0 bytes).
     Removing seg188_app.o(.ARM.exidx.text.seg188_app_init), (8 bytes).
@@ -1522,6 +1532,7 @@ Removing Unused input sections from the image.
     Removing seg188_app.o(.ARM.exidx.text.seg188_app_scan_tick), (8 bytes).
     Removing seg188_app.o(.text.seg188_app_get_status), (10 bytes).
     Removing seg188_app.o(.ARM.exidx.text.seg188_app_get_status), (8 bytes).
+    Removing seg188_app.o(.ARM.exidx.text.seg188_app_release), (8 bytes).
     Removing app_demo.o(.text), (0 bytes).
     Removing app_demo.o(.ARM.exidx.text.app_demo_init), (8 bytes).
     Removing app_demo.o(.ARM.exidx.text.app_demo_task), (8 bytes).
@@ -1552,18 +1563,17 @@ Removing Unused input sections from the image.
     Removing ws2812.o(.ARM.exidx.text.ws2812_init), (8 bytes).
     Removing ws2812.o(.ARM.exidx.text.ws2812_clear), (8 bytes).
     Removing ws2812.o(.ARM.exidx.text.ws2812_write), (8 bytes).
-    Removing ws2812.o(.ARM.exidx.text.ws2812_send_byte), (8 bytes).
     Removing ws2812.o(.text.ws2812_is_inited), (12 bytes).
     Removing ws2812.o(.ARM.exidx.text.ws2812_is_inited), (8 bytes).
     Removing ws2812_app.o(.text), (0 bytes).
     Removing ws2812_app.o(.ARM.exidx.text.ws2812_app_init), (8 bytes).
-    Removing ws2812_app.o(.text.ws2812_app_set_all), (52 bytes).
-    Removing ws2812_app.o(.ARM.exidx.text.ws2812_app_set_all), (8 bytes).
-    Removing ws2812_app.o(.ARM.exidx.text.ws2812_app_task), (8 bytes).
-    Removing ws2812_app.o(.text.ws2812_app_set_led), (44 bytes).
-    Removing ws2812_app.o(.ARM.exidx.text.ws2812_app_set_led), (8 bytes).
     Removing ws2812_app.o(.text.ws2812_app_show), (14 bytes).
     Removing ws2812_app.o(.ARM.exidx.text.ws2812_app_show), (8 bytes).
+    Removing ws2812_app.o(.ARM.exidx.text.ws2812_app_task), (8 bytes).
+    Removing ws2812_app.o(.text.ws2812_app_set_all), (52 bytes).
+    Removing ws2812_app.o(.ARM.exidx.text.ws2812_app_set_all), (8 bytes).
+    Removing ws2812_app.o(.text.ws2812_app_set_led), (44 bytes).
+    Removing ws2812_app.o(.ARM.exidx.text.ws2812_app_set_led), (8 bytes).
     Removing startup_gd32f407_427.o(HEAP), (1024 bytes).
     Removing system_gd32f4xx.o(.text), (0 bytes).
     Removing system_gd32f4xx.o(.ARM.exidx.text.SystemInit), (8 bytes).
@@ -2455,7 +2465,7 @@ Removing Unused input sections from the image.
     Removing heap_4.o(.text.vPortHeapResetState), (54 bytes).
     Removing heap_4.o(.ARM.exidx.text.vPortHeapResetState), (8 bytes).
 
-1063 unused section(s) (total 30398 bytes) removed from the image.
+1064 unused section(s) (total 30406 bytes) removed from the image.
 
 ==============================================================================
 
@@ -2586,154 +2596,154 @@ Image Symbol Table
     gun_module_oled_refresh                  0x08000df9   Thumb Code   780  gun_module.o(.text.gun_module_oled_refresh)
     [Anonymous Symbol]                       0x08000df8   Section        0  gun_module.o(.text.gun_module_oled_refresh)
     [Anonymous Symbol]                       0x08001104   Section        0  gun_module.o(.text.gun_module_task)
-    [Anonymous Symbol]                       0x0800123c   Section        0  gd32f4xx_i2c.o(.text.i2c_ack_config)
-    [Anonymous Symbol]                       0x08001248   Section        0  gd32f4xx_i2c.o(.text.i2c_clock_config)
-    [Anonymous Symbol]                       0x08001320   Section        0  gd32f4xx_i2c.o(.text.i2c_data_transmit)
-    [Anonymous Symbol]                       0x08001324   Section        0  gd32f4xx_i2c.o(.text.i2c_deinit)
-    [Anonymous Symbol]                       0x0800136c   Section        0  gd32f4xx_i2c.o(.text.i2c_enable)
-    [Anonymous Symbol]                       0x08001378   Section        0  gd32f4xx_i2c.o(.text.i2c_flag_clear)
-    [Anonymous Symbol]                       0x080013a0   Section        0  gd32f4xx_i2c.o(.text.i2c_flag_get)
-    [Anonymous Symbol]                       0x080013b0   Section        0  gd32f4xx_i2c.o(.text.i2c_master_addressing)
-    [Anonymous Symbol]                       0x080013c0   Section        0  gd32f4xx_i2c.o(.text.i2c_mode_addr_config)
-    [Anonymous Symbol]                       0x080013dc   Section        0  gd32f4xx_i2c.o(.text.i2c_start_on_bus)
-    [Anonymous Symbol]                       0x080013e8   Section        0  gd32f4xx_i2c.o(.text.i2c_stop_on_bus)
-    [Anonymous Symbol]                       0x080013f4   Section        0  log_uart.o(.text.log_uart_init)
-    [Anonymous Symbol]                       0x08001488   Section        0  log_uart.o(.text.log_uart_write_char)
-    [Anonymous Symbol]                       0x080014c0   Section        0  log_uart.o(.text.log_uart_write_line)
-    [Anonymous Symbol]                       0x080014d4   Section        0  log_uart.o(.text.log_uart_write_str)
-    [Anonymous Symbol]                       0x08001550   Section        0  log_uart.o(.text.log_uart_write_u32)
-    [Anonymous Symbol]                       0x080015f8   Section        0  main.o(.text.main)
-    [Anonymous Symbol]                       0x080016fc   Section        0  gd32f4xx_misc.o(.text.nvic_priority_group_set)
-    [Anonymous Symbol]                       0x08001710   Section        0  oled_i2c.o(.text.oled_i2c_clear)
-    [Anonymous Symbol]                       0x08001718   Section        0  oled_i2c.o(.text.oled_i2c_draw_text_line)
-    oled_i2c_font5x7_get.glyph_dash          0x08001858   Number         0  oled_i2c.o(.text.oled_i2c_draw_text_line)
-    oled_i2c_font5x7_get.glyph_colon         0x08001860   Number         0  oled_i2c.o(.text.oled_i2c_draw_text_line)
-    oled_i2c_font5x7_get.glyph_question      0x08001868   Number         0  oled_i2c.o(.text.oled_i2c_draw_text_line)
-    [Anonymous Symbol]                       0x08001870   Section        0  oled_i2c.o(.text.oled_i2c_fill)
-    [Anonymous Symbol]                       0x080018e0   Section        0  oled_i2c.o(.text.oled_i2c_init)
-    oled_i2c_init.init_cmds                  0x08001990   Number         0  oled_i2c.o(.text.oled_i2c_init)
-    oled_i2c_wait_flag                       0x080019ad   Thumb Code   164  oled_i2c.o(.text.oled_i2c_wait_flag)
-    [Anonymous Symbol]                       0x080019ac   Section        0  oled_i2c.o(.text.oled_i2c_wait_flag)
-    oled_i2c_write                           0x08001a51   Thumb Code   186  oled_i2c.o(.text.oled_i2c_write)
-    [Anonymous Symbol]                       0x08001a50   Section        0  oled_i2c.o(.text.oled_i2c_write)
-    prvIdleTask                              0x08001b0d   Thumb Code   118  tasks.o(.text.prvIdleTask)
-    [Anonymous Symbol]                       0x08001b0c   Section        0  tasks.o(.text.prvIdleTask)
-    prvPortStartFirstTask                    0x08001b85   Thumb Code    40  port.o(.text.prvPortStartFirstTask)
-    [Anonymous Symbol]                       0x08001b84   Section        0  port.o(.text.prvPortStartFirstTask)
-    prvTaskExitError                         0x08001bad   Thumb Code    50  port.o(.text.prvTaskExitError)
-    [Anonymous Symbol]                       0x08001bac   Section        0  port.o(.text.prvTaskExitError)
-    [Anonymous Symbol]                       0x08001be0   Section        0  heap_4.o(.text.pvPortMalloc)
-    [Anonymous Symbol]                       0x08001dd0   Section        0  port.o(.text.pxPortInitialiseStack)
-    [Anonymous Symbol]                       0x08001df4   Section        0  gd32f4xx_rcu.o(.text.rcu_clock_freq_get)
-    [Anonymous Symbol]                       0x08001eb0   Section        0  gd32f4xx_rcu.o(.text.rcu_periph_clock_enable)
-    [Anonymous Symbol]                       0x08001ed0   Section        0  gd32f4xx_rcu.o(.text.rcu_periph_reset_disable)
-    [Anonymous Symbol]                       0x08001ef0   Section        0  gd32f4xx_rcu.o(.text.rcu_periph_reset_enable)
-    rtos_heartbeat_task                      0x08001f11   Thumb Code    24  main.o(.text.rtos_heartbeat_task)
-    [Anonymous Symbol]                       0x08001f10   Section        0  main.o(.text.rtos_heartbeat_task)
-    [Anonymous Symbol]                       0x08001f28   Section        0  seg188_app.o(.text.seg188_app_init)
-    [Anonymous Symbol]                       0x08001fbc   Section        0  seg188_app.o(.text.seg188_app_scan_tick)
-    [Anonymous Symbol]                       0x08001fc0   Section        0  seg188_app.o(.text.seg188_app_update)
-    [Anonymous Symbol]                       0x08001fec   Section        0  seg188.o(.text.seg188_get_state)
-    [Anonymous Symbol]                       0x08001ff8   Section        0  seg188.o(.text.seg188_init)
-    [Anonymous Symbol]                       0x080020bc   Section        0  seg188.o(.text.seg188_scan_step)
-    s_phase_map_len                          0x08002170   Number         0  seg188.o(.text.seg188_scan_step)
-    [Anonymous Symbol]                       0x08002178   Section        0  seg188.o(.text.seg188_set_state)
-    [Anonymous Symbol]                       0x0800218c   Section        0  gd32f4xx_spi.o(.text.spi_enable)
-    [Anonymous Symbol]                       0x08002198   Section        0  gd32f4xx_spi.o(.text.spi_i2s_data_transmit)
-    [Anonymous Symbol]                       0x0800219c   Section        0  gd32f4xx_spi.o(.text.spi_i2s_deinit)
-    [Anonymous Symbol]                       0x08002228   Section        0  gd32f4xx_spi.o(.text.spi_i2s_flag_get)
-    [Anonymous Symbol]                       0x08002234   Section        0  gd32f4xx_spi.o(.text.spi_init)
-    [Anonymous Symbol]                       0x08002268   Section        0  gd32f4xx_spi.o(.text.spi_struct_para_init)
-    [Anonymous Symbol]                       0x0800227c   Section        0  gd32f4xx_usart.o(.text.usart_baudrate_set)
-    [Anonymous Symbol]                       0x0800233c   Section        0  gd32f4xx_usart.o(.text.usart_data_transmit)
-    [Anonymous Symbol]                       0x08002344   Section        0  gd32f4xx_usart.o(.text.usart_deinit)
-    [Anonymous Symbol]                       0x0800240c   Section        0  gd32f4xx_usart.o(.text.usart_enable)
-    [Anonymous Symbol]                       0x08002418   Section        0  gd32f4xx_usart.o(.text.usart_flag_get)
-    [Anonymous Symbol]                       0x08002428   Section        0  gd32f4xx_usart.o(.text.usart_parity_config)
-    [Anonymous Symbol]                       0x08002438   Section        0  gd32f4xx_usart.o(.text.usart_receive_config)
-    [Anonymous Symbol]                       0x08002444   Section        0  gd32f4xx_usart.o(.text.usart_stop_bit_set)
-    [Anonymous Symbol]                       0x08002454   Section        0  gd32f4xx_usart.o(.text.usart_transmit_config)
-    [Anonymous Symbol]                       0x08002460   Section        0  gd32f4xx_usart.o(.text.usart_word_length_set)
-    [Anonymous Symbol]                       0x08002470   Section        0  list.o(.text.uxListRemove)
-    [Anonymous Symbol]                       0x08002494   Section        0  main.o(.text.vApplicationTickHook)
-    [Anonymous Symbol]                       0x08002498   Section        0  list.o(.text.vListInitialise)
-    [Anonymous Symbol]                       0x080024b0   Section        0  list.o(.text.vListInitialiseItem)
-    [Anonymous Symbol]                       0x080024b8   Section        0  list.o(.text.vListInsert)
-    [Anonymous Symbol]                       0x080024f4   Section        0  list.o(.text.vListInsertEnd)
-    vPortEnableVFP                           0x08002511   Thumb Code    20  port.o(.text.vPortEnableVFP)
-    [Anonymous Symbol]                       0x08002510   Section        0  port.o(.text.vPortEnableVFP)
-    [Anonymous Symbol]                       0x08002524   Section        0  port.o(.text.vPortEnterCritical)
-    [Anonymous Symbol]                       0x0800256c   Section        0  port.o(.text.vPortExitCritical)
-    [Anonymous Symbol]                       0x0800259c   Section        0  heap_4.o(.text.vPortFree)
-    [Anonymous Symbol]                       0x080026c0   Section        0  port.o(.text.vPortSVCHandler)
-    pxCurrentTCBConst2                       0x080026e0   Number         0  port.o(.text.vPortSVCHandler)
-    [Anonymous Symbol]                       0x080026e4   Section        0  port.o(.text.vPortSetupTimerInterrupt)
-    [Anonymous Symbol]                       0x08002718   Section        0  tasks.o(.text.vTaskDelay)
-    [Anonymous Symbol]                       0x080027e8   Section        0  tasks.o(.text.vTaskStartScheduler)
-    [Anonymous Symbol]                       0x08002880   Section        0  tasks.o(.text.vTaskSuspend)
-    [Anonymous Symbol]                       0x08002a14   Section        0  tasks.o(.text.vTaskSuspendAll)
-    __tagsym$$used.0                         0x08002a24   Number         0  tasks.o(.text.vTaskSwitchContext)
-    [Anonymous Symbol]                       0x08002a24   Section        0  tasks.o(.text.vTaskSwitchContext)
-    [Anonymous Symbol]                       0x08002aac   Section        0  ws2812_app.o(.text.ws2812_app_init)
-    [Anonymous Symbol]                       0x08002b30   Section        0  ws2812_app.o(.text.ws2812_app_task)
-    [Anonymous Symbol]                       0x08002b34   Section        0  ws2812.o(.text.ws2812_clear)
-    [Anonymous Symbol]                       0x08002bf4   Section        0  ws2812.o(.text.ws2812_init)
-    ws2812_send_byte                         0x08002c65   Thumb Code   168  ws2812.o(.text.ws2812_send_byte)
-    [Anonymous Symbol]                       0x08002c64   Section        0  ws2812.o(.text.ws2812_send_byte)
-    [Anonymous Symbol]                       0x08002d0c   Section        0  ws2812.o(.text.ws2812_write)
-    [Anonymous Symbol]                       0x08002dd0   Section        0  port.o(.text.xPortPendSVHandler)
-    pxCurrentTCBConst                        0x08002e30   Number         0  port.o(.text.xPortPendSVHandler)
-    [Anonymous Symbol]                       0x08002e34   Section        0  port.o(.text.xPortStartScheduler)
-    [Anonymous Symbol]                       0x08002f94   Section        0  port.o(.text.xPortSysTickHandler)
-    [Anonymous Symbol]                       0x08002fc4   Section        0  tasks.o(.text.xTaskCreate)
-    [Anonymous Symbol]                       0x080031b4   Section        0  tasks.o(.text.xTaskDelayUntil)
-    [Anonymous Symbol]                       0x080032e8   Section        0  tasks.o(.text.xTaskGetSchedulerState)
-    [Anonymous Symbol]                       0x08003310   Section        0  tasks.o(.text.xTaskGetTickCount)
-    [Anonymous Symbol]                       0x0800331c   Section        0  tasks.o(.text.xTaskIncrementTick)
-    [Anonymous Symbol]                       0x080034f4   Section        0  tasks.o(.text.xTaskResumeAll)
-    [Anonymous Symbol]                       0x08003678   Section        0  xl7219_app.o(.text.xl7219_app_init)
-    [Anonymous Symbol]                       0x08003734   Section        0  xl7219_app.o(.text.xl7219_app_task)
-    [Anonymous Symbol]                       0x08003738   Section        0  xl7219.o(.text.xl7219_init)
-    [Anonymous Symbol]                       0x08003894   Section        0  xl7219.o(.text.xl7219_set_display_test)
-    [Anonymous Symbol]                       0x080038a4   Section        0  xl7219.o(.text.xl7219_set_intensity)
-    [Anonymous Symbol]                       0x080038b0   Section        0  xl7219.o(.text.xl7219_write_register)
-    i.__scatterload_copy                     0x08003958   Section       14  handlers.o(i.__scatterload_copy)
-    i.__scatterload_null                     0x08003966   Section        2  handlers.o(i.__scatterload_null)
-    i.__scatterload_zeroinit                 0x08003968   Section       14  handlers.o(i.__scatterload_zeroinit)
-    .Lswitch.table.gun_module_log_snapshot   0x08003978   Data          12  gun_module.o(.rodata..Lswitch.table.gun_module_log_snapshot)
-    .L__const.rcu_clock_freq_get.apb2_exp    0x08003984   Data           8  gd32f4xx_rcu.o(.rodata.cst8)
-    oled_i2c_font5x7_get.glyph_digit         0x0800398c   Data          50  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_digit)
-    [Anonymous Symbol]                       0x0800398c   Section        0  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_digit)
-    oled_i2c_font5x7_get.glyph_space         0x080039be   Data           5  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_space)
-    [Anonymous Symbol]                       0x080039be   Section        0  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_space)
-    oled_i2c_font5x7_get.glyph_upper         0x080039c3   Data         130  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_upper)
-    [Anonymous Symbol]                       0x080039c3   Section        0  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_upper)
-    s_adc_key_config                         0x08003a48   Data          44  adc_key_app.o(.rodata.s_adc_key_config)
-    [Anonymous Symbol]                       0x08003a48   Section        0  adc_key_app.o(.rodata.s_adc_key_config)
-    s_adc_key_thresholds                     0x08003a74   Data           6  adc_key_app.o(.rodata.s_adc_key_thresholds)
-    [Anonymous Symbol]                       0x08003a74   Section        0  adc_key_app.o(.rodata.s_adc_key_thresholds)
-    s_phase_map                              0x08003a7c   Data         160  seg188.o(.rodata.s_phase_map)
-    [Anonymous Symbol]                       0x08003a7c   Section        0  seg188.o(.rodata.s_phase_map)
-    s_seg188_config                          0x08003b1c   Data          32  seg188_app.o(.rodata.s_seg188_config)
-    [Anonymous Symbol]                       0x08003b1c   Section        0  seg188_app.o(.rodata.s_seg188_config)
-    s_ws2812_config                          0x08003b3c   Data          16  ws2812_app.o(.rodata.s_ws2812_config)
-    [Anonymous Symbol]                       0x08003b3c   Section        0  ws2812_app.o(.rodata.s_ws2812_config)
-    s_xl7219_config                          0x08003b4c   Data          36  xl7219_app.o(.rodata.s_xl7219_config)
-    [Anonymous Symbol]                       0x08003b4c   Section        0  xl7219_app.o(.rodata.s_xl7219_config)
-    .L.str.10                                0x08003b70   Data           6  gun_module.o(.rodata.str1.1)
-    [Anonymous Symbol]                       0x08003b70   Section        0  gun_module.o(.rodata.str1.1)
-    .L.str.16                                0x08003b76   Data           7  gun_module.o(.rodata.str1.1)
-    .L.str.11                                0x08003b7d   Data          11  gun_module.o(.rodata.str1.1)
-    .L.str.21                                0x08003b8c   Data           6  gun_module.o(.rodata.str1.1)
-    .L.str.22                                0x08003b92   Data           4  gun_module.o(.rodata.str1.1)
-    .L.str.15                                0x08003b9b   Data           4  gun_module.o(.rodata.str1.1)
-    .L.str.20                                0x08003b9f   Data           4  gun_module.o(.rodata.str1.1)
-    .L.str.8                                 0x08003ba7   Data          25  gun_module.o(.rodata.str1.1)
-    .L.str.6                                 0x08003bc0   Data          22  gun_module.o(.rodata.str1.1)
-    .L.str.7                                 0x08003bd6   Data          23  gun_module.o(.rodata.str1.1)
-    .L.str.9                                 0x08003bed   Data           9  gun_module.o(.rodata.str1.1)
-    uxTopUsedPriority                        0x08003bf8   Data           4  tasks.o(.rodata.uxTopUsedPriority)
-    [Anonymous Symbol]                       0x08003bf8   Section        0  tasks.o(.rodata.uxTopUsedPriority)
+    [Anonymous Symbol]                       0x08001240   Section        0  gd32f4xx_i2c.o(.text.i2c_ack_config)
+    [Anonymous Symbol]                       0x0800124c   Section        0  gd32f4xx_i2c.o(.text.i2c_clock_config)
+    [Anonymous Symbol]                       0x08001324   Section        0  gd32f4xx_i2c.o(.text.i2c_data_transmit)
+    [Anonymous Symbol]                       0x08001328   Section        0  gd32f4xx_i2c.o(.text.i2c_deinit)
+    [Anonymous Symbol]                       0x08001370   Section        0  gd32f4xx_i2c.o(.text.i2c_enable)
+    [Anonymous Symbol]                       0x0800137c   Section        0  gd32f4xx_i2c.o(.text.i2c_flag_clear)
+    [Anonymous Symbol]                       0x080013a4   Section        0  gd32f4xx_i2c.o(.text.i2c_flag_get)
+    [Anonymous Symbol]                       0x080013b4   Section        0  gd32f4xx_i2c.o(.text.i2c_master_addressing)
+    [Anonymous Symbol]                       0x080013c4   Section        0  gd32f4xx_i2c.o(.text.i2c_mode_addr_config)
+    [Anonymous Symbol]                       0x080013e0   Section        0  gd32f4xx_i2c.o(.text.i2c_start_on_bus)
+    [Anonymous Symbol]                       0x080013ec   Section        0  gd32f4xx_i2c.o(.text.i2c_stop_on_bus)
+    [Anonymous Symbol]                       0x080013f8   Section        0  log_uart.o(.text.log_uart_init)
+    [Anonymous Symbol]                       0x0800148c   Section        0  log_uart.o(.text.log_uart_write_char)
+    [Anonymous Symbol]                       0x080014c4   Section        0  log_uart.o(.text.log_uart_write_line)
+    [Anonymous Symbol]                       0x080014d8   Section        0  log_uart.o(.text.log_uart_write_str)
+    [Anonymous Symbol]                       0x08001554   Section        0  log_uart.o(.text.log_uart_write_u32)
+    [Anonymous Symbol]                       0x080015fc   Section        0  main.o(.text.main)
+    [Anonymous Symbol]                       0x08001700   Section        0  gd32f4xx_misc.o(.text.nvic_priority_group_set)
+    [Anonymous Symbol]                       0x08001714   Section        0  oled_i2c.o(.text.oled_i2c_clear)
+    [Anonymous Symbol]                       0x0800171c   Section        0  oled_i2c.o(.text.oled_i2c_draw_text_line)
+    oled_i2c_font5x7_get.glyph_dash          0x0800185c   Number         0  oled_i2c.o(.text.oled_i2c_draw_text_line)
+    oled_i2c_font5x7_get.glyph_colon         0x08001864   Number         0  oled_i2c.o(.text.oled_i2c_draw_text_line)
+    oled_i2c_font5x7_get.glyph_question      0x0800186c   Number         0  oled_i2c.o(.text.oled_i2c_draw_text_line)
+    [Anonymous Symbol]                       0x08001874   Section        0  oled_i2c.o(.text.oled_i2c_fill)
+    [Anonymous Symbol]                       0x080018e4   Section        0  oled_i2c.o(.text.oled_i2c_init)
+    oled_i2c_init.init_cmds                  0x08001994   Number         0  oled_i2c.o(.text.oled_i2c_init)
+    oled_i2c_wait_flag                       0x080019b1   Thumb Code   164  oled_i2c.o(.text.oled_i2c_wait_flag)
+    [Anonymous Symbol]                       0x080019b0   Section        0  oled_i2c.o(.text.oled_i2c_wait_flag)
+    oled_i2c_write                           0x08001a55   Thumb Code   186  oled_i2c.o(.text.oled_i2c_write)
+    [Anonymous Symbol]                       0x08001a54   Section        0  oled_i2c.o(.text.oled_i2c_write)
+    prvIdleTask                              0x08001b11   Thumb Code   118  tasks.o(.text.prvIdleTask)
+    [Anonymous Symbol]                       0x08001b10   Section        0  tasks.o(.text.prvIdleTask)
+    prvPortStartFirstTask                    0x08001b89   Thumb Code    40  port.o(.text.prvPortStartFirstTask)
+    [Anonymous Symbol]                       0x08001b88   Section        0  port.o(.text.prvPortStartFirstTask)
+    prvTaskExitError                         0x08001bb1   Thumb Code    50  port.o(.text.prvTaskExitError)
+    [Anonymous Symbol]                       0x08001bb0   Section        0  port.o(.text.prvTaskExitError)
+    [Anonymous Symbol]                       0x08001be4   Section        0  heap_4.o(.text.pvPortMalloc)
+    [Anonymous Symbol]                       0x08001dd4   Section        0  port.o(.text.pxPortInitialiseStack)
+    [Anonymous Symbol]                       0x08001df8   Section        0  gd32f4xx_rcu.o(.text.rcu_clock_freq_get)
+    [Anonymous Symbol]                       0x08001eb4   Section        0  gd32f4xx_rcu.o(.text.rcu_periph_clock_enable)
+    [Anonymous Symbol]                       0x08001ed4   Section        0  gd32f4xx_rcu.o(.text.rcu_periph_reset_disable)
+    [Anonymous Symbol]                       0x08001ef4   Section        0  gd32f4xx_rcu.o(.text.rcu_periph_reset_enable)
+    rtos_heartbeat_task                      0x08001f15   Thumb Code    24  main.o(.text.rtos_heartbeat_task)
+    [Anonymous Symbol]                       0x08001f14   Section        0  main.o(.text.rtos_heartbeat_task)
+    [Anonymous Symbol]                       0x08001f2c   Section        0  seg188_app.o(.text.seg188_app_init)
+    [Anonymous Symbol]                       0x08001fc0   Section        0  seg188_app.o(.text.seg188_app_release)
+    [Anonymous Symbol]                       0x08001fc4   Section        0  seg188_app.o(.text.seg188_app_scan_tick)
+    [Anonymous Symbol]                       0x08001fc8   Section        0  seg188_app.o(.text.seg188_app_update)
+    [Anonymous Symbol]                       0x08001ff4   Section        0  seg188.o(.text.seg188_get_state)
+    [Anonymous Symbol]                       0x08002000   Section        0  seg188.o(.text.seg188_init)
+    [Anonymous Symbol]                       0x080020c4   Section        0  seg188.o(.text.seg188_release)
+    [Anonymous Symbol]                       0x080020e4   Section        0  seg188.o(.text.seg188_scan_step)
+    s_phase_map_len                          0x08002198   Number         0  seg188.o(.text.seg188_scan_step)
+    [Anonymous Symbol]                       0x080021a0   Section        0  seg188.o(.text.seg188_set_state)
+    [Anonymous Symbol]                       0x080021b4   Section        0  gd32f4xx_spi.o(.text.spi_enable)
+    [Anonymous Symbol]                       0x080021c0   Section        0  gd32f4xx_spi.o(.text.spi_i2s_data_transmit)
+    [Anonymous Symbol]                       0x080021c4   Section        0  gd32f4xx_spi.o(.text.spi_i2s_deinit)
+    [Anonymous Symbol]                       0x08002250   Section        0  gd32f4xx_spi.o(.text.spi_i2s_flag_get)
+    [Anonymous Symbol]                       0x0800225c   Section        0  gd32f4xx_spi.o(.text.spi_init)
+    [Anonymous Symbol]                       0x08002290   Section        0  gd32f4xx_spi.o(.text.spi_struct_para_init)
+    [Anonymous Symbol]                       0x080022a4   Section        0  gd32f4xx_usart.o(.text.usart_baudrate_set)
+    [Anonymous Symbol]                       0x08002364   Section        0  gd32f4xx_usart.o(.text.usart_data_transmit)
+    [Anonymous Symbol]                       0x0800236c   Section        0  gd32f4xx_usart.o(.text.usart_deinit)
+    [Anonymous Symbol]                       0x08002434   Section        0  gd32f4xx_usart.o(.text.usart_enable)
+    [Anonymous Symbol]                       0x08002440   Section        0  gd32f4xx_usart.o(.text.usart_flag_get)
+    [Anonymous Symbol]                       0x08002450   Section        0  gd32f4xx_usart.o(.text.usart_parity_config)
+    [Anonymous Symbol]                       0x08002460   Section        0  gd32f4xx_usart.o(.text.usart_receive_config)
+    [Anonymous Symbol]                       0x0800246c   Section        0  gd32f4xx_usart.o(.text.usart_stop_bit_set)
+    [Anonymous Symbol]                       0x0800247c   Section        0  gd32f4xx_usart.o(.text.usart_transmit_config)
+    [Anonymous Symbol]                       0x08002488   Section        0  gd32f4xx_usart.o(.text.usart_word_length_set)
+    [Anonymous Symbol]                       0x08002498   Section        0  list.o(.text.uxListRemove)
+    [Anonymous Symbol]                       0x080024bc   Section        0  main.o(.text.vApplicationTickHook)
+    [Anonymous Symbol]                       0x080024c0   Section        0  list.o(.text.vListInitialise)
+    [Anonymous Symbol]                       0x080024d8   Section        0  list.o(.text.vListInitialiseItem)
+    [Anonymous Symbol]                       0x080024e0   Section        0  list.o(.text.vListInsert)
+    [Anonymous Symbol]                       0x0800251c   Section        0  list.o(.text.vListInsertEnd)
+    vPortEnableVFP                           0x08002539   Thumb Code    20  port.o(.text.vPortEnableVFP)
+    [Anonymous Symbol]                       0x08002538   Section        0  port.o(.text.vPortEnableVFP)
+    [Anonymous Symbol]                       0x0800254c   Section        0  port.o(.text.vPortEnterCritical)
+    [Anonymous Symbol]                       0x08002594   Section        0  port.o(.text.vPortExitCritical)
+    [Anonymous Symbol]                       0x080025c4   Section        0  heap_4.o(.text.vPortFree)
+    [Anonymous Symbol]                       0x080026e0   Section        0  port.o(.text.vPortSVCHandler)
+    pxCurrentTCBConst2                       0x08002700   Number         0  port.o(.text.vPortSVCHandler)
+    [Anonymous Symbol]                       0x08002704   Section        0  port.o(.text.vPortSetupTimerInterrupt)
+    [Anonymous Symbol]                       0x08002738   Section        0  tasks.o(.text.vTaskDelay)
+    [Anonymous Symbol]                       0x08002808   Section        0  tasks.o(.text.vTaskStartScheduler)
+    [Anonymous Symbol]                       0x080028a0   Section        0  tasks.o(.text.vTaskSuspend)
+    [Anonymous Symbol]                       0x08002a34   Section        0  tasks.o(.text.vTaskSuspendAll)
+    __tagsym$$used.0                         0x08002a44   Number         0  tasks.o(.text.vTaskSwitchContext)
+    [Anonymous Symbol]                       0x08002a44   Section        0  tasks.o(.text.vTaskSwitchContext)
+    [Anonymous Symbol]                       0x08002acc   Section        0  ws2812_app.o(.text.ws2812_app_init)
+    [Anonymous Symbol]                       0x08002b54   Section        0  ws2812_app.o(.text.ws2812_app_task)
+    [Anonymous Symbol]                       0x08002bd0   Section        0  ws2812.o(.text.ws2812_clear)
+    [Anonymous Symbol]                       0x08002cb4   Section        0  ws2812.o(.text.ws2812_init)
+    [Anonymous Symbol]                       0x08002d48   Section        0  ws2812.o(.text.ws2812_write)
+    [Anonymous Symbol]                       0x08002f10   Section        0  port.o(.text.xPortPendSVHandler)
+    pxCurrentTCBConst                        0x08002f70   Number         0  port.o(.text.xPortPendSVHandler)
+    [Anonymous Symbol]                       0x08002f74   Section        0  port.o(.text.xPortStartScheduler)
+    [Anonymous Symbol]                       0x080030d4   Section        0  port.o(.text.xPortSysTickHandler)
+    [Anonymous Symbol]                       0x08003104   Section        0  tasks.o(.text.xTaskCreate)
+    [Anonymous Symbol]                       0x080032f4   Section        0  tasks.o(.text.xTaskDelayUntil)
+    [Anonymous Symbol]                       0x08003428   Section        0  tasks.o(.text.xTaskGetSchedulerState)
+    [Anonymous Symbol]                       0x08003450   Section        0  tasks.o(.text.xTaskGetTickCount)
+    [Anonymous Symbol]                       0x0800345c   Section        0  tasks.o(.text.xTaskIncrementTick)
+    [Anonymous Symbol]                       0x08003634   Section        0  tasks.o(.text.xTaskResumeAll)
+    [Anonymous Symbol]                       0x080037b8   Section        0  xl7219_app.o(.text.xl7219_app_init)
+    [Anonymous Symbol]                       0x08003874   Section        0  xl7219_app.o(.text.xl7219_app_task)
+    [Anonymous Symbol]                       0x08003878   Section        0  xl7219.o(.text.xl7219_init)
+    [Anonymous Symbol]                       0x080039d4   Section        0  xl7219.o(.text.xl7219_set_display_test)
+    [Anonymous Symbol]                       0x080039e4   Section        0  xl7219.o(.text.xl7219_set_intensity)
+    [Anonymous Symbol]                       0x080039f0   Section        0  xl7219.o(.text.xl7219_write_register)
+    i.__scatterload_copy                     0x08003a98   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x08003aa6   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x08003aa8   Section       14  handlers.o(i.__scatterload_zeroinit)
+    .Lswitch.table.gun_module_log_snapshot   0x08003ab8   Data          12  gun_module.o(.rodata..Lswitch.table.gun_module_log_snapshot)
+    .L__const.rcu_clock_freq_get.apb2_exp    0x08003ac4   Data           8  gd32f4xx_rcu.o(.rodata.cst8)
+    oled_i2c_font5x7_get.glyph_digit         0x08003acc   Data          50  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_digit)
+    [Anonymous Symbol]                       0x08003acc   Section        0  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_digit)
+    oled_i2c_font5x7_get.glyph_space         0x08003afe   Data           5  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_space)
+    [Anonymous Symbol]                       0x08003afe   Section        0  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_space)
+    oled_i2c_font5x7_get.glyph_upper         0x08003b03   Data         130  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_upper)
+    [Anonymous Symbol]                       0x08003b03   Section        0  oled_i2c.o(.rodata.oled_i2c_font5x7_get.glyph_upper)
+    s_adc_key_config                         0x08003b88   Data          44  adc_key_app.o(.rodata.s_adc_key_config)
+    [Anonymous Symbol]                       0x08003b88   Section        0  adc_key_app.o(.rodata.s_adc_key_config)
+    s_adc_key_thresholds                     0x08003bb4   Data           6  adc_key_app.o(.rodata.s_adc_key_thresholds)
+    [Anonymous Symbol]                       0x08003bb4   Section        0  adc_key_app.o(.rodata.s_adc_key_thresholds)
+    s_phase_map                              0x08003bbc   Data         160  seg188.o(.rodata.s_phase_map)
+    [Anonymous Symbol]                       0x08003bbc   Section        0  seg188.o(.rodata.s_phase_map)
+    s_seg188_config                          0x08003c5c   Data          32  seg188_app.o(.rodata.s_seg188_config)
+    [Anonymous Symbol]                       0x08003c5c   Section        0  seg188_app.o(.rodata.s_seg188_config)
+    s_ws2812_config                          0x08003c7c   Data          16  ws2812_app.o(.rodata.s_ws2812_config)
+    [Anonymous Symbol]                       0x08003c7c   Section        0  ws2812_app.o(.rodata.s_ws2812_config)
+    s_xl7219_config                          0x08003c8c   Data          36  xl7219_app.o(.rodata.s_xl7219_config)
+    [Anonymous Symbol]                       0x08003c8c   Section        0  xl7219_app.o(.rodata.s_xl7219_config)
+    .L.str.10                                0x08003cb0   Data           6  gun_module.o(.rodata.str1.1)
+    [Anonymous Symbol]                       0x08003cb0   Section        0  gun_module.o(.rodata.str1.1)
+    .L.str.16                                0x08003cb6   Data           7  gun_module.o(.rodata.str1.1)
+    .L.str.11                                0x08003cbd   Data          11  gun_module.o(.rodata.str1.1)
+    .L.str.21                                0x08003ccc   Data           6  gun_module.o(.rodata.str1.1)
+    .L.str.22                                0x08003cd2   Data           4  gun_module.o(.rodata.str1.1)
+    .L.str.15                                0x08003cdb   Data           4  gun_module.o(.rodata.str1.1)
+    .L.str.20                                0x08003cdf   Data           4  gun_module.o(.rodata.str1.1)
+    .L.str.8                                 0x08003ce7   Data          25  gun_module.o(.rodata.str1.1)
+    .L.str.6                                 0x08003d00   Data          22  gun_module.o(.rodata.str1.1)
+    .L.str.7                                 0x08003d16   Data          23  gun_module.o(.rodata.str1.1)
+    .L.str.9                                 0x08003d2d   Data           9  gun_module.o(.rodata.str1.1)
+    uxTopUsedPriority                        0x08003d38   Data           4  tasks.o(.rodata.uxTopUsedPriority)
+    [Anonymous Symbol]                       0x08003d38   Section        0  tasks.o(.rodata.uxTopUsedPriority)
     s_gun.0                                  0x20000014   Data           1  gun_module.o(.data.s_gun.0)
     [Anonymous Symbol]                       0x20000014   Section        0  gun_module.o(.data.s_gun.0)
     s_gun.3                                  0x20000018   Data           4  gun_module.o(.data.s_gun.3)
@@ -2771,63 +2781,67 @@ Image Symbol Table
     [Anonymous Symbol]                       0x20000115   Section        0  adc_key_app.o(.bss.s_last_state)
     s_log_elapsed_ms                         0x20000118   Data           4  adc_key_app.o(.bss.s_log_elapsed_ms)
     [Anonymous Symbol]                       0x20000118   Section        0  adc_key_app.o(.bss.s_log_elapsed_ms)
-    s_seg188                                 0x2000011c   Data          64  seg188.o(.bss.s_seg188)
-    [Anonymous Symbol]                       0x2000011c   Section        0  seg188.o(.bss.s_seg188)
-    s_ws2812                                 0x2000015c   Data          20  ws2812.o(.bss.s_ws2812)
-    [Anonymous Symbol]                       0x2000015c   Section        0  ws2812.o(.bss.s_ws2812)
-    s_xl7219                                 0x20000170   Data          48  xl7219.o(.bss.s_xl7219)
-    [Anonymous Symbol]                       0x20000170   Section        0  xl7219.o(.bss.s_xl7219)
-    ucHeap                                   0x200001a0   Data       20480  heap_4.o(.bss.ucHeap)
-    [Anonymous Symbol]                       0x200001a0   Section        0  heap_4.o(.bss.ucHeap)
-    ucMaxSysCallPriority                     0x200051a0   Data           1  port.o(.bss.ucMaxSysCallPriority)
-    [Anonymous Symbol]                       0x200051a0   Section        0  port.o(.bss.ucMaxSysCallPriority)
-    ulMaxPRIGROUPValue                       0x200051a4   Data           4  port.o(.bss.ulMaxPRIGROUPValue)
-    [Anonymous Symbol]                       0x200051a4   Section        0  port.o(.bss.ulMaxPRIGROUPValue)
-    uxCurrentNumberOfTasks                   0x200051a8   Data           4  tasks.o(.bss.uxCurrentNumberOfTasks)
-    [Anonymous Symbol]                       0x200051a8   Section        0  tasks.o(.bss.uxCurrentNumberOfTasks)
-    uxDeletedTasksWaitingCleanUp             0x200051ac   Data           4  tasks.o(.bss.uxDeletedTasksWaitingCleanUp)
-    [Anonymous Symbol]                       0x200051ac   Section        0  tasks.o(.bss.uxDeletedTasksWaitingCleanUp)
-    uxSchedulerSuspended                     0x200051b0   Data           4  tasks.o(.bss.uxSchedulerSuspended)
-    [Anonymous Symbol]                       0x200051b0   Section        0  tasks.o(.bss.uxSchedulerSuspended)
-    uxTaskNumber                             0x200051b4   Data           4  tasks.o(.bss.uxTaskNumber)
-    [Anonymous Symbol]                       0x200051b4   Section        0  tasks.o(.bss.uxTaskNumber)
-    uxTopReadyPriority                       0x200051b8   Data           4  tasks.o(.bss.uxTopReadyPriority)
-    [Anonymous Symbol]                       0x200051b8   Section        0  tasks.o(.bss.uxTopReadyPriority)
-    xDelayedTaskList1                        0x200051bc   Data          20  tasks.o(.bss.xDelayedTaskList1)
-    [Anonymous Symbol]                       0x200051bc   Section        0  tasks.o(.bss.xDelayedTaskList1)
-    xDelayedTaskList2                        0x200051d0   Data          20  tasks.o(.bss.xDelayedTaskList2)
-    [Anonymous Symbol]                       0x200051d0   Section        0  tasks.o(.bss.xDelayedTaskList2)
-    xFreeBytesRemaining                      0x200051e4   Data           4  heap_4.o(.bss.xFreeBytesRemaining)
-    [Anonymous Symbol]                       0x200051e4   Section        0  heap_4.o(.bss.xFreeBytesRemaining)
-    xIdleTaskHandles                         0x200051e8   Data           4  tasks.o(.bss.xIdleTaskHandles)
-    [Anonymous Symbol]                       0x200051e8   Section        0  tasks.o(.bss.xIdleTaskHandles)
-    xMinimumEverFreeBytesRemaining           0x200051ec   Data           4  heap_4.o(.bss.xMinimumEverFreeBytesRemaining)
-    [Anonymous Symbol]                       0x200051ec   Section        0  heap_4.o(.bss.xMinimumEverFreeBytesRemaining)
-    xNextTaskUnblockTime                     0x200051f0   Data           4  tasks.o(.bss.xNextTaskUnblockTime)
-    [Anonymous Symbol]                       0x200051f0   Section        0  tasks.o(.bss.xNextTaskUnblockTime)
-    xNumOfOverflows                          0x200051f4   Data           4  tasks.o(.bss.xNumOfOverflows)
-    [Anonymous Symbol]                       0x200051f4   Section        0  tasks.o(.bss.xNumOfOverflows)
-    xNumberOfSuccessfulAllocations           0x200051f8   Data           4  heap_4.o(.bss.xNumberOfSuccessfulAllocations)
-    [Anonymous Symbol]                       0x200051f8   Section        0  heap_4.o(.bss.xNumberOfSuccessfulAllocations)
-    xNumberOfSuccessfulFrees                 0x200051fc   Data           4  heap_4.o(.bss.xNumberOfSuccessfulFrees)
-    [Anonymous Symbol]                       0x200051fc   Section        0  heap_4.o(.bss.xNumberOfSuccessfulFrees)
-    xPendedTicks                             0x20005200   Data           4  tasks.o(.bss.xPendedTicks)
-    [Anonymous Symbol]                       0x20005200   Section        0  tasks.o(.bss.xPendedTicks)
-    xPendingReadyList                        0x20005204   Data          20  tasks.o(.bss.xPendingReadyList)
-    [Anonymous Symbol]                       0x20005204   Section        0  tasks.o(.bss.xPendingReadyList)
-    xSchedulerRunning                        0x20005218   Data           4  tasks.o(.bss.xSchedulerRunning)
-    [Anonymous Symbol]                       0x20005218   Section        0  tasks.o(.bss.xSchedulerRunning)
-    xStart                                   0x2000521c   Data           8  heap_4.o(.bss.xStart)
-    [Anonymous Symbol]                       0x2000521c   Section        0  heap_4.o(.bss.xStart)
-    xSuspendedTaskList                       0x20005224   Data          20  tasks.o(.bss.xSuspendedTaskList)
-    [Anonymous Symbol]                       0x20005224   Section        0  tasks.o(.bss.xSuspendedTaskList)
-    xTasksWaitingTermination                 0x20005238   Data          20  tasks.o(.bss.xTasksWaitingTermination)
-    [Anonymous Symbol]                       0x20005238   Section        0  tasks.o(.bss.xTasksWaitingTermination)
-    xTickCount                               0x2000524c   Data           4  tasks.o(.bss.xTickCount)
-    [Anonymous Symbol]                       0x2000524c   Section        0  tasks.o(.bss.xTickCount)
-    xYieldPendings                           0x20005250   Data           4  tasks.o(.bss.xYieldPendings)
-    [Anonymous Symbol]                       0x20005250   Section        0  tasks.o(.bss.xYieldPendings)
-    STACK                                    0x20005258   Section     1024  startup_gd32f407_427.o(STACK)
+    s_run_elapsed_ms                         0x2000011c   Data           4  ws2812_app.o(.bss.s_run_elapsed_ms)
+    [Anonymous Symbol]                       0x2000011c   Section        0  ws2812_app.o(.bss.s_run_elapsed_ms)
+    s_run_pos                                0x20000120   Data           4  ws2812_app.o(.bss.s_run_pos)
+    [Anonymous Symbol]                       0x20000120   Section        0  ws2812_app.o(.bss.s_run_pos)
+    s_seg188                                 0x20000124   Data          64  seg188.o(.bss.s_seg188)
+    [Anonymous Symbol]                       0x20000124   Section        0  seg188.o(.bss.s_seg188)
+    s_ws2812                                 0x20000164   Data          20  ws2812.o(.bss.s_ws2812)
+    [Anonymous Symbol]                       0x20000164   Section        0  ws2812.o(.bss.s_ws2812)
+    s_xl7219                                 0x20000178   Data          48  xl7219.o(.bss.s_xl7219)
+    [Anonymous Symbol]                       0x20000178   Section        0  xl7219.o(.bss.s_xl7219)
+    ucHeap                                   0x200001a8   Data       20480  heap_4.o(.bss.ucHeap)
+    [Anonymous Symbol]                       0x200001a8   Section        0  heap_4.o(.bss.ucHeap)
+    ucMaxSysCallPriority                     0x200051a8   Data           1  port.o(.bss.ucMaxSysCallPriority)
+    [Anonymous Symbol]                       0x200051a8   Section        0  port.o(.bss.ucMaxSysCallPriority)
+    ulMaxPRIGROUPValue                       0x200051ac   Data           4  port.o(.bss.ulMaxPRIGROUPValue)
+    [Anonymous Symbol]                       0x200051ac   Section        0  port.o(.bss.ulMaxPRIGROUPValue)
+    uxCurrentNumberOfTasks                   0x200051b0   Data           4  tasks.o(.bss.uxCurrentNumberOfTasks)
+    [Anonymous Symbol]                       0x200051b0   Section        0  tasks.o(.bss.uxCurrentNumberOfTasks)
+    uxDeletedTasksWaitingCleanUp             0x200051b4   Data           4  tasks.o(.bss.uxDeletedTasksWaitingCleanUp)
+    [Anonymous Symbol]                       0x200051b4   Section        0  tasks.o(.bss.uxDeletedTasksWaitingCleanUp)
+    uxSchedulerSuspended                     0x200051b8   Data           4  tasks.o(.bss.uxSchedulerSuspended)
+    [Anonymous Symbol]                       0x200051b8   Section        0  tasks.o(.bss.uxSchedulerSuspended)
+    uxTaskNumber                             0x200051bc   Data           4  tasks.o(.bss.uxTaskNumber)
+    [Anonymous Symbol]                       0x200051bc   Section        0  tasks.o(.bss.uxTaskNumber)
+    uxTopReadyPriority                       0x200051c0   Data           4  tasks.o(.bss.uxTopReadyPriority)
+    [Anonymous Symbol]                       0x200051c0   Section        0  tasks.o(.bss.uxTopReadyPriority)
+    xDelayedTaskList1                        0x200051c4   Data          20  tasks.o(.bss.xDelayedTaskList1)
+    [Anonymous Symbol]                       0x200051c4   Section        0  tasks.o(.bss.xDelayedTaskList1)
+    xDelayedTaskList2                        0x200051d8   Data          20  tasks.o(.bss.xDelayedTaskList2)
+    [Anonymous Symbol]                       0x200051d8   Section        0  tasks.o(.bss.xDelayedTaskList2)
+    xFreeBytesRemaining                      0x200051ec   Data           4  heap_4.o(.bss.xFreeBytesRemaining)
+    [Anonymous Symbol]                       0x200051ec   Section        0  heap_4.o(.bss.xFreeBytesRemaining)
+    xIdleTaskHandles                         0x200051f0   Data           4  tasks.o(.bss.xIdleTaskHandles)
+    [Anonymous Symbol]                       0x200051f0   Section        0  tasks.o(.bss.xIdleTaskHandles)
+    xMinimumEverFreeBytesRemaining           0x200051f4   Data           4  heap_4.o(.bss.xMinimumEverFreeBytesRemaining)
+    [Anonymous Symbol]                       0x200051f4   Section        0  heap_4.o(.bss.xMinimumEverFreeBytesRemaining)
+    xNextTaskUnblockTime                     0x200051f8   Data           4  tasks.o(.bss.xNextTaskUnblockTime)
+    [Anonymous Symbol]                       0x200051f8   Section        0  tasks.o(.bss.xNextTaskUnblockTime)
+    xNumOfOverflows                          0x200051fc   Data           4  tasks.o(.bss.xNumOfOverflows)
+    [Anonymous Symbol]                       0x200051fc   Section        0  tasks.o(.bss.xNumOfOverflows)
+    xNumberOfSuccessfulAllocations           0x20005200   Data           4  heap_4.o(.bss.xNumberOfSuccessfulAllocations)
+    [Anonymous Symbol]                       0x20005200   Section        0  heap_4.o(.bss.xNumberOfSuccessfulAllocations)
+    xNumberOfSuccessfulFrees                 0x20005204   Data           4  heap_4.o(.bss.xNumberOfSuccessfulFrees)
+    [Anonymous Symbol]                       0x20005204   Section        0  heap_4.o(.bss.xNumberOfSuccessfulFrees)
+    xPendedTicks                             0x20005208   Data           4  tasks.o(.bss.xPendedTicks)
+    [Anonymous Symbol]                       0x20005208   Section        0  tasks.o(.bss.xPendedTicks)
+    xPendingReadyList                        0x2000520c   Data          20  tasks.o(.bss.xPendingReadyList)
+    [Anonymous Symbol]                       0x2000520c   Section        0  tasks.o(.bss.xPendingReadyList)
+    xSchedulerRunning                        0x20005220   Data           4  tasks.o(.bss.xSchedulerRunning)
+    [Anonymous Symbol]                       0x20005220   Section        0  tasks.o(.bss.xSchedulerRunning)
+    xStart                                   0x20005224   Data           8  heap_4.o(.bss.xStart)
+    [Anonymous Symbol]                       0x20005224   Section        0  heap_4.o(.bss.xStart)
+    xSuspendedTaskList                       0x2000522c   Data          20  tasks.o(.bss.xSuspendedTaskList)
+    [Anonymous Symbol]                       0x2000522c   Section        0  tasks.o(.bss.xSuspendedTaskList)
+    xTasksWaitingTermination                 0x20005240   Data          20  tasks.o(.bss.xTasksWaitingTermination)
+    [Anonymous Symbol]                       0x20005240   Section        0  tasks.o(.bss.xTasksWaitingTermination)
+    xTickCount                               0x20005254   Data           4  tasks.o(.bss.xTickCount)
+    [Anonymous Symbol]                       0x20005254   Section        0  tasks.o(.bss.xTickCount)
+    xYieldPendings                           0x20005258   Data           4  tasks.o(.bss.xYieldPendings)
+    [Anonymous Symbol]                       0x20005258   Section        0  tasks.o(.bss.xYieldPendings)
+    STACK                                    0x20005260   Section     1024  startup_gd32f407_427.o(STACK)
 
     Global Symbols
 
@@ -2988,105 +3002,107 @@ Image Symbol Table
     gpio_mode_set                            0x08000b15   Thumb Code    84  gd32f4xx_gpio.o(.text.gpio_mode_set)
     gpio_output_options_set                  0x08000b69   Thumb Code    70  gd32f4xx_gpio.o(.text.gpio_output_options_set)
     gun_module_init                          0x08000bb1   Thumb Code   240  gun_module.o(.text.gun_module_init)
-    gun_module_task                          0x08001105   Thumb Code   292  gun_module.o(.text.gun_module_task)
-    i2c_ack_config                           0x0800123d   Thumb Code    12  gd32f4xx_i2c.o(.text.i2c_ack_config)
-    i2c_clock_config                         0x08001249   Thumb Code   214  gd32f4xx_i2c.o(.text.i2c_clock_config)
-    i2c_data_transmit                        0x08001321   Thumb Code     4  gd32f4xx_i2c.o(.text.i2c_data_transmit)
-    i2c_deinit                               0x08001325   Thumb Code    72  gd32f4xx_i2c.o(.text.i2c_deinit)
-    i2c_enable                               0x0800136d   Thumb Code    10  gd32f4xx_i2c.o(.text.i2c_enable)
-    i2c_flag_clear                           0x08001379   Thumb Code    38  gd32f4xx_i2c.o(.text.i2c_flag_clear)
-    i2c_flag_get                             0x080013a1   Thumb Code    16  gd32f4xx_i2c.o(.text.i2c_flag_get)
-    i2c_master_addressing                    0x080013b1   Thumb Code    14  gd32f4xx_i2c.o(.text.i2c_master_addressing)
-    i2c_mode_addr_config                     0x080013c1   Thumb Code    26  gd32f4xx_i2c.o(.text.i2c_mode_addr_config)
-    i2c_start_on_bus                         0x080013dd   Thumb Code    10  gd32f4xx_i2c.o(.text.i2c_start_on_bus)
-    i2c_stop_on_bus                          0x080013e9   Thumb Code    10  gd32f4xx_i2c.o(.text.i2c_stop_on_bus)
-    log_uart_init                            0x080013f5   Thumb Code   148  log_uart.o(.text.log_uart_init)
-    log_uart_write_char                      0x08001489   Thumb Code    56  log_uart.o(.text.log_uart_write_char)
-    log_uart_write_line                      0x080014c1   Thumb Code    16  log_uart.o(.text.log_uart_write_line)
-    log_uart_write_str                       0x080014d5   Thumb Code   124  log_uart.o(.text.log_uart_write_str)
-    log_uart_write_u32                       0x08001551   Thumb Code   168  log_uart.o(.text.log_uart_write_u32)
-    main                                     0x080015f9   Thumb Code   120  main.o(.text.main)
-    nvic_priority_group_set                  0x080016fd   Thumb Code    20  gd32f4xx_misc.o(.text.nvic_priority_group_set)
-    oled_i2c_clear                           0x08001711   Thumb Code     6  oled_i2c.o(.text.oled_i2c_clear)
-    oled_i2c_draw_text_line                  0x08001719   Thumb Code   320  oled_i2c.o(.text.oled_i2c_draw_text_line)
-    oled_i2c_fill                            0x08001871   Thumb Code   112  oled_i2c.o(.text.oled_i2c_fill)
-    oled_i2c_init                            0x080018e1   Thumb Code   176  oled_i2c.o(.text.oled_i2c_init)
-    pvPortMalloc                             0x08001be1   Thumb Code   496  heap_4.o(.text.pvPortMalloc)
-    pxPortInitialiseStack                    0x08001dd1   Thumb Code    36  port.o(.text.pxPortInitialiseStack)
-    rcu_clock_freq_get                       0x08001df5   Thumb Code   172  gd32f4xx_rcu.o(.text.rcu_clock_freq_get)
-    rcu_periph_clock_enable                  0x08001eb1   Thumb Code    30  gd32f4xx_rcu.o(.text.rcu_periph_clock_enable)
-    rcu_periph_reset_disable                 0x08001ed1   Thumb Code    32  gd32f4xx_rcu.o(.text.rcu_periph_reset_disable)
-    rcu_periph_reset_enable                  0x08001ef1   Thumb Code    30  gd32f4xx_rcu.o(.text.rcu_periph_reset_enable)
-    seg188_app_init                          0x08001f29   Thumb Code   104  seg188_app.o(.text.seg188_app_init)
-    seg188_app_scan_tick                     0x08001fbd   Thumb Code     4  seg188_app.o(.text.seg188_app_scan_tick)
-    seg188_app_update                        0x08001fc1   Thumb Code    44  seg188_app.o(.text.seg188_app_update)
-    seg188_get_state                         0x08001fed   Thumb Code    12  seg188.o(.text.seg188_get_state)
-    seg188_init                              0x08001ff9   Thumb Code   196  seg188.o(.text.seg188_init)
-    seg188_scan_step                         0x080020bd   Thumb Code   180  seg188.o(.text.seg188_scan_step)
-    seg188_set_state                         0x08002179   Thumb Code    20  seg188.o(.text.seg188_set_state)
-    spi_enable                               0x0800218d   Thumb Code    10  gd32f4xx_spi.o(.text.spi_enable)
-    spi_i2s_data_transmit                    0x08002199   Thumb Code     4  gd32f4xx_spi.o(.text.spi_i2s_data_transmit)
-    spi_i2s_deinit                           0x0800219d   Thumb Code   140  gd32f4xx_spi.o(.text.spi_i2s_deinit)
-    spi_i2s_flag_get                         0x08002229   Thumb Code    10  gd32f4xx_spi.o(.text.spi_i2s_flag_get)
-    spi_init                                 0x08002235   Thumb Code    52  gd32f4xx_spi.o(.text.spi_init)
-    spi_struct_para_init                     0x08002269   Thumb Code    18  gd32f4xx_spi.o(.text.spi_struct_para_init)
-    usart_baudrate_set                       0x0800227d   Thumb Code   190  gd32f4xx_usart.o(.text.usart_baudrate_set)
-    usart_data_transmit                      0x0800233d   Thumb Code     8  gd32f4xx_usart.o(.text.usart_data_transmit)
-    usart_deinit                             0x08002345   Thumb Code   200  gd32f4xx_usart.o(.text.usart_deinit)
-    usart_enable                             0x0800240d   Thumb Code    10  gd32f4xx_usart.o(.text.usart_enable)
-    usart_flag_get                           0x08002419   Thumb Code    16  gd32f4xx_usart.o(.text.usart_flag_get)
-    usart_parity_config                      0x08002429   Thumb Code    16  gd32f4xx_usart.o(.text.usart_parity_config)
-    usart_receive_config                     0x08002439   Thumb Code    12  gd32f4xx_usart.o(.text.usart_receive_config)
-    usart_stop_bit_set                       0x08002445   Thumb Code    16  gd32f4xx_usart.o(.text.usart_stop_bit_set)
-    usart_transmit_config                    0x08002455   Thumb Code    12  gd32f4xx_usart.o(.text.usart_transmit_config)
-    usart_word_length_set                    0x08002461   Thumb Code    16  gd32f4xx_usart.o(.text.usart_word_length_set)
-    uxListRemove                             0x08002471   Thumb Code    34  list.o(.text.uxListRemove)
-    vApplicationTickHook                     0x08002495   Thumb Code     4  main.o(.text.vApplicationTickHook)
-    vListInitialise                          0x08002499   Thumb Code    22  list.o(.text.vListInitialise)
-    vListInitialiseItem                      0x080024b1   Thumb Code     6  list.o(.text.vListInitialiseItem)
-    vListInsert                              0x080024b9   Thumb Code    58  list.o(.text.vListInsert)
-    vListInsertEnd                           0x080024f5   Thumb Code    26  list.o(.text.vListInsertEnd)
-    vPortEnterCritical                       0x08002525   Thumb Code    70  port.o(.text.vPortEnterCritical)
-    vPortExitCritical                        0x0800256d   Thumb Code    46  port.o(.text.vPortExitCritical)
-    vPortFree                                0x0800259d   Thumb Code   278  heap_4.o(.text.vPortFree)
-    vPortSVCHandler                          0x080026c1   Thumb Code    36  port.o(.text.vPortSVCHandler)
-    vPortSetupTimerInterrupt                 0x080026e5   Thumb Code    52  port.o(.text.vPortSetupTimerInterrupt)
-    vTaskDelay                               0x08002719   Thumb Code   206  tasks.o(.text.vTaskDelay)
-    vTaskStartScheduler                      0x080027e9   Thumb Code   150  tasks.o(.text.vTaskStartScheduler)
-    vTaskSuspend                             0x08002881   Thumb Code   402  tasks.o(.text.vTaskSuspend)
-    vTaskSuspendAll                          0x08002a15   Thumb Code    16  tasks.o(.text.vTaskSuspendAll)
-    vTaskSwitchContext                       0x08002a25   Thumb Code   134  tasks.o(.text.vTaskSwitchContext)
-    ws2812_app_init                          0x08002aad   Thumb Code    96  ws2812_app.o(.text.ws2812_app_init)
-    ws2812_app_task                          0x08002b31   Thumb Code     2  ws2812_app.o(.text.ws2812_app_task)
-    ws2812_clear                             0x08002b35   Thumb Code   190  ws2812.o(.text.ws2812_clear)
-    ws2812_init                              0x08002bf5   Thumb Code   110  ws2812.o(.text.ws2812_init)
-    ws2812_write                             0x08002d0d   Thumb Code   182  ws2812.o(.text.ws2812_write)
-    xPortPendSVHandler                       0x08002dd1   Thumb Code   100  port.o(.text.xPortPendSVHandler)
-    xPortStartScheduler                      0x08002e35   Thumb Code   350  port.o(.text.xPortStartScheduler)
-    xPortSysTickHandler                      0x08002f95   Thumb Code    46  port.o(.text.xPortSysTickHandler)
-    xTaskCreate                              0x08002fc5   Thumb Code   494  tasks.o(.text.xTaskCreate)
-    xTaskDelayUntil                          0x080031b5   Thumb Code   306  tasks.o(.text.xTaskDelayUntil)
-    xTaskGetSchedulerState                   0x080032e9   Thumb Code    38  tasks.o(.text.xTaskGetSchedulerState)
-    xTaskGetTickCount                        0x08003311   Thumb Code    12  tasks.o(.text.xTaskGetTickCount)
-    xTaskIncrementTick                       0x0800331d   Thumb Code   472  tasks.o(.text.xTaskIncrementTick)
-    xTaskResumeAll                           0x080034f5   Thumb Code   388  tasks.o(.text.xTaskResumeAll)
-    xl7219_app_init                          0x08003679   Thumb Code   108  xl7219_app.o(.text.xl7219_app_init)
-    xl7219_app_task                          0x08003735   Thumb Code     2  xl7219_app.o(.text.xl7219_app_task)
-    xl7219_init                              0x08003739   Thumb Code   348  xl7219.o(.text.xl7219_init)
-    xl7219_set_display_test                  0x08003895   Thumb Code    16  xl7219.o(.text.xl7219_set_display_test)
-    xl7219_set_intensity                     0x080038a5   Thumb Code    10  xl7219.o(.text.xl7219_set_intensity)
-    xl7219_write_register                    0x080038b1   Thumb Code   168  xl7219.o(.text.xl7219_write_register)
-    __scatterload_copy                       0x08003959   Thumb Code    14  handlers.o(i.__scatterload_copy)
-    __scatterload_null                       0x08003967   Thumb Code     2  handlers.o(i.__scatterload_null)
-    __scatterload_zeroinit                   0x08003969   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
-    Region$$Table$$Base                      0x08003bfc   Number         0  anon$$obj.o(Region$$Table)
-    Region$$Table$$Limit                     0x08003c1c   Number         0  anon$$obj.o(Region$$Table)
+    gun_module_task                          0x08001105   Thumb Code   296  gun_module.o(.text.gun_module_task)
+    i2c_ack_config                           0x08001241   Thumb Code    12  gd32f4xx_i2c.o(.text.i2c_ack_config)
+    i2c_clock_config                         0x0800124d   Thumb Code   214  gd32f4xx_i2c.o(.text.i2c_clock_config)
+    i2c_data_transmit                        0x08001325   Thumb Code     4  gd32f4xx_i2c.o(.text.i2c_data_transmit)
+    i2c_deinit                               0x08001329   Thumb Code    72  gd32f4xx_i2c.o(.text.i2c_deinit)
+    i2c_enable                               0x08001371   Thumb Code    10  gd32f4xx_i2c.o(.text.i2c_enable)
+    i2c_flag_clear                           0x0800137d   Thumb Code    38  gd32f4xx_i2c.o(.text.i2c_flag_clear)
+    i2c_flag_get                             0x080013a5   Thumb Code    16  gd32f4xx_i2c.o(.text.i2c_flag_get)
+    i2c_master_addressing                    0x080013b5   Thumb Code    14  gd32f4xx_i2c.o(.text.i2c_master_addressing)
+    i2c_mode_addr_config                     0x080013c5   Thumb Code    26  gd32f4xx_i2c.o(.text.i2c_mode_addr_config)
+    i2c_start_on_bus                         0x080013e1   Thumb Code    10  gd32f4xx_i2c.o(.text.i2c_start_on_bus)
+    i2c_stop_on_bus                          0x080013ed   Thumb Code    10  gd32f4xx_i2c.o(.text.i2c_stop_on_bus)
+    log_uart_init                            0x080013f9   Thumb Code   148  log_uart.o(.text.log_uart_init)
+    log_uart_write_char                      0x0800148d   Thumb Code    56  log_uart.o(.text.log_uart_write_char)
+    log_uart_write_line                      0x080014c5   Thumb Code    16  log_uart.o(.text.log_uart_write_line)
+    log_uart_write_str                       0x080014d9   Thumb Code   124  log_uart.o(.text.log_uart_write_str)
+    log_uart_write_u32                       0x08001555   Thumb Code   168  log_uart.o(.text.log_uart_write_u32)
+    main                                     0x080015fd   Thumb Code   120  main.o(.text.main)
+    nvic_priority_group_set                  0x08001701   Thumb Code    20  gd32f4xx_misc.o(.text.nvic_priority_group_set)
+    oled_i2c_clear                           0x08001715   Thumb Code     6  oled_i2c.o(.text.oled_i2c_clear)
+    oled_i2c_draw_text_line                  0x0800171d   Thumb Code   320  oled_i2c.o(.text.oled_i2c_draw_text_line)
+    oled_i2c_fill                            0x08001875   Thumb Code   112  oled_i2c.o(.text.oled_i2c_fill)
+    oled_i2c_init                            0x080018e5   Thumb Code   176  oled_i2c.o(.text.oled_i2c_init)
+    pvPortMalloc                             0x08001be5   Thumb Code   496  heap_4.o(.text.pvPortMalloc)
+    pxPortInitialiseStack                    0x08001dd5   Thumb Code    36  port.o(.text.pxPortInitialiseStack)
+    rcu_clock_freq_get                       0x08001df9   Thumb Code   172  gd32f4xx_rcu.o(.text.rcu_clock_freq_get)
+    rcu_periph_clock_enable                  0x08001eb5   Thumb Code    30  gd32f4xx_rcu.o(.text.rcu_periph_clock_enable)
+    rcu_periph_reset_disable                 0x08001ed5   Thumb Code    32  gd32f4xx_rcu.o(.text.rcu_periph_reset_disable)
+    rcu_periph_reset_enable                  0x08001ef5   Thumb Code    30  gd32f4xx_rcu.o(.text.rcu_periph_reset_enable)
+    seg188_app_init                          0x08001f2d   Thumb Code   104  seg188_app.o(.text.seg188_app_init)
+    seg188_app_release                       0x08001fc1   Thumb Code     4  seg188_app.o(.text.seg188_app_release)
+    seg188_app_scan_tick                     0x08001fc5   Thumb Code     4  seg188_app.o(.text.seg188_app_scan_tick)
+    seg188_app_update                        0x08001fc9   Thumb Code    44  seg188_app.o(.text.seg188_app_update)
+    seg188_get_state                         0x08001ff5   Thumb Code    12  seg188.o(.text.seg188_get_state)
+    seg188_init                              0x08002001   Thumb Code   196  seg188.o(.text.seg188_init)
+    seg188_release                           0x080020c5   Thumb Code    30  seg188.o(.text.seg188_release)
+    seg188_scan_step                         0x080020e5   Thumb Code   180  seg188.o(.text.seg188_scan_step)
+    seg188_set_state                         0x080021a1   Thumb Code    20  seg188.o(.text.seg188_set_state)
+    spi_enable                               0x080021b5   Thumb Code    10  gd32f4xx_spi.o(.text.spi_enable)
+    spi_i2s_data_transmit                    0x080021c1   Thumb Code     4  gd32f4xx_spi.o(.text.spi_i2s_data_transmit)
+    spi_i2s_deinit                           0x080021c5   Thumb Code   140  gd32f4xx_spi.o(.text.spi_i2s_deinit)
+    spi_i2s_flag_get                         0x08002251   Thumb Code    10  gd32f4xx_spi.o(.text.spi_i2s_flag_get)
+    spi_init                                 0x0800225d   Thumb Code    52  gd32f4xx_spi.o(.text.spi_init)
+    spi_struct_para_init                     0x08002291   Thumb Code    18  gd32f4xx_spi.o(.text.spi_struct_para_init)
+    usart_baudrate_set                       0x080022a5   Thumb Code   190  gd32f4xx_usart.o(.text.usart_baudrate_set)
+    usart_data_transmit                      0x08002365   Thumb Code     8  gd32f4xx_usart.o(.text.usart_data_transmit)
+    usart_deinit                             0x0800236d   Thumb Code   200  gd32f4xx_usart.o(.text.usart_deinit)
+    usart_enable                             0x08002435   Thumb Code    10  gd32f4xx_usart.o(.text.usart_enable)
+    usart_flag_get                           0x08002441   Thumb Code    16  gd32f4xx_usart.o(.text.usart_flag_get)
+    usart_parity_config                      0x08002451   Thumb Code    16  gd32f4xx_usart.o(.text.usart_parity_config)
+    usart_receive_config                     0x08002461   Thumb Code    12  gd32f4xx_usart.o(.text.usart_receive_config)
+    usart_stop_bit_set                       0x0800246d   Thumb Code    16  gd32f4xx_usart.o(.text.usart_stop_bit_set)
+    usart_transmit_config                    0x0800247d   Thumb Code    12  gd32f4xx_usart.o(.text.usart_transmit_config)
+    usart_word_length_set                    0x08002489   Thumb Code    16  gd32f4xx_usart.o(.text.usart_word_length_set)
+    uxListRemove                             0x08002499   Thumb Code    34  list.o(.text.uxListRemove)
+    vApplicationTickHook                     0x080024bd   Thumb Code     4  main.o(.text.vApplicationTickHook)
+    vListInitialise                          0x080024c1   Thumb Code    22  list.o(.text.vListInitialise)
+    vListInitialiseItem                      0x080024d9   Thumb Code     6  list.o(.text.vListInitialiseItem)
+    vListInsert                              0x080024e1   Thumb Code    58  list.o(.text.vListInsert)
+    vListInsertEnd                           0x0800251d   Thumb Code    26  list.o(.text.vListInsertEnd)
+    vPortEnterCritical                       0x0800254d   Thumb Code    70  port.o(.text.vPortEnterCritical)
+    vPortExitCritical                        0x08002595   Thumb Code    46  port.o(.text.vPortExitCritical)
+    vPortFree                                0x080025c5   Thumb Code   278  heap_4.o(.text.vPortFree)
+    vPortSVCHandler                          0x080026e1   Thumb Code    36  port.o(.text.vPortSVCHandler)
+    vPortSetupTimerInterrupt                 0x08002705   Thumb Code    52  port.o(.text.vPortSetupTimerInterrupt)
+    vTaskDelay                               0x08002739   Thumb Code   206  tasks.o(.text.vTaskDelay)
+    vTaskStartScheduler                      0x08002809   Thumb Code   150  tasks.o(.text.vTaskStartScheduler)
+    vTaskSuspend                             0x080028a1   Thumb Code   402  tasks.o(.text.vTaskSuspend)
+    vTaskSuspendAll                          0x08002a35   Thumb Code    16  tasks.o(.text.vTaskSuspendAll)
+    vTaskSwitchContext                       0x08002a45   Thumb Code   134  tasks.o(.text.vTaskSwitchContext)
+    ws2812_app_init                          0x08002acd   Thumb Code   108  ws2812_app.o(.text.ws2812_app_init)
+    ws2812_app_task                          0x08002b55   Thumb Code   124  ws2812_app.o(.text.ws2812_app_task)
+    ws2812_clear                             0x08002bd1   Thumb Code   228  ws2812.o(.text.ws2812_clear)
+    ws2812_init                              0x08002cb5   Thumb Code   148  ws2812.o(.text.ws2812_init)
+    ws2812_write                             0x08002d49   Thumb Code   446  ws2812.o(.text.ws2812_write)
+    xPortPendSVHandler                       0x08002f11   Thumb Code   100  port.o(.text.xPortPendSVHandler)
+    xPortStartScheduler                      0x08002f75   Thumb Code   350  port.o(.text.xPortStartScheduler)
+    xPortSysTickHandler                      0x080030d5   Thumb Code    46  port.o(.text.xPortSysTickHandler)
+    xTaskCreate                              0x08003105   Thumb Code   494  tasks.o(.text.xTaskCreate)
+    xTaskDelayUntil                          0x080032f5   Thumb Code   306  tasks.o(.text.xTaskDelayUntil)
+    xTaskGetSchedulerState                   0x08003429   Thumb Code    38  tasks.o(.text.xTaskGetSchedulerState)
+    xTaskGetTickCount                        0x08003451   Thumb Code    12  tasks.o(.text.xTaskGetTickCount)
+    xTaskIncrementTick                       0x0800345d   Thumb Code   472  tasks.o(.text.xTaskIncrementTick)
+    xTaskResumeAll                           0x08003635   Thumb Code   388  tasks.o(.text.xTaskResumeAll)
+    xl7219_app_init                          0x080037b9   Thumb Code   108  xl7219_app.o(.text.xl7219_app_init)
+    xl7219_app_task                          0x08003875   Thumb Code     2  xl7219_app.o(.text.xl7219_app_task)
+    xl7219_init                              0x08003879   Thumb Code   348  xl7219.o(.text.xl7219_init)
+    xl7219_set_display_test                  0x080039d5   Thumb Code    16  xl7219.o(.text.xl7219_set_display_test)
+    xl7219_set_intensity                     0x080039e5   Thumb Code    10  xl7219.o(.text.xl7219_set_intensity)
+    xl7219_write_register                    0x080039f1   Thumb Code   168  xl7219.o(.text.xl7219_write_register)
+    __scatterload_copy                       0x08003a99   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x08003aa7   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x08003aa9   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    Region$$Table$$Base                      0x08003d3c   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x08003d5c   Number         0  anon$$obj.o(Region$$Table)
     SystemCoreClock                          0x20000000   Data           4  system_gd32f4xx.o(.data.SystemCoreClock)
     g_seg188_app_status                      0x20000004   Data           4  seg188_app.o(.data.g_seg188_app_status)
     g_xl7219_app_status                      0x20000008   Data          10  xl7219_app.o(.data.g_xl7219_app_status)
     g_adc_key_app_status                     0x20000024   Data           6  adc_key_app.o(.bss.g_adc_key_app_status)
     pxCurrentTCB                             0x20000030   Data           4  tasks.o(.bss.pxCurrentTCB)
-    __initial_sp                             0x20005658   Data           0  startup_gd32f407_427.o(STACK)
+    __initial_sp                             0x20005660   Data           0  startup_gd32f407_427.o(STACK)
 
 
 
@@ -3096,26 +3112,26 @@ Memory Map of the image
 
   Image Entry point : 0x08000189
 
-  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00003c40, Max: 0x00060000, ABSOLUTE)
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00003d80, Max: 0x00060000, ABSOLUTE)
 
-    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x00003c1c, Max: 0x00060000, ABSOLUTE)
+    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x00003d5c, Max: 0x00060000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
-    0x08000000   0x08000000   0x00000188   Data   RO          383    RESET               startup_gd32f407_427.o
-    0x08000188   0x08000188   0x00000000   Code   RO         1515  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
-    0x08000188   0x08000188   0x00000004   Code   RO         1524    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
-    0x0800018c   0x0800018c   0x00000004   Code   RO         1527    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
-    0x08000190   0x08000190   0x00000000   Code   RO         1529    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
-    0x08000190   0x08000190   0x00000000   Code   RO         1531    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
-    0x08000190   0x08000190   0x00000008   Code   RO         1532    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
-    0x08000198   0x08000198   0x00000000   Code   RO         1534    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
-    0x08000198   0x08000198   0x00000000   Code   RO         1536    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
-    0x08000198   0x08000198   0x00000004   Code   RO         1525    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
-    0x0800019c   0x0800019c   0x00000024   Code   RO          384    .text               startup_gd32f407_427.o
-    0x080001c0   0x080001c0   0x00000024   Code   RO         1518    .text               mc_w.l(memcpya.o)
-    0x080001e4   0x080001e4   0x00000024   Code   RO         1520    .text               mc_w.l(memseta.o)
-    0x08000208   0x08000208   0x00000030   Code   RO         1538    .text               mc_w.l(init.o)
+    0x08000000   0x08000000   0x00000188   Data   RO          387    RESET               startup_gd32f407_427.o
+    0x08000188   0x08000188   0x00000000   Code   RO         1519  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x08000188   0x08000188   0x00000004   Code   RO         1528    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x0800018c   0x0800018c   0x00000004   Code   RO         1531    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x08000190   0x08000190   0x00000000   Code   RO         1533    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x08000190   0x08000190   0x00000000   Code   RO         1535    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x08000190   0x08000190   0x00000008   Code   RO         1536    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x08000198   0x08000198   0x00000000   Code   RO         1538    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
+    0x08000198   0x08000198   0x00000000   Code   RO         1540    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
+    0x08000198   0x08000198   0x00000004   Code   RO         1529    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x0800019c   0x0800019c   0x00000024   Code   RO          388    .text               startup_gd32f407_427.o
+    0x080001c0   0x080001c0   0x00000024   Code   RO         1522    .text               mc_w.l(memcpya.o)
+    0x080001e4   0x080001e4   0x00000024   Code   RO         1524    .text               mc_w.l(memseta.o)
+    0x08000208   0x08000208   0x00000030   Code   RO         1542    .text               mc_w.l(init.o)
     0x08000238   0x08000238   0x00000002   Code   RO            8    .text.BusFault_Handler  gd32f4xx_it.o
     0x0800023a   0x0800023a   0x00000002   PAD
     0x0800023c   0x0800023c   0x00000002   Code   RO           14    .text.DebugMon_Handler  gd32f4xx_it.o
@@ -3132,25 +3148,25 @@ Memory Map of the image
     0x08000254   0x08000254   0x00000004   Code   RO           12    .text.SVC_Handler   gd32f4xx_it.o
     0x08000258   0x08000258   0x0000001a   Code   RO           18    .text.SysTick_Handler  gd32f4xx_it.o
     0x08000272   0x08000272   0x00000002   PAD
-    0x08000274   0x08000274   0x00000156   Code   RO          391    .text.SystemInit    system_gd32f4xx.o
+    0x08000274   0x08000274   0x00000156   Code   RO          395    .text.SystemInit    system_gd32f4xx.o
     0x080003ca   0x080003ca   0x00000002   PAD
     0x080003cc   0x080003cc   0x00000002   Code   RO           10    .text.UsageFault_Handler  gd32f4xx_it.o
     0x080003ce   0x080003ce   0x00000002   PAD
-    0x080003d0   0x080003d0   0x00000020   Code   RO          416    .text.adc_calibration_enable  gd32f4xx_adc.o
-    0x080003f0   0x080003f0   0x00000046   Code   RO          438    .text.adc_channel_length_config  gd32f4xx_adc.o
+    0x080003d0   0x080003d0   0x00000020   Code   RO          420    .text.adc_calibration_enable  gd32f4xx_adc.o
+    0x080003f0   0x080003f0   0x00000046   Code   RO          442    .text.adc_channel_length_config  gd32f4xx_adc.o
     0x08000436   0x08000436   0x00000002   PAD
-    0x08000438   0x08000438   0x00000018   Code   RO          406    .text.adc_clock_config  gd32f4xx_adc.o
-    0x08000450   0x08000450   0x00000012   Code   RO          410    .text.adc_data_alignment_config  gd32f4xx_adc.o
+    0x08000438   0x08000438   0x00000018   Code   RO          410    .text.adc_clock_config  gd32f4xx_adc.o
+    0x08000450   0x08000450   0x00000012   Code   RO          414    .text.adc_data_alignment_config  gd32f4xx_adc.o
     0x08000462   0x08000462   0x00000002   PAD
-    0x08000464   0x08000464   0x00000012   Code   RO          412    .text.adc_enable    gd32f4xx_adc.o
+    0x08000464   0x08000464   0x00000012   Code   RO          416    .text.adc_enable    gd32f4xx_adc.o
     0x08000476   0x08000476   0x00000002   PAD
-    0x08000478   0x08000478   0x0000001e   Code   RO          452    .text.adc_end_of_conversion_config  gd32f4xx_adc.o
+    0x08000478   0x08000478   0x0000001e   Code   RO          456    .text.adc_end_of_conversion_config  gd32f4xx_adc.o
     0x08000496   0x08000496   0x00000002   PAD
-    0x08000498   0x08000498   0x0000002e   Code   RO          448    .text.adc_external_trigger_config  gd32f4xx_adc.o
+    0x08000498   0x08000498   0x0000002e   Code   RO          452    .text.adc_external_trigger_config  gd32f4xx_adc.o
     0x080004c6   0x080004c6   0x00000002   PAD
-    0x080004c8   0x080004c8   0x0000000a   Code   RO          470    .text.adc_flag_clear  gd32f4xx_adc.o
+    0x080004c8   0x080004c8   0x0000000a   Code   RO          474    .text.adc_flag_clear  gd32f4xx_adc.o
     0x080004d2   0x080004d2   0x00000002   PAD
-    0x080004d4   0x080004d4   0x0000000a   Code   RO          468    .text.adc_flag_get  gd32f4xx_adc.o
+    0x080004d4   0x080004d4   0x0000000a   Code   RO          472    .text.adc_flag_get  gd32f4xx_adc.o
     0x080004de   0x080004de   0x00000002   PAD
     0x080004e0   0x080004e0   0x0000000a   Code   RO           91    .text.adc_key_app_get_status  adc_key_app.o
     0x080004ea   0x080004ea   0x00000002   PAD
@@ -3164,254 +3180,255 @@ Memory Map of the image
     0x0800077c   0x0800077c   0x000000a0   Code   RO           71    .text.adc_key_poll  adc_key.o
     0x0800081c   0x0800081c   0x00000076   Code   RO           65    .text.adc_key_read_raw  adc_key.o
     0x08000892   0x08000892   0x00000002   PAD
-    0x08000894   0x08000894   0x00000010   Code   RO          420    .text.adc_resolution_config  gd32f4xx_adc.o
-    0x080008a4   0x080008a4   0x00000074   Code   RO          440    .text.adc_routine_channel_config  gd32f4xx_adc.o
-    0x08000918   0x08000918   0x00000006   Code   RO          454    .text.adc_routine_data_read  gd32f4xx_adc.o
+    0x08000894   0x08000894   0x00000010   Code   RO          424    .text.adc_resolution_config  gd32f4xx_adc.o
+    0x080008a4   0x080008a4   0x00000074   Code   RO          444    .text.adc_routine_channel_config  gd32f4xx_adc.o
+    0x08000918   0x08000918   0x00000006   Code   RO          458    .text.adc_routine_data_read  gd32f4xx_adc.o
     0x0800091e   0x0800091e   0x00000002   PAD
-    0x08000920   0x08000920   0x0000001c   Code   RO          450    .text.adc_software_trigger_enable  gd32f4xx_adc.o
-    0x0800093c   0x0800093c   0x0000005a   Code   RO          408    .text.adc_special_function_config  gd32f4xx_adc.o
+    0x08000920   0x08000920   0x0000001c   Code   RO          454    .text.adc_software_trigger_enable  gd32f4xx_adc.o
+    0x0800093c   0x0800093c   0x0000005a   Code   RO          412    .text.adc_special_function_config  gd32f4xx_adc.o
     0x08000996   0x08000996   0x00000002   PAD
-    0x08000998   0x08000998   0x00000018   Code   RO          484    .text.adc_sync_mode_config  gd32f4xx_adc.o
-    0x080009b0   0x080009b0   0x00000004   Code   RO          261    .text.app_demo_init  app_demo.o
-    0x080009b4   0x080009b4   0x00000004   Code   RO          265    .text.app_demo_loop_period_ms  app_demo.o
+    0x08000998   0x08000998   0x00000018   Code   RO          488    .text.adc_sync_mode_config  gd32f4xx_adc.o
+    0x080009b0   0x080009b0   0x00000004   Code   RO          265    .text.app_demo_init  app_demo.o
+    0x080009b4   0x080009b4   0x00000004   Code   RO          269    .text.app_demo_loop_period_ms  app_demo.o
     0x080009b8   0x080009b8   0x000000c4   Code   RO           50    .text.app_demo_rtos_task  main.o
-    0x08000a7c   0x08000a7c   0x00000006   Code   RO          263    .text.app_demo_task  app_demo.o
+    0x08000a7c   0x08000a7c   0x00000006   Code   RO          267    .text.app_demo_task  app_demo.o
     0x08000a82   0x08000a82   0x00000002   PAD
     0x08000a84   0x08000a84   0x00000018   Code   RO           35    .text.delay_decrement  systick.o
-    0x08000a9c   0x08000a9c   0x0000006e   Code   RO          526    .text.gpio_af_set   gd32f4xx_gpio.o
+    0x08000a9c   0x08000a9c   0x0000006e   Code   RO          530    .text.gpio_af_set   gd32f4xx_gpio.o
     0x08000b0a   0x08000b0a   0x00000002   PAD
-    0x08000b0c   0x08000b0c   0x00000004   Code   RO          512    .text.gpio_bit_reset  gd32f4xx_gpio.o
-    0x08000b10   0x08000b10   0x00000004   Code   RO          510    .text.gpio_bit_set  gd32f4xx_gpio.o
-    0x08000b14   0x08000b14   0x00000054   Code   RO          506    .text.gpio_mode_set  gd32f4xx_gpio.o
-    0x08000b68   0x08000b68   0x00000046   Code   RO          508    .text.gpio_output_options_set  gd32f4xx_gpio.o
+    0x08000b0c   0x08000b0c   0x00000004   Code   RO          516    .text.gpio_bit_reset  gd32f4xx_gpio.o
+    0x08000b10   0x08000b10   0x00000004   Code   RO          514    .text.gpio_bit_set  gd32f4xx_gpio.o
+    0x08000b14   0x08000b14   0x00000054   Code   RO          510    .text.gpio_mode_set  gd32f4xx_gpio.o
+    0x08000b68   0x08000b68   0x00000046   Code   RO          512    .text.gpio_output_options_set  gd32f4xx_gpio.o
     0x08000bae   0x08000bae   0x00000002   PAD
-    0x08000bb0   0x08000bb0   0x00000180   Code   RO          274    .text.gun_module_init  gun_module.o
-    0x08000d30   0x08000d30   0x000000c8   Code   RO          278    .text.gun_module_log_snapshot  gun_module.o
-    0x08000df8   0x08000df8   0x0000030c   Code   RO          276    .text.gun_module_oled_refresh  gun_module.o
-    0x08001104   0x08001104   0x00000138   Code   RO          280    .text.gun_module_task  gun_module.o
-    0x0800123c   0x0800123c   0x0000000c   Code   RO         1001    .text.i2c_ack_config  gd32f4xx_i2c.o
-    0x08001248   0x08001248   0x000000d6   Code   RO          995    .text.i2c_clock_config  gd32f4xx_i2c.o
-    0x0800131e   0x0800131e   0x00000002   PAD
-    0x08001320   0x08001320   0x00000004   Code   RO         1019    .text.i2c_data_transmit  gd32f4xx_i2c.o
-    0x08001324   0x08001324   0x00000048   Code   RO          993    .text.i2c_deinit    gd32f4xx_i2c.o
-    0x0800136c   0x0800136c   0x0000000a   Code   RO         1011    .text.i2c_enable    gd32f4xx_i2c.o
-    0x08001376   0x08001376   0x00000002   PAD
-    0x08001378   0x08001378   0x00000026   Code   RO         1059    .text.i2c_flag_clear  gd32f4xx_i2c.o
-    0x0800139e   0x0800139e   0x00000002   PAD
-    0x080013a0   0x080013a0   0x00000010   Code   RO         1057    .text.i2c_flag_get  gd32f4xx_i2c.o
-    0x080013b0   0x080013b0   0x0000000e   Code   RO         1005    .text.i2c_master_addressing  gd32f4xx_i2c.o
-    0x080013be   0x080013be   0x00000002   PAD
-    0x080013c0   0x080013c0   0x0000001a   Code   RO          997    .text.i2c_mode_addr_config  gd32f4xx_i2c.o
-    0x080013da   0x080013da   0x00000002   PAD
-    0x080013dc   0x080013dc   0x0000000a   Code   RO         1015    .text.i2c_start_on_bus  gd32f4xx_i2c.o
-    0x080013e6   0x080013e6   0x00000002   PAD
-    0x080013e8   0x080013e8   0x0000000a   Code   RO         1017    .text.i2c_stop_on_bus  gd32f4xx_i2c.o
-    0x080013f2   0x080013f2   0x00000002   PAD
-    0x080013f4   0x080013f4   0x00000094   Code   RO          298    .text.log_uart_init  log_uart.o
-    0x08001488   0x08001488   0x00000038   Code   RO          300    .text.log_uart_write_char  log_uart.o
-    0x080014c0   0x080014c0   0x00000014   Code   RO          306    .text.log_uart_write_line  log_uart.o
-    0x080014d4   0x080014d4   0x0000007c   Code   RO          302    .text.log_uart_write_str  log_uart.o
-    0x08001550   0x08001550   0x000000a8   Code   RO          304    .text.log_uart_write_u32  log_uart.o
-    0x080015f8   0x080015f8   0x00000104   Code   RO           48    .text.main          main.o
-    0x080016fc   0x080016fc   0x00000014   Code   RO          645    .text.nvic_priority_group_set  gd32f4xx_misc.o
-    0x08001710   0x08001710   0x00000006   Code   RO          320    .text.oled_i2c_clear  oled_i2c.o
-    0x08001716   0x08001716   0x00000002   PAD
-    0x08001718   0x08001718   0x00000158   Code   RO          326    .text.oled_i2c_draw_text_line  oled_i2c.o
-    0x08001870   0x08001870   0x00000070   Code   RO          316    .text.oled_i2c_fill  oled_i2c.o
-    0x080018e0   0x080018e0   0x000000cc   Code   RO          328    .text.oled_i2c_init  oled_i2c.o
-    0x080019ac   0x080019ac   0x000000a4   Code   RO          330    .text.oled_i2c_wait_flag  oled_i2c.o
-    0x08001a50   0x08001a50   0x000000ba   Code   RO          318    .text.oled_i2c_write  oled_i2c.o
-    0x08001b0a   0x08001b0a   0x00000002   PAD
-    0x08001b0c   0x08001b0c   0x00000076   Code   RO         1343    .text.prvIdleTask   tasks.o
-    0x08001b82   0x08001b82   0x00000002   PAD
-    0x08001b84   0x08001b84   0x00000028   Code   RO         1460    .text.prvPortStartFirstTask  port.o
-    0x08001bac   0x08001bac   0x00000032   Code   RO         1450    .text.prvTaskExitError  port.o
-    0x08001bde   0x08001bde   0x00000002   PAD
-    0x08001be0   0x08001be0   0x000001f0   Code   RO         1485    .text.pvPortMalloc  heap_4.o
-    0x08001dd0   0x08001dd0   0x00000024   Code   RO         1448    .text.pxPortInitialiseStack  port.o
-    0x08001df4   0x08001df4   0x000000bc   Code   RO          624    .text.rcu_clock_freq_get  gd32f4xx_rcu.o
-    0x08001eb0   0x08001eb0   0x0000001e   Code   RO          546    .text.rcu_periph_clock_enable  gd32f4xx_rcu.o
-    0x08001ece   0x08001ece   0x00000002   PAD
-    0x08001ed0   0x08001ed0   0x00000020   Code   RO          556    .text.rcu_periph_reset_disable  gd32f4xx_rcu.o
-    0x08001ef0   0x08001ef0   0x0000001e   Code   RO          554    .text.rcu_periph_reset_enable  gd32f4xx_rcu.o
-    0x08001f0e   0x08001f0e   0x00000002   PAD
-    0x08001f10   0x08001f10   0x00000018   Code   RO           52    .text.rtos_heartbeat_task  main.o
-    0x08001f28   0x08001f28   0x00000094   Code   RO          241    .text.seg188_app_init  seg188_app.o
-    0x08001fbc   0x08001fbc   0x00000004   Code   RO          247    .text.seg188_app_scan_tick  seg188_app.o
-    0x08001fc0   0x08001fc0   0x0000002c   Code   RO          245    .text.seg188_app_update  seg188_app.o
-    0x08001fec   0x08001fec   0x0000000c   Code   RO          227    .text.seg188_get_state  seg188.o
-    0x08001ff8   0x08001ff8   0x000000c4   Code   RO          217    .text.seg188_init   seg188.o
-    0x080020bc   0x080020bc   0x000000bc   Code   RO          229    .text.seg188_scan_step  seg188.o
-    0x08002178   0x08002178   0x00000014   Code   RO          225    .text.seg188_set_state  seg188.o
-    0x0800218c   0x0800218c   0x0000000a   Code   RO         1083    .text.spi_enable    gd32f4xx_spi.o
-    0x08002196   0x08002196   0x00000002   PAD
-    0x08002198   0x08002198   0x00000004   Code   RO         1109    .text.spi_i2s_data_transmit  gd32f4xx_spi.o
-    0x0800219c   0x0800219c   0x0000008c   Code   RO         1077    .text.spi_i2s_deinit  gd32f4xx_spi.o
-    0x08002228   0x08002228   0x0000000a   Code   RO         1149    .text.spi_i2s_flag_get  gd32f4xx_spi.o
-    0x08002232   0x08002232   0x00000002   PAD
-    0x08002234   0x08002234   0x00000034   Code   RO         1081    .text.spi_init      gd32f4xx_spi.o
-    0x08002268   0x08002268   0x00000012   Code   RO         1079    .text.spi_struct_para_init  gd32f4xx_spi.o
-    0x0800227a   0x0800227a   0x00000002   PAD
-    0x0800227c   0x0800227c   0x000000be   Code   RO          725    .text.usart_baudrate_set  gd32f4xx_usart.o
-    0x0800233a   0x0800233a   0x00000002   PAD
-    0x0800233c   0x0800233c   0x00000008   Code   RO          755    .text.usart_data_transmit  gd32f4xx_usart.o
-    0x08002344   0x08002344   0x000000c8   Code   RO          723    .text.usart_deinit  gd32f4xx_usart.o
-    0x0800240c   0x0800240c   0x0000000a   Code   RO          733    .text.usart_enable  gd32f4xx_usart.o
-    0x08002416   0x08002416   0x00000002   PAD
-    0x08002418   0x08002418   0x00000010   Code   RO          821    .text.usart_flag_get  gd32f4xx_usart.o
-    0x08002428   0x08002428   0x00000010   Code   RO          727    .text.usart_parity_config  gd32f4xx_usart.o
-    0x08002438   0x08002438   0x0000000c   Code   RO          739    .text.usart_receive_config  gd32f4xx_usart.o
-    0x08002444   0x08002444   0x00000010   Code   RO          731    .text.usart_stop_bit_set  gd32f4xx_usart.o
-    0x08002454   0x08002454   0x0000000c   Code   RO          737    .text.usart_transmit_config  gd32f4xx_usart.o
-    0x08002460   0x08002460   0x00000010   Code   RO          729    .text.usart_word_length_set  gd32f4xx_usart.o
-    0x08002470   0x08002470   0x00000022   Code   RO         1438    .text.uxListRemove  list.o
-    0x08002492   0x08002492   0x00000002   PAD
-    0x08002494   0x08002494   0x00000004   Code   RO           46    .text.vApplicationTickHook  main.o
-    0x08002498   0x08002498   0x00000016   Code   RO         1430    .text.vListInitialise  list.o
-    0x080024ae   0x080024ae   0x00000002   PAD
-    0x080024b0   0x080024b0   0x00000006   Code   RO         1432    .text.vListInitialiseItem  list.o
-    0x080024b6   0x080024b6   0x00000002   PAD
-    0x080024b8   0x080024b8   0x0000003a   Code   RO         1436    .text.vListInsert   list.o
-    0x080024f2   0x080024f2   0x00000002   PAD
-    0x080024f4   0x080024f4   0x0000001a   Code   RO         1434    .text.vListInsertEnd  list.o
-    0x0800250e   0x0800250e   0x00000002   PAD
-    0x08002510   0x08002510   0x00000014   Code   RO         1458    .text.vPortEnableVFP  port.o
-    0x08002524   0x08002524   0x00000046   Code   RO         1464    .text.vPortEnterCritical  port.o
-    0x0800256a   0x0800256a   0x00000002   PAD
-    0x0800256c   0x0800256c   0x0000002e   Code   RO         1466    .text.vPortExitCritical  port.o
-    0x0800259a   0x0800259a   0x00000002   PAD
-    0x0800259c   0x0800259c   0x00000116   Code   RO         1487    .text.vPortFree     heap_4.o
-    0x080026b2   0x080026b2   0x0000000e   PAD
-    0x080026c0   0x080026c0   0x00000024   Code   RO         1452    .text.vPortSVCHandler  port.o
-    0x080026e4   0x080026e4   0x00000034   Code   RO         1456    .text.vPortSetupTimerInterrupt  port.o
-    0x08002718   0x08002718   0x000000ce   Code   RO         1259    .text.vTaskDelay    tasks.o
-    0x080027e6   0x080027e6   0x00000002   PAD
-    0x080027e8   0x080027e8   0x00000096   Code   RO         1279    .text.vTaskStartScheduler  tasks.o
-    0x0800287e   0x0800287e   0x00000002   PAD
-    0x08002880   0x08002880   0x00000192   Code   RO         1271    .text.vTaskSuspend  tasks.o
-    0x08002a12   0x08002a12   0x00000002   PAD
-    0x08002a14   0x08002a14   0x00000010   Code   RO         1253    .text.vTaskSuspendAll  tasks.o
-    0x08002a24   0x08002a24   0x00000086   Code   RO         1273    .text.vTaskSwitchContext  tasks.o
-    0x08002aaa   0x08002aaa   0x00000002   PAD
-    0x08002aac   0x08002aac   0x00000084   Code   RO          362    .text.ws2812_app_init  ws2812_app.o
-    0x08002b30   0x08002b30   0x00000002   Code   RO          366    .text.ws2812_app_task  ws2812_app.o
-    0x08002b32   0x08002b32   0x00000002   PAD
-    0x08002b34   0x08002b34   0x000000be   Code   RO          345    .text.ws2812_clear  ws2812.o
-    0x08002bf2   0x08002bf2   0x00000002   PAD
-    0x08002bf4   0x08002bf4   0x0000006e   Code   RO          343    .text.ws2812_init   ws2812.o
-    0x08002c62   0x08002c62   0x00000002   PAD
-    0x08002c64   0x08002c64   0x000000a8   Code   RO          349    .text.ws2812_send_byte  ws2812.o
-    0x08002d0c   0x08002d0c   0x000000b6   Code   RO          347    .text.ws2812_write  ws2812.o
-    0x08002dc2   0x08002dc2   0x0000000e   PAD
-    0x08002dd0   0x08002dd0   0x00000064   Code   RO         1468    .text.xPortPendSVHandler  port.o
-    0x08002e34   0x08002e34   0x0000015e   Code   RO         1454    .text.xPortStartScheduler  port.o
-    0x08002f92   0x08002f92   0x00000002   PAD
-    0x08002f94   0x08002f94   0x0000002e   Code   RO         1470    .text.xPortSysTickHandler  port.o
-    0x08002fc2   0x08002fc2   0x00000002   PAD
-    0x08002fc4   0x08002fc4   0x000001ee   Code   RO         1247    .text.xTaskCreate   tasks.o
-    0x080031b2   0x080031b2   0x00000002   PAD
-    0x080031b4   0x080031b4   0x00000132   Code   RO         1251    .text.xTaskDelayUntil  tasks.o
-    0x080032e6   0x080032e6   0x00000002   PAD
-    0x080032e8   0x080032e8   0x00000026   Code   RO         1315    .text.xTaskGetSchedulerState  tasks.o
-    0x0800330e   0x0800330e   0x00000002   PAD
-    0x08003310   0x08003310   0x0000000c   Code   RO         1285    .text.xTaskGetTickCount  tasks.o
-    0x0800331c   0x0800331c   0x000001d8   Code   RO         1283    .text.xTaskIncrementTick  tasks.o
-    0x080034f4   0x080034f4   0x00000184   Code   RO         1257    .text.xTaskResumeAll  tasks.o
-    0x08003678   0x08003678   0x000000bc   Code   RO          201    .text.xl7219_app_init  xl7219_app.o
-    0x08003734   0x08003734   0x00000002   Code   RO          203    .text.xl7219_app_task  xl7219_app.o
-    0x08003736   0x08003736   0x00000002   PAD
-    0x08003738   0x08003738   0x0000015c   Code   RO          170    .text.xl7219_init   xl7219.o
-    0x08003894   0x08003894   0x00000010   Code   RO          180    .text.xl7219_set_display_test  xl7219.o
-    0x080038a4   0x080038a4   0x0000000a   Code   RO          176    .text.xl7219_set_intensity  xl7219.o
-    0x080038ae   0x080038ae   0x00000002   PAD
-    0x080038b0   0x080038b0   0x000000a8   Code   RO          184    .text.xl7219_write_register  xl7219.o
-    0x08003958   0x08003958   0x0000000e   Code   RO         1542    i.__scatterload_copy  mc_w.l(handlers.o)
-    0x08003966   0x08003966   0x00000002   Code   RO         1543    i.__scatterload_null  mc_w.l(handlers.o)
-    0x08003968   0x08003968   0x0000000e   Code   RO         1544    i.__scatterload_zeroinit  mc_w.l(handlers.o)
-    0x08003976   0x08003976   0x00000002   PAD
-    0x08003978   0x08003978   0x0000000c   Data   RO          289    .rodata..Lswitch.table.gun_module_log_snapshot  gun_module.o
-    0x08003984   0x08003984   0x00000008   Data   RO          636    .rodata.cst8        gd32f4xx_rcu.o
-    0x0800398c   0x0800398c   0x00000032   Data   RO          333    .rodata.oled_i2c_font5x7_get.glyph_digit  oled_i2c.o
-    0x080039be   0x080039be   0x00000005   Data   RO          332    .rodata.oled_i2c_font5x7_get.glyph_space  oled_i2c.o
-    0x080039c3   0x080039c3   0x00000082   Data   RO          334    .rodata.oled_i2c_font5x7_get.glyph_upper  oled_i2c.o
-    0x08003a45   0x08003a45   0x00000003   PAD
-    0x08003a48   0x08003a48   0x0000002c   Data   RO           96    .rodata.s_adc_key_config  adc_key_app.o
-    0x08003a74   0x08003a74   0x00000006   Data   RO           99    .rodata.s_adc_key_thresholds  adc_key_app.o
-    0x08003a7a   0x08003a7a   0x00000002   PAD
-    0x08003a7c   0x08003a7c   0x000000a0   Data   RO          232    .rodata.s_phase_map  seg188.o
-    0x08003b1c   0x08003b1c   0x00000020   Data   RO          252    .rodata.s_seg188_config  seg188_app.o
-    0x08003b3c   0x08003b3c   0x00000010   Data   RO          372    .rodata.s_ws2812_config  ws2812_app.o
-    0x08003b4c   0x08003b4c   0x00000024   Data   RO          208    .rodata.s_xl7219_config  xl7219_app.o
-    0x08003b70   0x08003b70   0x00000086   Data   RO          282    .rodata.str1.1      gun_module.o
-    0x08003bf6   0x08003bf6   0x00000002   PAD
-    0x08003bf8   0x08003bf8   0x00000004   Data   RO         1360    .rodata.uxTopUsedPriority  tasks.o
-    0x08003bfc   0x08003bfc   0x00000020   Data   RO         1541    Region$$Table       anon$$obj.o
+    0x08000bb0   0x08000bb0   0x00000180   Code   RO          278    .text.gun_module_init  gun_module.o
+    0x08000d30   0x08000d30   0x000000c8   Code   RO          282    .text.gun_module_log_snapshot  gun_module.o
+    0x08000df8   0x08000df8   0x0000030c   Code   RO          280    .text.gun_module_oled_refresh  gun_module.o
+    0x08001104   0x08001104   0x0000013c   Code   RO          284    .text.gun_module_task  gun_module.o
+    0x08001240   0x08001240   0x0000000c   Code   RO         1005    .text.i2c_ack_config  gd32f4xx_i2c.o
+    0x0800124c   0x0800124c   0x000000d6   Code   RO          999    .text.i2c_clock_config  gd32f4xx_i2c.o
+    0x08001322   0x08001322   0x00000002   PAD
+    0x08001324   0x08001324   0x00000004   Code   RO         1023    .text.i2c_data_transmit  gd32f4xx_i2c.o
+    0x08001328   0x08001328   0x00000048   Code   RO          997    .text.i2c_deinit    gd32f4xx_i2c.o
+    0x08001370   0x08001370   0x0000000a   Code   RO         1015    .text.i2c_enable    gd32f4xx_i2c.o
+    0x0800137a   0x0800137a   0x00000002   PAD
+    0x0800137c   0x0800137c   0x00000026   Code   RO         1063    .text.i2c_flag_clear  gd32f4xx_i2c.o
+    0x080013a2   0x080013a2   0x00000002   PAD
+    0x080013a4   0x080013a4   0x00000010   Code   RO         1061    .text.i2c_flag_get  gd32f4xx_i2c.o
+    0x080013b4   0x080013b4   0x0000000e   Code   RO         1009    .text.i2c_master_addressing  gd32f4xx_i2c.o
+    0x080013c2   0x080013c2   0x00000002   PAD
+    0x080013c4   0x080013c4   0x0000001a   Code   RO         1001    .text.i2c_mode_addr_config  gd32f4xx_i2c.o
+    0x080013de   0x080013de   0x00000002   PAD
+    0x080013e0   0x080013e0   0x0000000a   Code   RO         1019    .text.i2c_start_on_bus  gd32f4xx_i2c.o
+    0x080013ea   0x080013ea   0x00000002   PAD
+    0x080013ec   0x080013ec   0x0000000a   Code   RO         1021    .text.i2c_stop_on_bus  gd32f4xx_i2c.o
+    0x080013f6   0x080013f6   0x00000002   PAD
+    0x080013f8   0x080013f8   0x00000094   Code   RO          302    .text.log_uart_init  log_uart.o
+    0x0800148c   0x0800148c   0x00000038   Code   RO          304    .text.log_uart_write_char  log_uart.o
+    0x080014c4   0x080014c4   0x00000014   Code   RO          310    .text.log_uart_write_line  log_uart.o
+    0x080014d8   0x080014d8   0x0000007c   Code   RO          306    .text.log_uart_write_str  log_uart.o
+    0x08001554   0x08001554   0x000000a8   Code   RO          308    .text.log_uart_write_u32  log_uart.o
+    0x080015fc   0x080015fc   0x00000104   Code   RO           48    .text.main          main.o
+    0x08001700   0x08001700   0x00000014   Code   RO          649    .text.nvic_priority_group_set  gd32f4xx_misc.o
+    0x08001714   0x08001714   0x00000006   Code   RO          324    .text.oled_i2c_clear  oled_i2c.o
+    0x0800171a   0x0800171a   0x00000002   PAD
+    0x0800171c   0x0800171c   0x00000158   Code   RO          330    .text.oled_i2c_draw_text_line  oled_i2c.o
+    0x08001874   0x08001874   0x00000070   Code   RO          320    .text.oled_i2c_fill  oled_i2c.o
+    0x080018e4   0x080018e4   0x000000cc   Code   RO          332    .text.oled_i2c_init  oled_i2c.o
+    0x080019b0   0x080019b0   0x000000a4   Code   RO          334    .text.oled_i2c_wait_flag  oled_i2c.o
+    0x08001a54   0x08001a54   0x000000ba   Code   RO          322    .text.oled_i2c_write  oled_i2c.o
+    0x08001b0e   0x08001b0e   0x00000002   PAD
+    0x08001b10   0x08001b10   0x00000076   Code   RO         1347    .text.prvIdleTask   tasks.o
+    0x08001b86   0x08001b86   0x00000002   PAD
+    0x08001b88   0x08001b88   0x00000028   Code   RO         1464    .text.prvPortStartFirstTask  port.o
+    0x08001bb0   0x08001bb0   0x00000032   Code   RO         1454    .text.prvTaskExitError  port.o
+    0x08001be2   0x08001be2   0x00000002   PAD
+    0x08001be4   0x08001be4   0x000001f0   Code   RO         1489    .text.pvPortMalloc  heap_4.o
+    0x08001dd4   0x08001dd4   0x00000024   Code   RO         1452    .text.pxPortInitialiseStack  port.o
+    0x08001df8   0x08001df8   0x000000bc   Code   RO          628    .text.rcu_clock_freq_get  gd32f4xx_rcu.o
+    0x08001eb4   0x08001eb4   0x0000001e   Code   RO          550    .text.rcu_periph_clock_enable  gd32f4xx_rcu.o
+    0x08001ed2   0x08001ed2   0x00000002   PAD
+    0x08001ed4   0x08001ed4   0x00000020   Code   RO          560    .text.rcu_periph_reset_disable  gd32f4xx_rcu.o
+    0x08001ef4   0x08001ef4   0x0000001e   Code   RO          558    .text.rcu_periph_reset_enable  gd32f4xx_rcu.o
+    0x08001f12   0x08001f12   0x00000002   PAD
+    0x08001f14   0x08001f14   0x00000018   Code   RO           52    .text.rtos_heartbeat_task  main.o
+    0x08001f2c   0x08001f2c   0x00000094   Code   RO          243    .text.seg188_app_init  seg188_app.o
+    0x08001fc0   0x08001fc0   0x00000004   Code   RO          253    .text.seg188_app_release  seg188_app.o
+    0x08001fc4   0x08001fc4   0x00000004   Code   RO          249    .text.seg188_app_scan_tick  seg188_app.o
+    0x08001fc8   0x08001fc8   0x0000002c   Code   RO          247    .text.seg188_app_update  seg188_app.o
+    0x08001ff4   0x08001ff4   0x0000000c   Code   RO          227    .text.seg188_get_state  seg188.o
+    0x08002000   0x08002000   0x000000c4   Code   RO          217    .text.seg188_init   seg188.o
+    0x080020c4   0x080020c4   0x0000001e   Code   RO          229    .text.seg188_release  seg188.o
+    0x080020e2   0x080020e2   0x00000002   PAD
+    0x080020e4   0x080020e4   0x000000bc   Code   RO          231    .text.seg188_scan_step  seg188.o
+    0x080021a0   0x080021a0   0x00000014   Code   RO          225    .text.seg188_set_state  seg188.o
+    0x080021b4   0x080021b4   0x0000000a   Code   RO         1087    .text.spi_enable    gd32f4xx_spi.o
+    0x080021be   0x080021be   0x00000002   PAD
+    0x080021c0   0x080021c0   0x00000004   Code   RO         1113    .text.spi_i2s_data_transmit  gd32f4xx_spi.o
+    0x080021c4   0x080021c4   0x0000008c   Code   RO         1081    .text.spi_i2s_deinit  gd32f4xx_spi.o
+    0x08002250   0x08002250   0x0000000a   Code   RO         1153    .text.spi_i2s_flag_get  gd32f4xx_spi.o
+    0x0800225a   0x0800225a   0x00000002   PAD
+    0x0800225c   0x0800225c   0x00000034   Code   RO         1085    .text.spi_init      gd32f4xx_spi.o
+    0x08002290   0x08002290   0x00000012   Code   RO         1083    .text.spi_struct_para_init  gd32f4xx_spi.o
+    0x080022a2   0x080022a2   0x00000002   PAD
+    0x080022a4   0x080022a4   0x000000be   Code   RO          729    .text.usart_baudrate_set  gd32f4xx_usart.o
+    0x08002362   0x08002362   0x00000002   PAD
+    0x08002364   0x08002364   0x00000008   Code   RO          759    .text.usart_data_transmit  gd32f4xx_usart.o
+    0x0800236c   0x0800236c   0x000000c8   Code   RO          727    .text.usart_deinit  gd32f4xx_usart.o
+    0x08002434   0x08002434   0x0000000a   Code   RO          737    .text.usart_enable  gd32f4xx_usart.o
+    0x0800243e   0x0800243e   0x00000002   PAD
+    0x08002440   0x08002440   0x00000010   Code   RO          825    .text.usart_flag_get  gd32f4xx_usart.o
+    0x08002450   0x08002450   0x00000010   Code   RO          731    .text.usart_parity_config  gd32f4xx_usart.o
+    0x08002460   0x08002460   0x0000000c   Code   RO          743    .text.usart_receive_config  gd32f4xx_usart.o
+    0x0800246c   0x0800246c   0x00000010   Code   RO          735    .text.usart_stop_bit_set  gd32f4xx_usart.o
+    0x0800247c   0x0800247c   0x0000000c   Code   RO          741    .text.usart_transmit_config  gd32f4xx_usart.o
+    0x08002488   0x08002488   0x00000010   Code   RO          733    .text.usart_word_length_set  gd32f4xx_usart.o
+    0x08002498   0x08002498   0x00000022   Code   RO         1442    .text.uxListRemove  list.o
+    0x080024ba   0x080024ba   0x00000002   PAD
+    0x080024bc   0x080024bc   0x00000004   Code   RO           46    .text.vApplicationTickHook  main.o
+    0x080024c0   0x080024c0   0x00000016   Code   RO         1434    .text.vListInitialise  list.o
+    0x080024d6   0x080024d6   0x00000002   PAD
+    0x080024d8   0x080024d8   0x00000006   Code   RO         1436    .text.vListInitialiseItem  list.o
+    0x080024de   0x080024de   0x00000002   PAD
+    0x080024e0   0x080024e0   0x0000003a   Code   RO         1440    .text.vListInsert   list.o
+    0x0800251a   0x0800251a   0x00000002   PAD
+    0x0800251c   0x0800251c   0x0000001a   Code   RO         1438    .text.vListInsertEnd  list.o
+    0x08002536   0x08002536   0x00000002   PAD
+    0x08002538   0x08002538   0x00000014   Code   RO         1462    .text.vPortEnableVFP  port.o
+    0x0800254c   0x0800254c   0x00000046   Code   RO         1468    .text.vPortEnterCritical  port.o
+    0x08002592   0x08002592   0x00000002   PAD
+    0x08002594   0x08002594   0x0000002e   Code   RO         1470    .text.vPortExitCritical  port.o
+    0x080025c2   0x080025c2   0x00000002   PAD
+    0x080025c4   0x080025c4   0x00000116   Code   RO         1491    .text.vPortFree     heap_4.o
+    0x080026da   0x080026da   0x00000006   PAD
+    0x080026e0   0x080026e0   0x00000024   Code   RO         1456    .text.vPortSVCHandler  port.o
+    0x08002704   0x08002704   0x00000034   Code   RO         1460    .text.vPortSetupTimerInterrupt  port.o
+    0x08002738   0x08002738   0x000000ce   Code   RO         1263    .text.vTaskDelay    tasks.o
+    0x08002806   0x08002806   0x00000002   PAD
+    0x08002808   0x08002808   0x00000096   Code   RO         1283    .text.vTaskStartScheduler  tasks.o
+    0x0800289e   0x0800289e   0x00000002   PAD
+    0x080028a0   0x080028a0   0x00000192   Code   RO         1275    .text.vTaskSuspend  tasks.o
+    0x08002a32   0x08002a32   0x00000002   PAD
+    0x08002a34   0x08002a34   0x00000010   Code   RO         1257    .text.vTaskSuspendAll  tasks.o
+    0x08002a44   0x08002a44   0x00000086   Code   RO         1277    .text.vTaskSwitchContext  tasks.o
+    0x08002aca   0x08002aca   0x00000002   PAD
+    0x08002acc   0x08002acc   0x00000088   Code   RO          364    .text.ws2812_app_init  ws2812_app.o
+    0x08002b54   0x08002b54   0x0000007c   Code   RO          368    .text.ws2812_app_task  ws2812_app.o
+    0x08002bd0   0x08002bd0   0x000000e4   Code   RO          349    .text.ws2812_clear  ws2812.o
+    0x08002cb4   0x08002cb4   0x00000094   Code   RO          347    .text.ws2812_init   ws2812.o
+    0x08002d48   0x08002d48   0x000001be   Code   RO          351    .text.ws2812_write  ws2812.o
+    0x08002f06   0x08002f06   0x0000000a   PAD
+    0x08002f10   0x08002f10   0x00000064   Code   RO         1472    .text.xPortPendSVHandler  port.o
+    0x08002f74   0x08002f74   0x0000015e   Code   RO         1458    .text.xPortStartScheduler  port.o
+    0x080030d2   0x080030d2   0x00000002   PAD
+    0x080030d4   0x080030d4   0x0000002e   Code   RO         1474    .text.xPortSysTickHandler  port.o
+    0x08003102   0x08003102   0x00000002   PAD
+    0x08003104   0x08003104   0x000001ee   Code   RO         1251    .text.xTaskCreate   tasks.o
+    0x080032f2   0x080032f2   0x00000002   PAD
+    0x080032f4   0x080032f4   0x00000132   Code   RO         1255    .text.xTaskDelayUntil  tasks.o
+    0x08003426   0x08003426   0x00000002   PAD
+    0x08003428   0x08003428   0x00000026   Code   RO         1319    .text.xTaskGetSchedulerState  tasks.o
+    0x0800344e   0x0800344e   0x00000002   PAD
+    0x08003450   0x08003450   0x0000000c   Code   RO         1289    .text.xTaskGetTickCount  tasks.o
+    0x0800345c   0x0800345c   0x000001d8   Code   RO         1287    .text.xTaskIncrementTick  tasks.o
+    0x08003634   0x08003634   0x00000184   Code   RO         1261    .text.xTaskResumeAll  tasks.o
+    0x080037b8   0x080037b8   0x000000bc   Code   RO          201    .text.xl7219_app_init  xl7219_app.o
+    0x08003874   0x08003874   0x00000002   Code   RO          203    .text.xl7219_app_task  xl7219_app.o
+    0x08003876   0x08003876   0x00000002   PAD
+    0x08003878   0x08003878   0x0000015c   Code   RO          170    .text.xl7219_init   xl7219.o
+    0x080039d4   0x080039d4   0x00000010   Code   RO          180    .text.xl7219_set_display_test  xl7219.o
+    0x080039e4   0x080039e4   0x0000000a   Code   RO          176    .text.xl7219_set_intensity  xl7219.o
+    0x080039ee   0x080039ee   0x00000002   PAD
+    0x080039f0   0x080039f0   0x000000a8   Code   RO          184    .text.xl7219_write_register  xl7219.o
+    0x08003a98   0x08003a98   0x0000000e   Code   RO         1546    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x08003aa6   0x08003aa6   0x00000002   Code   RO         1547    i.__scatterload_null  mc_w.l(handlers.o)
+    0x08003aa8   0x08003aa8   0x0000000e   Code   RO         1548    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x08003ab6   0x08003ab6   0x00000002   PAD
+    0x08003ab8   0x08003ab8   0x0000000c   Data   RO          293    .rodata..Lswitch.table.gun_module_log_snapshot  gun_module.o
+    0x08003ac4   0x08003ac4   0x00000008   Data   RO          640    .rodata.cst8        gd32f4xx_rcu.o
+    0x08003acc   0x08003acc   0x00000032   Data   RO          337    .rodata.oled_i2c_font5x7_get.glyph_digit  oled_i2c.o
+    0x08003afe   0x08003afe   0x00000005   Data   RO          336    .rodata.oled_i2c_font5x7_get.glyph_space  oled_i2c.o
+    0x08003b03   0x08003b03   0x00000082   Data   RO          338    .rodata.oled_i2c_font5x7_get.glyph_upper  oled_i2c.o
+    0x08003b85   0x08003b85   0x00000003   PAD
+    0x08003b88   0x08003b88   0x0000002c   Data   RO           96    .rodata.s_adc_key_config  adc_key_app.o
+    0x08003bb4   0x08003bb4   0x00000006   Data   RO           99    .rodata.s_adc_key_thresholds  adc_key_app.o
+    0x08003bba   0x08003bba   0x00000002   PAD
+    0x08003bbc   0x08003bbc   0x000000a0   Data   RO          234    .rodata.s_phase_map  seg188.o
+    0x08003c5c   0x08003c5c   0x00000020   Data   RO          256    .rodata.s_seg188_config  seg188_app.o
+    0x08003c7c   0x08003c7c   0x00000010   Data   RO          374    .rodata.s_ws2812_config  ws2812_app.o
+    0x08003c8c   0x08003c8c   0x00000024   Data   RO          208    .rodata.s_xl7219_config  xl7219_app.o
+    0x08003cb0   0x08003cb0   0x00000086   Data   RO          286    .rodata.str1.1      gun_module.o
+    0x08003d36   0x08003d36   0x00000002   PAD
+    0x08003d38   0x08003d38   0x00000004   Data   RO         1364    .rodata.uxTopUsedPriority  tasks.o
+    0x08003d3c   0x08003d3c   0x00000020   Data   RO         1545    Region$$Table       anon$$obj.o
 
 
-    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x08003c20, Size: 0x00005658, Max: 0x00020000, ABSOLUTE)
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x08003d60, Size: 0x00005660, Max: 0x00020000, ABSOLUTE)
 
     Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
 
-    0x20000000   0x08003c20   0x00000004   Data   RW          395    .data.SystemCoreClock  system_gd32f4xx.o
-    0x20000004   0x08003c24   0x00000004   Data   RW          251    .data.g_seg188_app_status  seg188_app.o
-    0x20000008   0x08003c28   0x0000000a   Data   RW          207    .data.g_xl7219_app_status  xl7219_app.o
-    0x20000012   0x08003c32   0x00000002   PAD
-    0x20000014   0x08003c34   0x00000001   Data   RW          283    .data.s_gun.0       gun_module.o
-    0x20000015   0x08003c35   0x00000003   PAD
-    0x20000018   0x08003c38   0x00000004   Data   RW          286    .data.s_gun.3       gun_module.o
-    0x2000001c   0x08003c3c   0x00000004   Data   RW         1476    .data.uxCriticalNesting  port.o
+    0x20000000   0x08003d60   0x00000004   Data   RW          399    .data.SystemCoreClock  system_gd32f4xx.o
+    0x20000004   0x08003d64   0x00000004   Data   RW          255    .data.g_seg188_app_status  seg188_app.o
+    0x20000008   0x08003d68   0x0000000a   Data   RW          207    .data.g_xl7219_app_status  xl7219_app.o
+    0x20000012   0x08003d72   0x00000002   PAD
+    0x20000014   0x08003d74   0x00000001   Data   RW          287    .data.s_gun.0       gun_module.o
+    0x20000015   0x08003d75   0x00000003   PAD
+    0x20000018   0x08003d78   0x00000004   Data   RW          290    .data.s_gun.3       gun_module.o
+    0x2000001c   0x08003d7c   0x00000004   Data   RW         1480    .data.uxCriticalNesting  port.o
     0x20000020        -       0x00000004   Zero   RW           37    .bss.delay          systick.o
     0x20000024        -       0x00000006   Zero   RW           93    .bss.g_adc_key_app_status  adc_key_app.o
     0x2000002a        -       0x00000001   Zero   RW           54    .bss.g_rtos_app_ready  main.o
-    0x2000002b   0x08003c40   0x00000001   PAD
+    0x2000002b   0x08003d80   0x00000001   PAD
     0x2000002c        -       0x00000004   Zero   RW           55    .bss.g_rtos_heartbeat_counter  main.o
-    0x20000030        -       0x00000004   Zero   RW         1345    .bss.pxCurrentTCB   tasks.o
-    0x20000034        -       0x00000004   Zero   RW         1362    .bss.pxDelayedTaskList  tasks.o
-    0x20000038        -       0x00000004   Zero   RW         1501    .bss.pxEnd          heap_4.o
-    0x2000003c        -       0x00000004   Zero   RW         1363    .bss.pxOverflowDelayedTaskList  tasks.o
-    0x20000040        -       0x0000008c   Zero   RW         1346    .bss.pxReadyTasksLists  tasks.o
+    0x20000030        -       0x00000004   Zero   RW         1349    .bss.pxCurrentTCB   tasks.o
+    0x20000034        -       0x00000004   Zero   RW         1366    .bss.pxDelayedTaskList  tasks.o
+    0x20000038        -       0x00000004   Zero   RW         1505    .bss.pxEnd          heap_4.o
+    0x2000003c        -       0x00000004   Zero   RW         1367    .bss.pxOverflowDelayedTaskList  tasks.o
+    0x20000040        -       0x0000008c   Zero   RW         1350    .bss.pxReadyTasksLists  tasks.o
     0x200000cc        -       0x00000034   Zero   RW           95    .bss.s_adc_key_handle  adc_key_app.o
-    0x20000100        -       0x0000000c   Zero   RW          373    .bss.s_frame        ws2812_app.o
-    0x2000010c        -       0x00000001   Zero   RW          284    .bss.s_gun.1        gun_module.o
-    0x2000010d   0x08003c40   0x00000001   PAD
-    0x2000010e        -       0x00000001   Zero   RW          285    .bss.s_gun.2        gun_module.o
-    0x2000010f   0x08003c40   0x00000001   PAD
-    0x20000110        -       0x00000004   Zero   RW          287    .bss.s_gun.4        gun_module.o
-    0x20000114        -       0x00000001   Zero   RW          288    .bss.s_gun.5        gun_module.o
+    0x20000100        -       0x0000000c   Zero   RW          375    .bss.s_frame        ws2812_app.o
+    0x2000010c        -       0x00000001   Zero   RW          288    .bss.s_gun.1        gun_module.o
+    0x2000010d   0x08003d80   0x00000001   PAD
+    0x2000010e        -       0x00000001   Zero   RW          289    .bss.s_gun.2        gun_module.o
+    0x2000010f   0x08003d80   0x00000001   PAD
+    0x20000110        -       0x00000004   Zero   RW          291    .bss.s_gun.4        gun_module.o
+    0x20000114        -       0x00000001   Zero   RW          292    .bss.s_gun.5        gun_module.o
     0x20000115        -       0x00000001   Zero   RW           97    .bss.s_last_state   adc_key_app.o
-    0x20000116   0x08003c40   0x00000002   PAD
+    0x20000116   0x08003d80   0x00000002   PAD
     0x20000118        -       0x00000004   Zero   RW           98    .bss.s_log_elapsed_ms  adc_key_app.o
-    0x2000011c        -       0x00000040   Zero   RW          231    .bss.s_seg188       seg188.o
-    0x2000015c        -       0x00000014   Zero   RW          353    .bss.s_ws2812       ws2812.o
-    0x20000170        -       0x00000030   Zero   RW          192    .bss.s_xl7219       xl7219.o
-    0x200001a0        -       0x00005000   Zero   RW         1504    .bss.ucHeap         heap_4.o
-    0x200051a0        -       0x00000001   Zero   RW         1474    .bss.ucMaxSysCallPriority  port.o
-    0x200051a1   0x08003c40   0x00000003   PAD
-    0x200051a4        -       0x00000004   Zero   RW         1475    .bss.ulMaxPRIGROUPValue  port.o
-    0x200051a8        -       0x00000004   Zero   RW         1352    .bss.uxCurrentNumberOfTasks  tasks.o
-    0x200051ac        -       0x00000004   Zero   RW         1351    .bss.uxDeletedTasksWaitingCleanUp  tasks.o
-    0x200051b0        -       0x00000004   Zero   RW         1353    .bss.uxSchedulerSuspended  tasks.o
-    0x200051b4        -       0x00000004   Zero   RW         1348    .bss.uxTaskNumber   tasks.o
-    0x200051b8        -       0x00000004   Zero   RW         1347    .bss.uxTopReadyPriority  tasks.o
-    0x200051bc        -       0x00000014   Zero   RW         1365    .bss.xDelayedTaskList1  tasks.o
-    0x200051d0        -       0x00000014   Zero   RW         1366    .bss.xDelayedTaskList2  tasks.o
-    0x200051e4        -       0x00000004   Zero   RW         1502    .bss.xFreeBytesRemaining  heap_4.o
-    0x200051e8        -       0x00000004   Zero   RW         1359    .bss.xIdleTaskHandles  tasks.o
-    0x200051ec        -       0x00000004   Zero   RW         1505    .bss.xMinimumEverFreeBytesRemaining  heap_4.o
-    0x200051f0        -       0x00000004   Zero   RW         1358    .bss.xNextTaskUnblockTime  tasks.o
-    0x200051f4        -       0x00000004   Zero   RW         1364    .bss.xNumOfOverflows  tasks.o
-    0x200051f8        -       0x00000004   Zero   RW         1506    .bss.xNumberOfSuccessfulAllocations  heap_4.o
-    0x200051fc        -       0x00000004   Zero   RW         1507    .bss.xNumberOfSuccessfulFrees  heap_4.o
-    0x20005200        -       0x00000004   Zero   RW         1361    .bss.xPendedTicks   tasks.o
-    0x20005204        -       0x00000014   Zero   RW         1357    .bss.xPendingReadyList  tasks.o
-    0x20005218        -       0x00000004   Zero   RW         1349    .bss.xSchedulerRunning  tasks.o
-    0x2000521c        -       0x00000008   Zero   RW         1503    .bss.xStart         heap_4.o
-    0x20005224        -       0x00000014   Zero   RW         1355    .bss.xSuspendedTaskList  tasks.o
-    0x20005238        -       0x00000014   Zero   RW         1350    .bss.xTasksWaitingTermination  tasks.o
-    0x2000524c        -       0x00000004   Zero   RW         1354    .bss.xTickCount     tasks.o
-    0x20005250        -       0x00000004   Zero   RW         1356    .bss.xYieldPendings  tasks.o
-    0x20005254   0x08003c40   0x00000004   PAD
-    0x20005258        -       0x00000400   Zero   RW          381    STACK               startup_gd32f407_427.o
+    0x2000011c        -       0x00000004   Zero   RW          376    .bss.s_run_elapsed_ms  ws2812_app.o
+    0x20000120        -       0x00000004   Zero   RW          377    .bss.s_run_pos      ws2812_app.o
+    0x20000124        -       0x00000040   Zero   RW          233    .bss.s_seg188       seg188.o
+    0x20000164        -       0x00000014   Zero   RW          355    .bss.s_ws2812       ws2812.o
+    0x20000178        -       0x00000030   Zero   RW          192    .bss.s_xl7219       xl7219.o
+    0x200001a8        -       0x00005000   Zero   RW         1508    .bss.ucHeap         heap_4.o
+    0x200051a8        -       0x00000001   Zero   RW         1478    .bss.ucMaxSysCallPriority  port.o
+    0x200051a9   0x08003d80   0x00000003   PAD
+    0x200051ac        -       0x00000004   Zero   RW         1479    .bss.ulMaxPRIGROUPValue  port.o
+    0x200051b0        -       0x00000004   Zero   RW         1356    .bss.uxCurrentNumberOfTasks  tasks.o
+    0x200051b4        -       0x00000004   Zero   RW         1355    .bss.uxDeletedTasksWaitingCleanUp  tasks.o
+    0x200051b8        -       0x00000004   Zero   RW         1357    .bss.uxSchedulerSuspended  tasks.o
+    0x200051bc        -       0x00000004   Zero   RW         1352    .bss.uxTaskNumber   tasks.o
+    0x200051c0        -       0x00000004   Zero   RW         1351    .bss.uxTopReadyPriority  tasks.o
+    0x200051c4        -       0x00000014   Zero   RW         1369    .bss.xDelayedTaskList1  tasks.o
+    0x200051d8        -       0x00000014   Zero   RW         1370    .bss.xDelayedTaskList2  tasks.o
+    0x200051ec        -       0x00000004   Zero   RW         1506    .bss.xFreeBytesRemaining  heap_4.o
+    0x200051f0        -       0x00000004   Zero   RW         1363    .bss.xIdleTaskHandles  tasks.o
+    0x200051f4        -       0x00000004   Zero   RW         1509    .bss.xMinimumEverFreeBytesRemaining  heap_4.o
+    0x200051f8        -       0x00000004   Zero   RW         1362    .bss.xNextTaskUnblockTime  tasks.o
+    0x200051fc        -       0x00000004   Zero   RW         1368    .bss.xNumOfOverflows  tasks.o
+    0x20005200        -       0x00000004   Zero   RW         1510    .bss.xNumberOfSuccessfulAllocations  heap_4.o
+    0x20005204        -       0x00000004   Zero   RW         1511    .bss.xNumberOfSuccessfulFrees  heap_4.o
+    0x20005208        -       0x00000004   Zero   RW         1365    .bss.xPendedTicks   tasks.o
+    0x2000520c        -       0x00000014   Zero   RW         1361    .bss.xPendingReadyList  tasks.o
+    0x20005220        -       0x00000004   Zero   RW         1353    .bss.xSchedulerRunning  tasks.o
+    0x20005224        -       0x00000008   Zero   RW         1507    .bss.xStart         heap_4.o
+    0x2000522c        -       0x00000014   Zero   RW         1359    .bss.xSuspendedTaskList  tasks.o
+    0x20005240        -       0x00000014   Zero   RW         1354    .bss.xTasksWaitingTermination  tasks.o
+    0x20005254        -       0x00000004   Zero   RW         1358    .bss.xTickCount     tasks.o
+    0x20005258        -       0x00000004   Zero   RW         1360    .bss.xYieldPendings  tasks.o
+    0x2000525c   0x08003d80   0x00000004   PAD
+    0x20005260        -       0x00000400   Zero   RW          385    STACK               startup_gd32f407_427.o
 
 
 ==============================================================================
@@ -3432,28 +3449,28 @@ Image component sizes
        280         20          8          0          0      18844   gd32f4xx_rcu.o
        234          0          0          0          0       9576   gd32f4xx_spi.o
        496          0          0          0          0      13444   gd32f4xx_usart.o
-      1676        204        146          5          7       7764   gun_module.o
+      1680        204        146          5          7       7765   gun_module.o
        774          0          0          0      20508       5760   heap_4.o
        146          0          0          0          0       2162   list.o
        516          4          0          0          0       4093   log_uart.o
        484        220          0          0          5       2088   main.o
       1016         52        185          0          0       7021   oled_i2c.o
        846         16          0          4          5       4096   port.o
-       416          8        160          0         64       4575   seg188.o
-       196         44         32          4          0       2674   seg188_app.o
+       446          8        160          0         64       4816   seg188.o
+       200         44         32          4          0       2787   seg188_app.o
         36          8        392          0       1024        908   startup_gd32f407_427.o
        342          0          0          4          0       2449   system_gd32f4xx.o
         24          0          0          0          4       4467   systick.o
       2736          0          4          0        300      31342   tasks.o
-       650          0          0          0         20       4573   ws2812.o
-       134         36         16          0         12       2267   ws2812_app.o
+       822          0          0          0         20       5698   ws2812.o
+       260         28         16          0         20       2852   ws2812_app.o
        542          0          0          0         48       6370   xl7219.o
        190         80         36         10          0       1803   xl7219_app.o
 
     ----------------------------------------------------------------------
-     14148        692       1068         32      22072     179890   Object Totals
+     14468        684       1068         32      22080     181955   Object Totals
          0          0         32          0          0          0   (incl. Generated)
-       156          0          7          5         12          0   (incl. Padding)
+       140          0          7          5         12          0   (incl. Padding)
 
     ----------------------------------------------------------------------
 
@@ -3492,15 +3509,15 @@ Image component sizes
 
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
 
-     14320        710       1068         32      22072     179766   Grand Totals
-     14320        710       1068         32      22072     179766   ELF Image Totals
-     14320        710       1068         32          0          0   ROM Totals
+     14640        702       1068         32      22080     181831   Grand Totals
+     14640        702       1068         32      22080     181831   ELF Image Totals
+     14640        702       1068         32          0          0   ROM Totals
 
 ==============================================================================
 
-    Total RO  Size (Code + RO Data)                15388 (  15.03kB)
-    Total RW  Size (RW Data + ZI Data)             22104 (  21.59kB)
-    Total ROM Size (Code + RO Data + RW Data)      15420 (  15.06kB)
+    Total RO  Size (Code + RO Data)                15708 (  15.34kB)
+    Total RW  Size (RW Data + ZI Data)             22112 (  21.59kB)
+    Total ROM Size (Code + RO Data + RW Data)      15740 (  15.37kB)
 
 ==============================================================================
 

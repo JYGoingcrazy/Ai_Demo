@@ -39,6 +39,33 @@
 #define WS2812_APP_BOOT_B 0U
 #endif
 
+/* Running light behavior */
+#ifndef WS2812_APP_RUN_ENABLE
+#define WS2812_APP_RUN_ENABLE 1U
+#endif
+
+/* Time per step in milliseconds */
+#ifndef WS2812_APP_RUN_STEP_MS
+#define WS2812_APP_RUN_STEP_MS 120U
+#endif
+
+/* Running color (R, G, B 0-255) */
+#ifndef WS2812_APP_RUN_R
+#define WS2812_APP_RUN_R 60U
+#endif
+#ifndef WS2812_APP_RUN_G
+#define WS2812_APP_RUN_G 0U
+#endif
+#ifndef WS2812_APP_RUN_B
+#define WS2812_APP_RUN_B 0U
+#endif
+
+/* Number of dimming tail LEDs behind the head.
+ * Must be less than WS2812_APP_LED_COUNT to leave at least one dark LED. */
+#ifndef WS2812_APP_RUN_TAIL_LEN
+#define WS2812_APP_RUN_TAIL_LEN 1U
+#endif
+
 /* ---- API ----------------------------------------------------------------- */
 
 int32_t ws2812_app_init(void);

@@ -12,6 +12,35 @@ static const ws2812_config_t s_ws2812_config = {
 };
 
 static ws2812_color_t s_frame[WS2812_APP_LED_COUNT];
+static uint32_t s_run_elapsed_ms = 0U;
+static uint32_t s_run_pos = 0U;
+
+static void ws2812_app_render_running(void)
+{
+    uint32_t i;
+    uint32_t pos;
+    uint32_t level;
+
+    for(i = 0U; i < WS2812_APP_LED_COUNT; i++) {
+        s_frame[i].r = 0U;
+        s_frame[i].g = 0U;
+        s_frame[i].b = 0U;
+    }
+
+    /* Draw tail LEDs with linearly decreasing brightness */
+    for(i = 1U; i <= WS2812_APP_RUN_TAIL_LEN; i++) {
+        pos   = (s_run_pos + WS2812_APP_LED_COUNT - i) % WS2812_APP_LED_COUNT;
+        level = WS2812_APP_RUN_TAIL_LEN + 1U - i;
+        s_frame[pos].r = (uint8_t)((uint32_t)WS2812_APP_RUN_R * level / (WS2812_APP_RUN_TAIL_LEN + 1U));
+        s_frame[pos].g = (uint8_t)((uint32_t)WS2812_APP_RUN_G * level / (WS2812_APP_RUN_TAIL_LEN + 1U));
+        s_frame[pos].b = (uint8_t)((uint32_t)WS2812_APP_RUN_B * level / (WS2812_APP_RUN_TAIL_LEN + 1U));
+    }
+
+    /* Draw head at full brightness */
+    s_frame[s_run_pos].r = WS2812_APP_RUN_R;
+    s_frame[s_run_pos].g = WS2812_APP_RUN_G;
+    s_frame[s_run_pos].b = WS2812_APP_RUN_B;
+}
 
 int32_t ws2812_app_init(void)
 {
@@ -30,20 +59,52 @@ int32_t ws2812_app_init(void)
     }
 
 #if WS2812_APP_LOG_ENABLE
-    log_uart_write_str("ws2812: init ok, pb15, leds=");
+    log_uart_write_str("ws2812: init ok, leds=");
     log_uart_write_u32(WS2812_APP_LED_COUNT);
     log_uart_write_str("\r\n");
 #endif
 
+    s_run_elapsed_ms = 0U;
+    s_run_pos = 0U;
+
+#if WS2812_APP_RUN_ENABLE
+    ws2812_app_render_running();
+    (void)ws2812_app_show();
+#else
     /* Show boot colour */
     (void)ws2812_app_set_all(WS2812_APP_BOOT_R, WS2812_APP_BOOT_G, WS2812_APP_BOOT_B);
+#endif
 
     return 0;
 }
 
 void ws2812_app_task(uint32_t elapsed_ms)
 {
+#if WS2812_APP_RUN_ENABLE
+    uint32_t step_ms = WS2812_APP_RUN_STEP_MS;
+
+    if((0U == WS2812_APP_LED_COUNT) || (0U == step_ms)) {
+        return;
+    }
+
+    s_run_elapsed_ms += elapsed_ms;
+    if(s_run_elapsed_ms < step_ms) {
+        return;
+    }
+
+    while(s_run_elapsed_ms >= step_ms) {
+        s_run_elapsed_ms -= step_ms;
+        s_run_pos++;
+        if(s_run_pos >= WS2812_APP_LED_COUNT) {
+            s_run_pos = 0U;
+        }
+    }
+
+    ws2812_app_render_running();
+    (void)ws2812_app_show();
+#else
     (void)elapsed_ms;
+#endif
 }
 
 int32_t ws2812_app_set_all(uint8_t r, uint8_t g, uint8_t b)

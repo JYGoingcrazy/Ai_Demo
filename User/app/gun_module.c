@@ -435,6 +435,11 @@ void gun_module_task(uint32_t elapsed_ms)
 #endif
 
 #if APP_ENABLE_WS2812
+#if APP_ENABLE_SEG188
+    /* Release seg188 scan pins to input before WS2812 bit-bang to prevent
+     * the shared DIN line from being driven by seg188 during the write. */
+    seg188_app_release();
+#endif
     ws2812_app_task(elapsed_ms);
 #endif
 

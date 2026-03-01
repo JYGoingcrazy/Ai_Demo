@@ -49,5 +49,9 @@ void seg188_set_state(uint32_t state);
 uint32_t seg188_get_state(void);
 void seg188_scan_step(void);
 
+/* Release all charlieplex pins to input (high-Z). Call before driving a
+ * shared line (e.g. WS2812 DIN) to prevent seg188 from interfering. */
+void seg188_release(void);
+
 #endif /* SEG188_H */
 

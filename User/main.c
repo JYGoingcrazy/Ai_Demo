@@ -5,6 +5,7 @@
 #include "app/app_config.h"
 #include "app/log_uart.h"
 #include "app/app_demo.h"
+#include "app/ws2812_app.h"
 #if APP_ENABLE_SEG188
 #include "app/seg188_app.h"
 #endif
@@ -85,39 +86,39 @@ void vApplicationTickHook(void)
 #endif
 }
 
-/* Send WS2812 "all off" to on-board LEDs before FreeRTOS starts (PA7). */
-#define WS2812_ONBOARD_COUNT 8U   /* send to ≥ actual LED count to cover all */
+/* Send WS2812 "all off" before FreeRTOS starts (uses ws2812_app pin config). */
+#define WS2812_ONBOARD_COUNT 8U   /* send to >= actual LED count to cover all */
 
 static void ws2812_all_off(void)
 {
     uint32_t led, bit;
     volatile uint32_t d;
 
-    rcu_periph_clock_enable(RCU_GPIOA);
+    rcu_periph_clock_enable(WS2812_APP_GPIO_RCU);
 
-    gpio_mode_set(GPIOA, GPIO_MODE_OUTPUT, GPIO_PUPD_NONE, GPIO_PIN_7);
-    gpio_output_options_set(GPIOA, GPIO_OTYPE_PP, GPIO_OSPEED_50MHZ, GPIO_PIN_7);
+    gpio_mode_set(WS2812_APP_GPIO_PORT, GPIO_MODE_OUTPUT, GPIO_PUPD_NONE, WS2812_APP_PIN);
+    gpio_output_options_set(WS2812_APP_GPIO_PORT, GPIO_OTYPE_PP, GPIO_OSPEED_50MHZ, WS2812_APP_PIN);
 
-    /* Reset: hold DIN low > 50 µs so WS2812 is ready to receive */
-    GPIO_BC(GPIOA) = GPIO_PIN_7;
+    /* Reset: hold DIN low > 50 us so WS2812 is ready to receive */
+    GPIO_BC(WS2812_APP_GPIO_PORT) = WS2812_APP_PIN;
     for(d = 0U; d < 1500U; d++) { __NOP(); }
 
-    /* WS2812_ONBOARD_COUNT × 24 zero bits → colour (0, 0, 0) = off */
+    /* WS2812_ONBOARD_COUNT x 24 zero bits -> colour (0, 0, 0) = off */
     for(led = 0U; led < WS2812_ONBOARD_COUNT; led++) {
         for(bit = 0U; bit < 24U; bit++) {
-            /* T0H ≈ 400 ns: high for ~8 iters × 6 cycles + GPIO ≈ 340 ns */
-            GPIO_BOP(GPIOA) = GPIO_PIN_7;
+            /* T0H ~= 400 ns: high for ~8 iters x 6 cycles + GPIO ~= 340 ns */
+            GPIO_BOP(WS2812_APP_GPIO_PORT) = WS2812_APP_PIN;
             for(d = 0U; d < 8U; d++) { __NOP(); }
-            /* T0L ≈ 850 ns: low for ~19 iters × 6 cycles + GPIO ≈ 730 ns */
-            GPIO_BC(GPIOA) = GPIO_PIN_7;
+            /* T0L ~= 850 ns: low for ~19 iters x 6 cycles + GPIO ~= 730 ns */
+            GPIO_BC(WS2812_APP_GPIO_PORT) = WS2812_APP_PIN;
             for(d = 0U; d < 19U; d++) { __NOP(); }
         }
     }
 
-    /* Final reset: latch the all-zero data → LEDs turn off */
+    /* Final reset: latch the all-zero data -> LEDs turn off */
     for(d = 0U; d < 1500U; d++) { __NOP(); }
 
-    GPIO_BOP(GPIOA) = GPIO_PIN_7;
+    GPIO_BOP(WS2812_APP_GPIO_PORT) = WS2812_APP_PIN;
 }
 
 int main(void)

@@ -41,4 +41,5 @@
   ..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h \
   ..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h \
   ..\User\app\app_config.h ..\User\app\log_uart.h ..\User\app\app_demo.h \
-  ..\User\app\seg188_app.h ..\User\app\seg188.h
+  ..\User\app\ws2812_app.h ..\User\app\ws2812.h ..\User\app\seg188_app.h \
+  ..\User\app\seg188.h

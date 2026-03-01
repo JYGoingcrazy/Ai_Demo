@@ -4,26 +4,31 @@
 #include <stddef.h>
 
 /*
- * Bit-bang timing calibrated for GD32F407 at 168 MHz
- * (ART cache warm, ~6 cycles per empty loop iteration).
+ * Timing via DWT cycle counter (Cortex-M3/M4/M7).
+ * Independent of Flash wait states and ART cache state.
  *
- * WS2812 spec (B variant):
- *   T0H = 400 ns ± 150 ns   T0L = 850 ns ± 150 ns
- *   T1H = 800 ns ± 150 ns   T1L = 450 ns ± 150 ns
+ * WS2812B spec:
+ *   T0H = 350 ns    T0L = 900 ns
+ *   T1H = 900 ns    T1L = 350 ns
  *   Reset > 50 µs
- *
- * Measured (approx):
- *   8  iters × 6 cyc + GPIO overhead ≈ 340 ns  (T0H)
- *   19 iters × 6 cyc + GPIO overhead ≈ 730 ns  (T0L)
- *   22 iters × 6 cyc + GPIO overhead ≈ 786 ns  (T1H)
- *   12 iters × 6 cyc + GPIO overhead ≈ 429 ns  (T1L)
- *   1500 iters                        ≈  54 µs  (Reset)
  */
-#define WS2812_T0H   8U
-#define WS2812_T0L  19U
-#define WS2812_T1H  22U
-#define WS2812_T1L  12U
-#define WS2812_RST  1500U
+
+/* DWT registers (Cortex-M4, fixed addresses) */
+#define WS2812_DWT_DEMCR     (*(volatile uint32_t *)0xE000EDFC)
+#define WS2812_DWT_CYCCNT    (*(volatile uint32_t *)0xE0001004)
+#define WS2812_DWT_CTRL      (*(volatile uint32_t *)0xE0001000)
+#define WS2812_DEMCR_TRCENA  (1UL << 24)
+#define WS2812_CYCCNTENA     (1UL << 0)
+
+/* Convert nanoseconds to CPU cycles at compile time */
+#define WS2812_NS_TO_CYC(ns) \
+    ((uint32_t)((uint64_t)(ns) * WS2812_CPU_HZ / 1000000000UL))
+
+#define WS2812_T0H_CYC  WS2812_NS_TO_CYC(350U)    /* bit '0' high  */
+#define WS2812_T0L_CYC  WS2812_NS_TO_CYC(900U)    /* bit '0' low   */
+#define WS2812_T1H_CYC  WS2812_NS_TO_CYC(900U)    /* bit '1' high  */
+#define WS2812_T1L_CYC  WS2812_NS_TO_CYC(350U)    /* bit '1' low   */
+#define WS2812_RST_CYC  WS2812_NS_TO_CYC(55000U)  /* reset pulse   */
 
 typedef struct {
     ws2812_config_t config;
@@ -32,32 +37,45 @@ typedef struct {
 
 static ws2812_ctx_t s_ws2812;
 
-/* ---------- internal bit-bang helpers (called inside critical section) ---- */
+/* ---------- DWT helpers --------------------------------------------------- */
+
+static void ws2812_dwt_init(void)
+{
+    WS2812_DWT_DEMCR |= WS2812_DEMCR_TRCENA;
+    WS2812_DWT_CYCCNT = 0U;
+    WS2812_DWT_CTRL  |= WS2812_CYCCNTENA;
+}
+
+/* ---------- internal bit-bang (called inside critical section) ------------ */
 
 /*
  * Send one byte MSB-first.  WS2812 colour order: G → R → B.
- * The volatile loop variable prevents the compiler from discarding NOPs.
+ * Timing uses DWT->CYCCNT so it is unaffected by Flash wait states.
  */
 static void ws2812_send_byte(uint8_t byte)
 {
-    volatile uint32_t d;
-    uint8_t           i;
-    uint32_t          port = s_ws2812.config.gpio_port;
-    uint32_t          pin  = s_ws2812.config.pin;
+    uint8_t  i;
+    uint32_t port = s_ws2812.config.gpio_port;
+    uint32_t pin  = s_ws2812.config.pin;
+    uint32_t t;
 
     for(i = 0U; i < 8U; i++) {
         if(byte & 0x80U) {
             /* Bit '1': long high, short low */
+            t = WS2812_DWT_CYCCNT;
             GPIO_BOP(port) = pin;
-            for(d = 0U; d < WS2812_T1H; d++) { __NOP(); }
-            GPIO_BC(port)  = pin;
-            for(d = 0U; d < WS2812_T1L; d++) { __NOP(); }
+            while((WS2812_DWT_CYCCNT - t) < WS2812_T1H_CYC) {}
+            GPIO_BC(port) = pin;
+            t = WS2812_DWT_CYCCNT;
+            while((WS2812_DWT_CYCCNT - t) < WS2812_T1L_CYC) {}
         } else {
             /* Bit '0': short high, long low */
+            t = WS2812_DWT_CYCCNT;
             GPIO_BOP(port) = pin;
-            for(d = 0U; d < WS2812_T0H; d++) { __NOP(); }
-            GPIO_BC(port)  = pin;
-            for(d = 0U; d < WS2812_T0L; d++) { __NOP(); }
+            while((WS2812_DWT_CYCCNT - t) < WS2812_T0H_CYC) {}
+            GPIO_BC(port) = pin;
+            t = WS2812_DWT_CYCCNT;
+            while((WS2812_DWT_CYCCNT - t) < WS2812_T0L_CYC) {}
         }
         byte <<= 1U;
     }
@@ -76,6 +94,8 @@ int32_t ws2812_init(const ws2812_config_t *config)
     if(0U == config->led_count) {
         return -3;
     }
+
+    ws2812_dwt_init();
 
     s_ws2812.config = *config;
 
@@ -97,8 +117,8 @@ int32_t ws2812_init(const ws2812_config_t *config)
 
 int32_t ws2812_write(const ws2812_color_t *colors, uint32_t count)
 {
-    volatile uint32_t d;
-    uint32_t          i;
+    uint32_t i;
+    uint32_t t;
 
     if(0U == s_ws2812.inited) {
         return -1;
@@ -112,9 +132,10 @@ int32_t ws2812_write(const ws2812_color_t *colors, uint32_t count)
 
     taskENTER_CRITICAL();
 
-    /* Reset pulse: hold DIN low > 50 µs so LEDs are ready to receive */
+    /* Reset pulse: hold DIN low > 50 µs so WS2812 is ready to receive */
+    t = WS2812_DWT_CYCCNT;
     GPIO_BC(s_ws2812.config.gpio_port) = s_ws2812.config.pin;
-    for(d = 0U; d < WS2812_RST; d++) { __NOP(); }
+    while((WS2812_DWT_CYCCNT - t) < WS2812_RST_CYC) {}
 
     /* Send colour data; WS2812 expects GRB byte order */
     for(i = 0U; i < count; i++) {
@@ -124,8 +145,9 @@ int32_t ws2812_write(const ws2812_color_t *colors, uint32_t count)
     }
 
     /* Final reset: latch the new colour data into the LEDs */
+    t = WS2812_DWT_CYCCNT;
     GPIO_BC(s_ws2812.config.gpio_port) = s_ws2812.config.pin;
-    for(d = 0U; d < WS2812_RST; d++) { __NOP(); }
+    while((WS2812_DWT_CYCCNT - t) < WS2812_RST_CYC) {}
     GPIO_BOP(s_ws2812.config.gpio_port) = s_ws2812.config.pin;
 
     taskEXIT_CRITICAL();
@@ -135,10 +157,8 @@ int32_t ws2812_write(const ws2812_color_t *colors, uint32_t count)
 
 void ws2812_clear(void)
 {
-    volatile uint32_t d;
-    uint32_t          i, bit;
-    uint32_t          port = s_ws2812.config.gpio_port;
-    uint32_t          pin  = s_ws2812.config.pin;
+    uint32_t i;
+    uint32_t t;
 
     if(0U == s_ws2812.inited) {
         return;
@@ -147,22 +167,22 @@ void ws2812_clear(void)
     taskENTER_CRITICAL();
 
     /* Reset pulse */
-    GPIO_BC(port) = pin;
-    for(d = 0U; d < WS2812_RST; d++) { __NOP(); }
+    t = WS2812_DWT_CYCCNT;
+    GPIO_BC(s_ws2812.config.gpio_port) = s_ws2812.config.pin;
+    while((WS2812_DWT_CYCCNT - t) < WS2812_RST_CYC) {}
 
     /* led_count × 24 zero bits → colour (0, 0, 0) = off */
     for(i = 0U; i < s_ws2812.config.led_count; i++) {
-        for(bit = 0U; bit < 24U; bit++) {
-            GPIO_BOP(port) = pin;
-            for(d = 0U; d < WS2812_T0H; d++) { __NOP(); }
-            GPIO_BC(port)  = pin;
-            for(d = 0U; d < WS2812_T0L; d++) { __NOP(); }
-        }
+        ws2812_send_byte(0U);
+        ws2812_send_byte(0U);
+        ws2812_send_byte(0U);
     }
 
     /* Final reset */
-    for(d = 0U; d < WS2812_RST; d++) { __NOP(); }
-    GPIO_BOP(port) = pin;
+    t = WS2812_DWT_CYCCNT;
+    GPIO_BC(s_ws2812.config.gpio_port) = s_ws2812.config.pin;
+    while((WS2812_DWT_CYCCNT - t) < WS2812_RST_CYC) {}
+    GPIO_BOP(s_ws2812.config.gpio_port) = s_ws2812.config.pin;
 
     taskEXIT_CRITICAL();
 }

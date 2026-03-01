@@ -198,3 +198,8 @@ const seg188_app_status_t *seg188_app_get_status(void)
     return (const seg188_app_status_t *)&g_seg188_app_status;
 }
 
+void seg188_app_release(void)
+{
+    seg188_release();
+}
+

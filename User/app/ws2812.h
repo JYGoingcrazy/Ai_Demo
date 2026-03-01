@@ -4,6 +4,11 @@
 #include "gd32f4xx.h"
 #include <stdint.h>
 
+/* CPU clock in Hz – must match SystemCoreClock for correct DWT timing. */
+#ifndef WS2812_CPU_HZ
+#define WS2812_CPU_HZ 168000000UL
+#endif
+
 typedef struct {
     uint32_t gpio_port;   /* e.g. GPIOB          */
     uint32_t gpio_rcu;    /* e.g. RCU_GPIOB      */
