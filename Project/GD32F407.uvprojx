@@ -415,6 +415,26 @@
               <FilePath>..\User\app\adc_key_app.c</FilePath>
             </File>
             <File>
+              <FileName>touch_key.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\app\touch_key.c</FilePath>
+            </File>
+            <File>
+              <FileName>touch_key_app.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\app\touch_key_app.c</FilePath>
+            </File>
+            <File>
+              <FileName>xl7219.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\app\xl7219.c</FilePath>
+            </File>
+            <File>
+              <FileName>xl7219_app.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\app\xl7219_app.c</FilePath>
+            </File>
+            <File>
               <FileName>seg188.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\User\app\seg188.c</FilePath>
@@ -443,6 +463,16 @@
               <FileName>oled_i2c.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\User\app\oled_i2c.c</FilePath>
+            </File>
+            <File>
+              <FileName>ws2812.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\app\ws2812.c</FilePath>
+            </File>
+            <File>
+              <FileName>ws2812_app.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\app\ws2812_app.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -483,6 +513,16 @@
               <FileName>gd32f4xx_misc.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_misc.c</FilePath>
+            </File>
+            <File>
+              <FileName>gd32f4xx_exti.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_exti.c</FilePath>
+            </File>
+            <File>
+              <FileName>gd32f4xx_syscfg.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_syscfg.c</FilePath>
             </File>
             <File>
               <FileName>gd32f4xx_usart.c</FileName>

@@ -33,4 +33,5 @@
   ..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h \
   ..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h \
   ..\User\app\oled_i2c.h ..\User\app\seg188_app.h ..\User\app\seg188.h \
-  ..\User\app\log_uart.h
+  ..\User\app\xl7219_app.h ..\User\app\xl7219.h ..\User\app\ws2812_app.h \
+  ..\User\app\ws2812.h ..\User\app\log_uart.h

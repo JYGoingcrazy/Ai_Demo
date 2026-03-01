@@ -15,6 +15,18 @@
 #include "seg188_app.h"
 #endif
 
+#if APP_ENABLE_TOUCH_KEY
+#include "touch_key_app.h"
+#endif
+
+#if APP_ENABLE_XL7219
+#include "xl7219_app.h"
+#endif
+
+#if APP_ENABLE_WS2812
+#include "ws2812_app.h"
+#endif
+
 #if APP_ENABLE_LOG
 #include "log_uart.h"
 #endif
@@ -316,6 +328,33 @@ int32_t gun_module_init(void)
     }
 #endif
 
+#if APP_ENABLE_TOUCH_KEY
+    ret = touch_key_app_init();
+    if(ret != 0) {
+#if APP_ENABLE_LOG
+        log_uart_write_line("app: touch init failed");
+#endif
+    }
+#endif
+
+#if APP_ENABLE_XL7219
+    ret = xl7219_app_init();
+    if(ret != 0) {
+#if APP_ENABLE_LOG
+        log_uart_write_line("app: xl7219 init failed");
+#endif
+    }
+#endif
+
+#if APP_ENABLE_WS2812
+    ret = ws2812_app_init();
+    if(ret != 0) {
+#if APP_ENABLE_LOG
+        log_uart_write_line("app: ws2812 init failed");
+#endif
+    }
+#endif
+
 #if APP_ENABLE_OLED
     ret = oled_i2c_init();
     if(ret != 0) {
@@ -385,6 +424,18 @@ void gun_module_task(uint32_t elapsed_ms)
 
 #if APP_ENABLE_SEG188
     seg188_app_update(elapsed_ms, s_gun.mode, s_gun.intensity, (uint8_t)s_gun.state);
+#endif
+
+#if APP_ENABLE_TOUCH_KEY
+    touch_key_app_task(elapsed_ms);
+#endif
+
+#if APP_ENABLE_XL7219
+    xl7219_app_task(elapsed_ms);
+#endif
+
+#if APP_ENABLE_WS2812
+    ws2812_app_task(elapsed_ms);
 #endif
 
     gun_module_update_runtime(elapsed_ms);

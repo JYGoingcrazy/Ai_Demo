@@ -28,8 +28,29 @@
 #define APP_ENABLE_LOG APP_ENABLE_BIZ_A
 #endif
 
+#ifndef APP_LOG_HEARTBEAT_ENABLE
+#define APP_LOG_HEARTBEAT_ENABLE 0U
+#endif
+
 #ifndef APP_ENABLE_SEG188
 #define APP_ENABLE_SEG188 APP_ENABLE_BIZ_A
+#endif
+
+#ifndef APP_ENABLE_TOUCH_KEY
+#define APP_ENABLE_TOUCH_KEY 0U
+#endif
+
+#ifndef APP_ENABLE_XL7219
+#define APP_ENABLE_XL7219 APP_ENABLE_BIZ_A
+#endif
+
+/* WS2812 data pin is PA7 in current hardware design. */
+#ifndef APP_WS2812_DATA_HOLD_LOW
+#define APP_WS2812_DATA_HOLD_LOW 0U
+#endif
+
+#ifndef APP_ENABLE_WS2812
+#define APP_ENABLE_WS2812 APP_ENABLE_BIZ_A
 #endif
 
 /* OLED boot behavior. */

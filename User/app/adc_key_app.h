@@ -62,7 +62,7 @@
 #endif
 
 #ifndef ADC_KEY_APP_LOG_ENABLE
-#define ADC_KEY_APP_LOG_ENABLE 1U
+#define ADC_KEY_APP_LOG_ENABLE 0U
 #endif
 
 #ifndef ADC_KEY_APP_LOG_BAUDRATE

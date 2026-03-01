@@ -36,6 +36,11 @@ OF SUCH DAMAGE.
 #include "systick.h"
 #include "FreeRTOS.h"
 #include "task.h"
+#include "app/app_config.h"
+
+#if APP_ENABLE_TOUCH_KEY
+#include "app/touch_key_app.h"
+#endif
 
 extern void vPortSVCHandler(void);
 extern void xPortPendSVHandler(void);
@@ -154,4 +159,11 @@ void SysTick_Handler(void)
     } else {
         xPortSysTickHandler();
     }
+}
+
+void EXTI5_9_IRQHandler(void)
+{
+#if APP_ENABLE_TOUCH_KEY
+    touch_key_app_irq_handler();
+#endif
 }

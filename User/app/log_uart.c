@@ -22,7 +22,13 @@ void log_uart_init(uint32_t baudrate)
 
 void log_uart_write_char(char ch)
 {
-    while(RESET == usart_flag_get(LOG_UART_PERIPH, USART_FLAG_TBE)) {
+    uint32_t timeout = 0x1FFFFU;
+
+    while((RESET == usart_flag_get(LOG_UART_PERIPH, USART_FLAG_TBE)) && (timeout > 0U)) {
+        timeout--;
+    }
+    if(0U == timeout) {
+        return;
     }
     usart_data_transmit(LOG_UART_PERIPH, (uint16_t)(uint8_t)ch);
 }
