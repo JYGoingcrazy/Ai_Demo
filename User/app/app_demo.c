@@ -16,6 +16,8 @@
 int32_t app_demo_init(void)
 {
    // int32_t ret = 0;
+   // int32_t ret = 0;
+   // int32_t ret = 0;
     int32_t ret = 0;
 
 
