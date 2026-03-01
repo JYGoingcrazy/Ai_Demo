@@ -19,7 +19,7 @@ int32_t app_demo_init(void)
    // int32_t ret = 0;
    // int32_t ret = 0;
     int32_t ret = 00;
-
+ int32_t ret = 00;
 
 #if (APP_ENABLE_LOG && !APP_ENABLE_ADC_KEY)
     log_uart_init(115200U);
