@@ -1,0 +1,1910 @@
+Component: Arm Compiler for Embedded 6.22 Tool: armlink [5ee90200]
+
+==============================================================================
+
+Section Cross References
+
+    gd32f4xx_it.o(.ARM.exidx.text.NMI_Handler) refers to gd32f4xx_it.o(.text.NMI_Handler) for [Anonymous Symbol]
+    gd32f4xx_it.o(.ARM.exidx.text.HardFault_Handler) refers to gd32f4xx_it.o(.text.HardFault_Handler) for [Anonymous Symbol]
+    gd32f4xx_it.o(.ARM.exidx.text.MemManage_Handler) refers to gd32f4xx_it.o(.text.MemManage_Handler) for [Anonymous Symbol]
+    gd32f4xx_it.o(.ARM.exidx.text.BusFault_Handler) refers to gd32f4xx_it.o(.text.BusFault_Handler) for [Anonymous Symbol]
+    gd32f4xx_it.o(.ARM.exidx.text.UsageFault_Handler) refers to gd32f4xx_it.o(.text.UsageFault_Handler) for [Anonymous Symbol]
+    gd32f4xx_it.o(.ARM.exidx.text.SVC_Handler) refers to gd32f4xx_it.o(.text.SVC_Handler) for [Anonymous Symbol]
+    gd32f4xx_it.o(.ARM.exidx.text.DebugMon_Handler) refers to gd32f4xx_it.o(.text.DebugMon_Handler) for [Anonymous Symbol]
+    gd32f4xx_it.o(.ARM.exidx.text.PendSV_Handler) refers to gd32f4xx_it.o(.text.PendSV_Handler) for [Anonymous Symbol]
+    gd32f4xx_it.o(.text.SysTick_Handler) refers to systick.o(.text.delay_decrement) for delay_decrement
+    gd32f4xx_it.o(.ARM.exidx.text.SysTick_Handler) refers to gd32f4xx_it.o(.text.SysTick_Handler) for [Anonymous Symbol]
+    systick.o(.text.systick_config) refers to system_gd32f4xx.o(.data.SystemCoreClock) for SystemCoreClock
+    systick.o(.ARM.exidx.text.systick_config) refers to systick.o(.text.systick_config) for [Anonymous Symbol]
+    systick.o(.text.delay_1ms) refers to systick.o(.bss.delay) for delay
+    systick.o(.ARM.exidx.text.delay_1ms) refers to systick.o(.text.delay_1ms) for [Anonymous Symbol]
+    systick.o(.text.delay_1us) refers to systick.o(.bss.delay) for delay
+    systick.o(.ARM.exidx.text.delay_1us) refers to systick.o(.text.delay_1us) for [Anonymous Symbol]
+    systick.o(.text.delay_decrement) refers to systick.o(.bss.delay) for delay
+    systick.o(.ARM.exidx.text.delay_decrement) refers to systick.o(.text.delay_decrement) for [Anonymous Symbol]
+    main.o(.text.main) refers to systick.o(.text.systick_config) for systick_config
+    main.o(.text.main) refers to app_demo.o(.text.app_demo_init) for app_demo_init
+    main.o(.text.main) refers to app_demo.o(.text.app_demo_task) for app_demo_task
+    main.o(.text.main) refers to app_demo.o(.text.app_demo_loop_period_ms) for app_demo_loop_period_ms
+    main.o(.text.main) refers to systick.o(.text.delay_1ms) for delay_1ms
+    main.o(.ARM.exidx.text.main) refers to main.o(.text.main) for [Anonymous Symbol]
+    adc_key.o(.text.adc_key_read_raw) refers to gd32f4xx_adc.o(.text.adc_routine_data_read) for adc_routine_data_read
+    adc_key.o(.text.adc_key_read_raw) refers to gd32f4xx_adc.o(.text.adc_flag_clear) for adc_flag_clear
+    adc_key.o(.text.adc_key_read_raw) refers to gd32f4xx_adc.o(.text.adc_software_trigger_enable) for adc_software_trigger_enable
+    adc_key.o(.text.adc_key_read_raw) refers to gd32f4xx_adc.o(.text.adc_flag_get) for adc_flag_get
+    adc_key.o(.ARM.exidx.text.adc_key_read_raw) refers to adc_key.o(.text.adc_key_read_raw) for [Anonymous Symbol]
+    adc_key.o(.ARM.exidx.text.adc_key_decode) refers to adc_key.o(.text.adc_key_decode) for [Anonymous Symbol]
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_rcu.o(.text.rcu_periph_clock_enable) for rcu_periph_clock_enable
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_gpio.o(.text.gpio_mode_set) for gpio_mode_set
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_clock_config) for adc_clock_config
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_sync_mode_config) for adc_sync_mode_config
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_special_function_config) for adc_special_function_config
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_data_alignment_config) for adc_data_alignment_config
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_resolution_config) for adc_resolution_config
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_end_of_conversion_config) for adc_end_of_conversion_config
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_external_trigger_config) for adc_external_trigger_config
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_channel_length_config) for adc_channel_length_config
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_routine_channel_config) for adc_routine_channel_config
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_enable) for adc_enable
+    adc_key.o(.text.adc_key_init) refers to gd32f4xx_adc.o(.text.adc_calibration_enable) for adc_calibration_enable
+    adc_key.o(.text.adc_key_init) refers to adc_key.o(.text.adc_key_read_raw) for adc_key_read_raw
+    adc_key.o(.ARM.exidx.text.adc_key_init) refers to adc_key.o(.text.adc_key_init) for [Anonymous Symbol]
+    adc_key.o(.text.adc_key_poll) refers to adc_key.o(.text.adc_key_read_raw) for adc_key_read_raw
+    adc_key.o(.ARM.exidx.text.adc_key_poll) refers to adc_key.o(.text.adc_key_poll) for [Anonymous Symbol]
+    adc_key.o(.ARM.exidx.text.adc_key_get_state) refers to adc_key.o(.text.adc_key_get_state) for [Anonymous Symbol]
+    adc_key.o(.ARM.exidx.text.adc_key_get_raw) refers to adc_key.o(.text.adc_key_get_raw) for [Anonymous Symbol]
+    adc_key_app.o(.text.adc_key_app_key_name) refers to adc_key_app.o(.rodata.str1.1) for .L.str.3
+    adc_key_app.o(.text.adc_key_app_key_name) refers to adc_key_app.o(.rodata..Lswitch.table.adc_key_app_task.16) for .Lswitch.table.adc_key_app_task.16
+    adc_key_app.o(.ARM.exidx.text.adc_key_app_key_name) refers to adc_key_app.o(.text.adc_key_app_key_name) for [Anonymous Symbol]
+    adc_key_app.o(.text.adc_key_app_init) refers to log_uart.o(.text.log_uart_init) for log_uart_init
+    adc_key_app.o(.text.adc_key_app_init) refers to log_uart.o(.text.log_uart_write_line) for log_uart_write_line
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key_app.o(.bss.s_adc_key_handle) for s_adc_key_handle
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key_app.o(.rodata.s_adc_key_config) for s_adc_key_config
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key.o(.text.adc_key_init) for adc_key_init
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key_app.o(.bss.g_adc_key_app_status) for g_adc_key_app_status
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key.o(.text.adc_key_get_state) for adc_key_get_state
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key.o(.text.adc_key_get_raw) for adc_key_get_raw
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key_app.o(.bss.s_last_state) for s_last_state
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key_app.o(.bss.s_log_elapsed_ms) for s_log_elapsed_ms
+    adc_key_app.o(.text.adc_key_app_init) refers to log_uart.o(.text.log_uart_write_str) for log_uart_write_str
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key_app.o(.rodata.str1.1) for .L.str.11
+    adc_key_app.o(.text.adc_key_app_init) refers to adc_key_app.o(.rodata..Lswitch.table.adc_key_app_task.16) for .Lswitch.table.adc_key_app_task.16
+    adc_key_app.o(.text.adc_key_app_init) refers to log_uart.o(.text.log_uart_write_u32) for log_uart_write_u32
+    adc_key_app.o(.ARM.exidx.text.adc_key_app_init) refers to adc_key_app.o(.text.adc_key_app_init) for [Anonymous Symbol]
+    adc_key_app.o(.text.adc_key_app_task) refers to adc_key_app.o(.bss.s_adc_key_handle) for s_adc_key_handle
+    adc_key_app.o(.text.adc_key_app_task) refers to adc_key.o(.text.adc_key_poll) for adc_key_poll
+    adc_key_app.o(.text.adc_key_app_task) refers to adc_key_app.o(.bss.g_adc_key_app_status) for g_adc_key_app_status
+    adc_key_app.o(.text.adc_key_app_task) refers to log_uart.o(.text.log_uart_write_str) for log_uart_write_str
+    adc_key_app.o(.text.adc_key_app_task) refers to adc_key_app.o(.rodata.str1.1) for .L.str.11
+    adc_key_app.o(.text.adc_key_app_task) refers to adc_key_app.o(.rodata..Lswitch.table.adc_key_app_task.16) for .Lswitch.table.adc_key_app_task.16
+    adc_key_app.o(.text.adc_key_app_task) refers to log_uart.o(.text.log_uart_write_u32) for log_uart_write_u32
+    adc_key_app.o(.text.adc_key_app_task) refers to adc_key_app.o(.bss.s_last_state) for s_last_state
+    adc_key_app.o(.text.adc_key_app_task) refers to adc_key_app.o(.bss.s_log_elapsed_ms) for s_log_elapsed_ms
+    adc_key_app.o(.ARM.exidx.text.adc_key_app_task) refers to adc_key_app.o(.text.adc_key_app_task) for [Anonymous Symbol]
+    adc_key_app.o(.text.adc_key_app_get_status) refers to adc_key_app.o(.bss.g_adc_key_app_status) for g_adc_key_app_status
+    adc_key_app.o(.ARM.exidx.text.adc_key_app_get_status) refers to adc_key_app.o(.text.adc_key_app_get_status) for [Anonymous Symbol]
+    adc_key_app.o(.rodata.s_adc_key_config) refers to adc_key_app.o(.rodata.s_adc_key_thresholds) for [Anonymous Symbol]
+    adc_key_app.o(.rodata..Lswitch.table.adc_key_app_task.16) refers to adc_key_app.o(.rodata.str1.1) for [Anonymous Symbol]
+    app_demo.o(.text.app_demo_init) refers to adc_key_app.o(.text.adc_key_app_init) for adc_key_app_init
+    app_demo.o(.text.app_demo_init) refers to oled_i2c.o(.text.oled_i2c_init) for oled_i2c_init
+    app_demo.o(.text.app_demo_init) refers to log_uart.o(.text.log_uart_write_line) for log_uart_write_line
+    app_demo.o(.text.app_demo_init) refers to oled_i2c.o(.text.oled_i2c_fill) for oled_i2c_fill
+    app_demo.o(.ARM.exidx.text.app_demo_init) refers to app_demo.o(.text.app_demo_init) for [Anonymous Symbol]
+    app_demo.o(.text.app_demo_task) refers to adc_key_app.o(.text.adc_key_app_task) for adc_key_app_task
+    app_demo.o(.ARM.exidx.text.app_demo_task) refers to app_demo.o(.text.app_demo_task) for [Anonymous Symbol]
+    app_demo.o(.ARM.exidx.text.app_demo_loop_period_ms) refers to app_demo.o(.text.app_demo_loop_period_ms) for [Anonymous Symbol]
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_rcu.o(.text.rcu_periph_clock_enable) for rcu_periph_clock_enable
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_gpio.o(.text.gpio_mode_set) for gpio_mode_set
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_gpio.o(.text.gpio_output_options_set) for gpio_output_options_set
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_gpio.o(.text.gpio_af_set) for gpio_af_set
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_usart.o(.text.usart_deinit) for usart_deinit
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_usart.o(.text.usart_baudrate_set) for usart_baudrate_set
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_usart.o(.text.usart_word_length_set) for usart_word_length_set
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_usart.o(.text.usart_stop_bit_set) for usart_stop_bit_set
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_usart.o(.text.usart_parity_config) for usart_parity_config
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_usart.o(.text.usart_transmit_config) for usart_transmit_config
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_usart.o(.text.usart_receive_config) for usart_receive_config
+    log_uart.o(.text.log_uart_init) refers to gd32f4xx_usart.o(.text.usart_enable) for usart_enable
+    log_uart.o(.ARM.exidx.text.log_uart_init) refers to log_uart.o(.text.log_uart_init) for [Anonymous Symbol]
+    log_uart.o(.text.log_uart_write_char) refers to gd32f4xx_usart.o(.text.usart_flag_get) for usart_flag_get
+    log_uart.o(.text.log_uart_write_char) refers to gd32f4xx_usart.o(.text.usart_data_transmit) for usart_data_transmit
+    log_uart.o(.ARM.exidx.text.log_uart_write_char) refers to log_uart.o(.text.log_uart_write_char) for [Anonymous Symbol]
+    log_uart.o(.text.log_uart_write_str) refers to gd32f4xx_usart.o(.text.usart_flag_get) for usart_flag_get
+    log_uart.o(.text.log_uart_write_str) refers to gd32f4xx_usart.o(.text.usart_data_transmit) for usart_data_transmit
+    log_uart.o(.ARM.exidx.text.log_uart_write_str) refers to log_uart.o(.text.log_uart_write_str) for [Anonymous Symbol]
+    log_uart.o(.text.log_uart_write_u32) refers to gd32f4xx_usart.o(.text.usart_flag_get) for usart_flag_get
+    log_uart.o(.text.log_uart_write_u32) refers to gd32f4xx_usart.o(.text.usart_data_transmit) for usart_data_transmit
+    log_uart.o(.ARM.exidx.text.log_uart_write_u32) refers to log_uart.o(.text.log_uart_write_u32) for [Anonymous Symbol]
+    log_uart.o(.text.log_uart_write_line) refers to gd32f4xx_usart.o(.text.usart_flag_get) for usart_flag_get
+    log_uart.o(.text.log_uart_write_line) refers to gd32f4xx_usart.o(.text.usart_data_transmit) for usart_data_transmit
+    log_uart.o(.ARM.exidx.text.log_uart_write_line) refers to log_uart.o(.text.log_uart_write_line) for [Anonymous Symbol]
+    oled_i2c.o(.text.oled_i2c_fill) refers to memseta.o(.text) for __aeabi_memset4
+    oled_i2c.o(.text.oled_i2c_fill) refers to oled_i2c.o(.text.oled_i2c_write) for oled_i2c_write
+    oled_i2c.o(.ARM.exidx.text.oled_i2c_fill) refers to oled_i2c.o(.text.oled_i2c_fill) for [Anonymous Symbol]
+    oled_i2c.o(.text.oled_i2c_write) refers to gd32f4xx_i2c.o(.text.i2c_flag_get) for i2c_flag_get
+    oled_i2c.o(.text.oled_i2c_write) refers to gd32f4xx_i2c.o(.text.i2c_start_on_bus) for i2c_start_on_bus
+    oled_i2c.o(.text.oled_i2c_write) refers to oled_i2c.o(.text.oled_i2c_wait_flag) for oled_i2c_wait_flag
+    oled_i2c.o(.text.oled_i2c_write) refers to gd32f4xx_i2c.o(.text.i2c_master_addressing) for i2c_master_addressing
+    oled_i2c.o(.text.oled_i2c_write) refers to gd32f4xx_i2c.o(.text.i2c_flag_clear) for i2c_flag_clear
+    oled_i2c.o(.text.oled_i2c_write) refers to gd32f4xx_i2c.o(.text.i2c_data_transmit) for i2c_data_transmit
+    oled_i2c.o(.text.oled_i2c_write) refers to gd32f4xx_i2c.o(.text.i2c_stop_on_bus) for i2c_stop_on_bus
+    oled_i2c.o(.ARM.exidx.text.oled_i2c_write) refers to oled_i2c.o(.text.oled_i2c_write) for [Anonymous Symbol]
+    oled_i2c.o(.text.oled_i2c_clear) refers to oled_i2c.o(.text.oled_i2c_fill) for oled_i2c_fill
+    oled_i2c.o(.ARM.exidx.text.oled_i2c_clear) refers to oled_i2c.o(.text.oled_i2c_clear) for [Anonymous Symbol]
+    oled_i2c.o(.text.oled_i2c_display_on) refers to oled_i2c.o(.text.oled_i2c_write) for oled_i2c_write
+    oled_i2c.o(.ARM.exidx.text.oled_i2c_display_on) refers to oled_i2c.o(.text.oled_i2c_display_on) for [Anonymous Symbol]
+    oled_i2c.o(.text.oled_i2c_display_off) refers to oled_i2c.o(.text.oled_i2c_write) for oled_i2c_write
+    oled_i2c.o(.ARM.exidx.text.oled_i2c_display_off) refers to oled_i2c.o(.text.oled_i2c_display_off) for [Anonymous Symbol]
+    oled_i2c.o(.text.oled_i2c_init) refers to gd32f4xx_rcu.o(.text.rcu_periph_clock_enable) for rcu_periph_clock_enable
+    oled_i2c.o(.text.oled_i2c_init) refers to gd32f4xx_gpio.o(.text.gpio_af_set) for gpio_af_set
+    oled_i2c.o(.text.oled_i2c_init) refers to gd32f4xx_gpio.o(.text.gpio_mode_set) for gpio_mode_set
+    oled_i2c.o(.text.oled_i2c_init) refers to gd32f4xx_gpio.o(.text.gpio_output_options_set) for gpio_output_options_set
+    oled_i2c.o(.text.oled_i2c_init) refers to gd32f4xx_i2c.o(.text.i2c_deinit) for i2c_deinit
+    oled_i2c.o(.text.oled_i2c_init) refers to gd32f4xx_i2c.o(.text.i2c_clock_config) for i2c_clock_config
+    oled_i2c.o(.text.oled_i2c_init) refers to gd32f4xx_i2c.o(.text.i2c_mode_addr_config) for i2c_mode_addr_config
+    oled_i2c.o(.text.oled_i2c_init) refers to gd32f4xx_i2c.o(.text.i2c_ack_config) for i2c_ack_config
+    oled_i2c.o(.text.oled_i2c_init) refers to gd32f4xx_i2c.o(.text.i2c_enable) for i2c_enable
+    oled_i2c.o(.text.oled_i2c_init) refers to oled_i2c.o(.text.oled_i2c_write) for oled_i2c_write
+    oled_i2c.o(.text.oled_i2c_init) refers to oled_i2c.o(.text.oled_i2c_fill) for oled_i2c_fill
+    oled_i2c.o(.ARM.exidx.text.oled_i2c_init) refers to oled_i2c.o(.text.oled_i2c_init) for [Anonymous Symbol]
+    oled_i2c.o(.text.oled_i2c_wait_flag) refers to gd32f4xx_i2c.o(.text.i2c_flag_get) for i2c_flag_get
+    oled_i2c.o(.text.oled_i2c_wait_flag) refers to gd32f4xx_i2c.o(.text.i2c_flag_clear) for i2c_flag_clear
+    oled_i2c.o(.ARM.exidx.text.oled_i2c_wait_flag) refers to oled_i2c.o(.text.oled_i2c_wait_flag) for [Anonymous Symbol]
+    startup_gd32f407_427.o(RESET) refers to startup_gd32f407_427.o(STACK) for __initial_sp
+    startup_gd32f407_427.o(RESET) refers to startup_gd32f407_427.o(.text) for Reset_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.NMI_Handler) for NMI_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.HardFault_Handler) for HardFault_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.MemManage_Handler) for MemManage_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.BusFault_Handler) for BusFault_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.UsageFault_Handler) for UsageFault_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.SVC_Handler) for SVC_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.DebugMon_Handler) for DebugMon_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.PendSV_Handler) for PendSV_Handler
+    startup_gd32f407_427.o(RESET) refers to gd32f4xx_it.o(.text.SysTick_Handler) for SysTick_Handler
+    startup_gd32f407_427.o(.text) refers to system_gd32f4xx.o(.text.SystemInit) for SystemInit
+    startup_gd32f407_427.o(.text) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    system_gd32f4xx.o(.ARM.exidx.text.SystemInit) refers to system_gd32f4xx.o(.text.SystemInit) for [Anonymous Symbol]
+    system_gd32f4xx.o(.text.SystemCoreClockUpdate) refers to system_gd32f4xx.o(.data.SystemCoreClock) for SystemCoreClock
+    system_gd32f4xx.o(.ARM.exidx.text.SystemCoreClockUpdate) refers to system_gd32f4xx.o(.text.SystemCoreClockUpdate) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.text.adc_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_adc.o(.text.adc_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_deinit) refers to gd32f4xx_adc.o(.text.adc_deinit) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_clock_config) refers to gd32f4xx_adc.o(.text.adc_clock_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_special_function_config) refers to gd32f4xx_adc.o(.text.adc_special_function_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_data_alignment_config) refers to gd32f4xx_adc.o(.text.adc_data_alignment_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_enable) refers to gd32f4xx_adc.o(.text.adc_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_disable) refers to gd32f4xx_adc.o(.text.adc_disable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_calibration_enable) refers to gd32f4xx_adc.o(.text.adc_calibration_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_channel_16_to_18) refers to gd32f4xx_adc.o(.text.adc_channel_16_to_18) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_resolution_config) refers to gd32f4xx_adc.o(.text.adc_resolution_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_oversample_mode_config) refers to gd32f4xx_adc.o(.text.adc_oversample_mode_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_oversample_mode_enable) refers to gd32f4xx_adc.o(.text.adc_oversample_mode_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_oversample_mode_disable) refers to gd32f4xx_adc.o(.text.adc_oversample_mode_disable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_dma_mode_enable) refers to gd32f4xx_adc.o(.text.adc_dma_mode_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_dma_mode_disable) refers to gd32f4xx_adc.o(.text.adc_dma_mode_disable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_dma_request_after_last_enable) refers to gd32f4xx_adc.o(.text.adc_dma_request_after_last_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_dma_request_after_last_disable) refers to gd32f4xx_adc.o(.text.adc_dma_request_after_last_disable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_discontinuous_mode_config) refers to gd32f4xx_adc.o(.text.adc_discontinuous_mode_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_channel_length_config) refers to gd32f4xx_adc.o(.text.adc_channel_length_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_routine_channel_config) refers to gd32f4xx_adc.o(.text.adc_routine_channel_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_inserted_channel_config) refers to gd32f4xx_adc.o(.text.adc_inserted_channel_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_inserted_channel_offset_config) refers to gd32f4xx_adc.o(.text.adc_inserted_channel_offset_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_external_trigger_source_config) refers to gd32f4xx_adc.o(.text.adc_external_trigger_source_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_external_trigger_config) refers to gd32f4xx_adc.o(.text.adc_external_trigger_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_software_trigger_enable) refers to gd32f4xx_adc.o(.text.adc_software_trigger_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_end_of_conversion_config) refers to gd32f4xx_adc.o(.text.adc_end_of_conversion_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_routine_data_read) refers to gd32f4xx_adc.o(.text.adc_routine_data_read) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_inserted_data_read) refers to gd32f4xx_adc.o(.text.adc_inserted_data_read) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_single_channel_disable) refers to gd32f4xx_adc.o(.text.adc_watchdog_single_channel_disable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_single_channel_enable) refers to gd32f4xx_adc.o(.text.adc_watchdog_single_channel_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_sequence_channel_enable) refers to gd32f4xx_adc.o(.text.adc_watchdog_sequence_channel_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_disable) refers to gd32f4xx_adc.o(.text.adc_watchdog_disable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_threshold_config) refers to gd32f4xx_adc.o(.text.adc_watchdog_threshold_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_flag_get) refers to gd32f4xx_adc.o(.text.adc_flag_get) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_flag_clear) refers to gd32f4xx_adc.o(.text.adc_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_routine_software_startconv_flag_get) refers to gd32f4xx_adc.o(.text.adc_routine_software_startconv_flag_get) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_inserted_software_startconv_flag_get) refers to gd32f4xx_adc.o(.text.adc_inserted_software_startconv_flag_get) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_interrupt_flag_get) refers to gd32f4xx_adc.o(.text.adc_interrupt_flag_get) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_interrupt_flag_clear) refers to gd32f4xx_adc.o(.text.adc_interrupt_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_interrupt_enable) refers to gd32f4xx_adc.o(.text.adc_interrupt_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_interrupt_disable) refers to gd32f4xx_adc.o(.text.adc_interrupt_disable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_mode_config) refers to gd32f4xx_adc.o(.text.adc_sync_mode_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_delay_config) refers to gd32f4xx_adc.o(.text.adc_sync_delay_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_dma_config) refers to gd32f4xx_adc.o(.text.adc_sync_dma_config) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_dma_request_after_last_enable) refers to gd32f4xx_adc.o(.text.adc_sync_dma_request_after_last_enable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_dma_request_after_last_disable) refers to gd32f4xx_adc.o(.text.adc_sync_dma_request_after_last_disable) for [Anonymous Symbol]
+    gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_routine_data_read) refers to gd32f4xx_adc.o(.text.adc_sync_routine_data_read) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.text.gpio_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_gpio.o(.text.gpio_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_deinit) refers to gd32f4xx_gpio.o(.text.gpio_deinit) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_mode_set) refers to gd32f4xx_gpio.o(.text.gpio_mode_set) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_output_options_set) refers to gd32f4xx_gpio.o(.text.gpio_output_options_set) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_bit_set) refers to gd32f4xx_gpio.o(.text.gpio_bit_set) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_bit_reset) refers to gd32f4xx_gpio.o(.text.gpio_bit_reset) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_bit_write) refers to gd32f4xx_gpio.o(.text.gpio_bit_write) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_port_write) refers to gd32f4xx_gpio.o(.text.gpio_port_write) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_input_bit_get) refers to gd32f4xx_gpio.o(.text.gpio_input_bit_get) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_input_port_get) refers to gd32f4xx_gpio.o(.text.gpio_input_port_get) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_output_bit_get) refers to gd32f4xx_gpio.o(.text.gpio_output_bit_get) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_output_port_get) refers to gd32f4xx_gpio.o(.text.gpio_output_port_get) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_af_set) refers to gd32f4xx_gpio.o(.text.gpio_af_set) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_pin_lock) refers to gd32f4xx_gpio.o(.text.gpio_pin_lock) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_bit_toggle) refers to gd32f4xx_gpio.o(.text.gpio_bit_toggle) for [Anonymous Symbol]
+    gd32f4xx_gpio.o(.ARM.exidx.text.gpio_port_toggle) refers to gd32f4xx_gpio.o(.text.gpio_port_toggle) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_deinit) refers to gd32f4xx_rcu.o(.text.rcu_deinit) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_stab_wait) refers to gd32f4xx_rcu.o(.text.rcu_osci_stab_wait) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_clock_enable) refers to gd32f4xx_rcu.o(.text.rcu_periph_clock_enable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_clock_disable) refers to gd32f4xx_rcu.o(.text.rcu_periph_clock_disable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_clock_sleep_enable) refers to gd32f4xx_rcu.o(.text.rcu_periph_clock_sleep_enable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_clock_sleep_disable) refers to gd32f4xx_rcu.o(.text.rcu_periph_clock_sleep_disable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_reset_enable) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_enable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_reset_disable) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_disable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_bkp_reset_enable) refers to gd32f4xx_rcu.o(.text.rcu_bkp_reset_enable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_bkp_reset_disable) refers to gd32f4xx_rcu.o(.text.rcu_bkp_reset_disable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_system_clock_source_config) refers to gd32f4xx_rcu.o(.text.rcu_system_clock_source_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_system_clock_source_get) refers to gd32f4xx_rcu.o(.text.rcu_system_clock_source_get) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_ahb_clock_config) refers to gd32f4xx_rcu.o(.text.rcu_ahb_clock_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_apb1_clock_config) refers to gd32f4xx_rcu.o(.text.rcu_apb1_clock_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_apb2_clock_config) refers to gd32f4xx_rcu.o(.text.rcu_apb2_clock_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_ckout0_config) refers to gd32f4xx_rcu.o(.text.rcu_ckout0_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_ckout1_config) refers to gd32f4xx_rcu.o(.text.rcu_ckout1_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_pll_config) refers to gd32f4xx_rcu.o(.text.rcu_pll_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_plli2s_config) refers to gd32f4xx_rcu.o(.text.rcu_plli2s_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_pllsai_config) refers to gd32f4xx_rcu.o(.text.rcu_pllsai_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_rtc_clock_config) refers to gd32f4xx_rcu.o(.text.rcu_rtc_clock_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_rtc_div_config) refers to gd32f4xx_rcu.o(.text.rcu_rtc_div_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_i2s_clock_config) refers to gd32f4xx_rcu.o(.text.rcu_i2s_clock_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_ck48m_clock_config) refers to gd32f4xx_rcu.o(.text.rcu_ck48m_clock_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_pll48m_clock_config) refers to gd32f4xx_rcu.o(.text.rcu_pll48m_clock_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_timer_clock_prescaler_config) refers to gd32f4xx_rcu.o(.text.rcu_timer_clock_prescaler_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_tli_clock_div_config) refers to gd32f4xx_rcu.o(.text.rcu_tli_clock_div_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_lxtal_drive_capability_config) refers to gd32f4xx_rcu.o(.text.rcu_lxtal_drive_capability_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_flag_get) refers to gd32f4xx_rcu.o(.text.rcu_flag_get) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_on) refers to gd32f4xx_rcu.o(.text.rcu_osci_on) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_off) refers to gd32f4xx_rcu.o(.text.rcu_osci_off) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_bypass_mode_enable) refers to gd32f4xx_rcu.o(.text.rcu_osci_bypass_mode_enable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_bypass_mode_disable) refers to gd32f4xx_rcu.o(.text.rcu_osci_bypass_mode_disable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_irc16m_adjust_value_set) refers to gd32f4xx_rcu.o(.text.rcu_irc16m_adjust_value_set) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_spread_spectrum_config) refers to gd32f4xx_rcu.o(.text.rcu_spread_spectrum_config) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_spread_spectrum_enable) refers to gd32f4xx_rcu.o(.text.rcu_spread_spectrum_enable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_spread_spectrum_disable) refers to gd32f4xx_rcu.o(.text.rcu_spread_spectrum_disable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_hxtal_clock_monitor_enable) refers to gd32f4xx_rcu.o(.text.rcu_hxtal_clock_monitor_enable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_hxtal_clock_monitor_disable) refers to gd32f4xx_rcu.o(.text.rcu_hxtal_clock_monitor_disable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_voltage_key_unlock) refers to gd32f4xx_rcu.o(.text.rcu_voltage_key_unlock) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_deepsleep_voltage_set) refers to gd32f4xx_rcu.o(.text.rcu_deepsleep_voltage_set) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.text.rcu_clock_freq_get) refers to gd32f4xx_rcu.o(.rodata.cst8) for .L__const.rcu_clock_freq_get.apb2_exp
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_clock_freq_get) refers to gd32f4xx_rcu.o(.text.rcu_clock_freq_get) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_all_reset_flag_clear) refers to gd32f4xx_rcu.o(.text.rcu_all_reset_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_interrupt_flag_get) refers to gd32f4xx_rcu.o(.text.rcu_interrupt_flag_get) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_interrupt_flag_clear) refers to gd32f4xx_rcu.o(.text.rcu_interrupt_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_interrupt_enable) refers to gd32f4xx_rcu.o(.text.rcu_interrupt_enable) for [Anonymous Symbol]
+    gd32f4xx_rcu.o(.ARM.exidx.text.rcu_interrupt_disable) refers to gd32f4xx_rcu.o(.text.rcu_interrupt_disable) for [Anonymous Symbol]
+    gd32f4xx_misc.o(.ARM.exidx.text.nvic_priority_group_set) refers to gd32f4xx_misc.o(.text.nvic_priority_group_set) for [Anonymous Symbol]
+    gd32f4xx_misc.o(.ARM.exidx.text.nvic_irq_enable) refers to gd32f4xx_misc.o(.text.nvic_irq_enable) for [Anonymous Symbol]
+    gd32f4xx_misc.o(.ARM.exidx.text.nvic_irq_disable) refers to gd32f4xx_misc.o(.text.nvic_irq_disable) for [Anonymous Symbol]
+    gd32f4xx_misc.o(.ARM.exidx.text.nvic_vector_table_set) refers to gd32f4xx_misc.o(.text.nvic_vector_table_set) for [Anonymous Symbol]
+    gd32f4xx_misc.o(.ARM.exidx.text.system_lowpower_set) refers to gd32f4xx_misc.o(.text.system_lowpower_set) for [Anonymous Symbol]
+    gd32f4xx_misc.o(.ARM.exidx.text.system_lowpower_reset) refers to gd32f4xx_misc.o(.text.system_lowpower_reset) for [Anonymous Symbol]
+    gd32f4xx_misc.o(.ARM.exidx.text.systick_clksource_set) refers to gd32f4xx_misc.o(.text.systick_clksource_set) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.text.usart_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_usart.o(.text.usart_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_deinit) refers to gd32f4xx_usart.o(.text.usart_deinit) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.text.usart_baudrate_set) refers to gd32f4xx_rcu.o(.text.rcu_clock_freq_get) for rcu_clock_freq_get
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_baudrate_set) refers to gd32f4xx_usart.o(.text.usart_baudrate_set) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_parity_config) refers to gd32f4xx_usart.o(.text.usart_parity_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_word_length_set) refers to gd32f4xx_usart.o(.text.usart_word_length_set) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_stop_bit_set) refers to gd32f4xx_usart.o(.text.usart_stop_bit_set) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_enable) refers to gd32f4xx_usart.o(.text.usart_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_disable) refers to gd32f4xx_usart.o(.text.usart_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_transmit_config) refers to gd32f4xx_usart.o(.text.usart_transmit_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_receive_config) refers to gd32f4xx_usart.o(.text.usart_receive_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_data_first_config) refers to gd32f4xx_usart.o(.text.usart_data_first_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_invert_config) refers to gd32f4xx_usart.o(.text.usart_invert_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_oversample_config) refers to gd32f4xx_usart.o(.text.usart_oversample_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_sample_bit_config) refers to gd32f4xx_usart.o(.text.usart_sample_bit_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_receiver_timeout_enable) refers to gd32f4xx_usart.o(.text.usart_receiver_timeout_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_receiver_timeout_disable) refers to gd32f4xx_usart.o(.text.usart_receiver_timeout_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_receiver_timeout_threshold_config) refers to gd32f4xx_usart.o(.text.usart_receiver_timeout_threshold_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_data_transmit) refers to gd32f4xx_usart.o(.text.usart_data_transmit) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_data_receive) refers to gd32f4xx_usart.o(.text.usart_data_receive) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_address_config) refers to gd32f4xx_usart.o(.text.usart_address_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_mute_mode_enable) refers to gd32f4xx_usart.o(.text.usart_mute_mode_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_mute_mode_disable) refers to gd32f4xx_usart.o(.text.usart_mute_mode_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_mute_mode_wakeup_config) refers to gd32f4xx_usart.o(.text.usart_mute_mode_wakeup_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_lin_mode_enable) refers to gd32f4xx_usart.o(.text.usart_lin_mode_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_lin_mode_disable) refers to gd32f4xx_usart.o(.text.usart_lin_mode_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_lin_break_detection_length_config) refers to gd32f4xx_usart.o(.text.usart_lin_break_detection_length_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_send_break) refers to gd32f4xx_usart.o(.text.usart_send_break) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_halfduplex_enable) refers to gd32f4xx_usart.o(.text.usart_halfduplex_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_halfduplex_disable) refers to gd32f4xx_usart.o(.text.usart_halfduplex_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_synchronous_clock_enable) refers to gd32f4xx_usart.o(.text.usart_synchronous_clock_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_synchronous_clock_disable) refers to gd32f4xx_usart.o(.text.usart_synchronous_clock_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_synchronous_clock_config) refers to gd32f4xx_usart.o(.text.usart_synchronous_clock_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_guard_time_config) refers to gd32f4xx_usart.o(.text.usart_guard_time_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_mode_enable) refers to gd32f4xx_usart.o(.text.usart_smartcard_mode_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_mode_disable) refers to gd32f4xx_usart.o(.text.usart_smartcard_mode_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_mode_nack_enable) refers to gd32f4xx_usart.o(.text.usart_smartcard_mode_nack_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_mode_nack_disable) refers to gd32f4xx_usart.o(.text.usart_smartcard_mode_nack_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_autoretry_config) refers to gd32f4xx_usart.o(.text.usart_smartcard_autoretry_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_block_length_config) refers to gd32f4xx_usart.o(.text.usart_block_length_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_irda_mode_enable) refers to gd32f4xx_usart.o(.text.usart_irda_mode_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_irda_mode_disable) refers to gd32f4xx_usart.o(.text.usart_irda_mode_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_prescaler_config) refers to gd32f4xx_usart.o(.text.usart_prescaler_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_irda_lowpower_config) refers to gd32f4xx_usart.o(.text.usart_irda_lowpower_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_hardware_flow_rts_config) refers to gd32f4xx_usart.o(.text.usart_hardware_flow_rts_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_hardware_flow_cts_config) refers to gd32f4xx_usart.o(.text.usart_hardware_flow_cts_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_break_frame_coherence_config) refers to gd32f4xx_usart.o(.text.usart_break_frame_coherence_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_parity_check_coherence_config) refers to gd32f4xx_usart.o(.text.usart_parity_check_coherence_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_hardware_flow_coherence_config) refers to gd32f4xx_usart.o(.text.usart_hardware_flow_coherence_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_dma_receive_config) refers to gd32f4xx_usart.o(.text.usart_dma_receive_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_dma_transmit_config) refers to gd32f4xx_usart.o(.text.usart_dma_transmit_config) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_flag_get) refers to gd32f4xx_usart.o(.text.usart_flag_get) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_flag_clear) refers to gd32f4xx_usart.o(.text.usart_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_interrupt_enable) refers to gd32f4xx_usart.o(.text.usart_interrupt_enable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_interrupt_disable) refers to gd32f4xx_usart.o(.text.usart_interrupt_disable) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_interrupt_flag_get) refers to gd32f4xx_usart.o(.text.usart_interrupt_flag_get) for [Anonymous Symbol]
+    gd32f4xx_usart.o(.ARM.exidx.text.usart_interrupt_flag_clear) refers to gd32f4xx_usart.o(.text.usart_interrupt_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.text.timer_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_timer.o(.text.timer_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_deinit) refers to gd32f4xx_timer.o(.text.timer_deinit) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_struct_para_init) refers to gd32f4xx_timer.o(.text.timer_struct_para_init) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_init) refers to gd32f4xx_timer.o(.text.timer_init) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_enable) refers to gd32f4xx_timer.o(.text.timer_enable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_disable) refers to gd32f4xx_timer.o(.text.timer_disable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_auto_reload_shadow_enable) refers to gd32f4xx_timer.o(.text.timer_auto_reload_shadow_enable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_auto_reload_shadow_disable) refers to gd32f4xx_timer.o(.text.timer_auto_reload_shadow_disable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_update_event_enable) refers to gd32f4xx_timer.o(.text.timer_update_event_enable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_update_event_disable) refers to gd32f4xx_timer.o(.text.timer_update_event_disable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_alignment) refers to gd32f4xx_timer.o(.text.timer_counter_alignment) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_up_direction) refers to gd32f4xx_timer.o(.text.timer_counter_up_direction) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_down_direction) refers to gd32f4xx_timer.o(.text.timer_counter_down_direction) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_prescaler_config) refers to gd32f4xx_timer.o(.text.timer_prescaler_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_repetition_value_config) refers to gd32f4xx_timer.o(.text.timer_repetition_value_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_autoreload_value_config) refers to gd32f4xx_timer.o(.text.timer_autoreload_value_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_value_config) refers to gd32f4xx_timer.o(.text.timer_counter_value_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_read) refers to gd32f4xx_timer.o(.text.timer_counter_read) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_prescaler_read) refers to gd32f4xx_timer.o(.text.timer_prescaler_read) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_single_pulse_mode_config) refers to gd32f4xx_timer.o(.text.timer_single_pulse_mode_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_update_source_config) refers to gd32f4xx_timer.o(.text.timer_update_source_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_dma_enable) refers to gd32f4xx_timer.o(.text.timer_dma_enable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_dma_disable) refers to gd32f4xx_timer.o(.text.timer_dma_disable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_dma_request_source_select) refers to gd32f4xx_timer.o(.text.timer_channel_dma_request_source_select) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_dma_transfer_config) refers to gd32f4xx_timer.o(.text.timer_dma_transfer_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_event_software_generate) refers to gd32f4xx_timer.o(.text.timer_event_software_generate) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_break_struct_para_init) refers to gd32f4xx_timer.o(.text.timer_break_struct_para_init) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_break_config) refers to gd32f4xx_timer.o(.text.timer_break_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_break_enable) refers to gd32f4xx_timer.o(.text.timer_break_enable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_break_disable) refers to gd32f4xx_timer.o(.text.timer_break_disable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_automatic_output_enable) refers to gd32f4xx_timer.o(.text.timer_automatic_output_enable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_automatic_output_disable) refers to gd32f4xx_timer.o(.text.timer_automatic_output_disable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_primary_output_config) refers to gd32f4xx_timer.o(.text.timer_primary_output_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_control_shadow_config) refers to gd32f4xx_timer.o(.text.timer_channel_control_shadow_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_control_shadow_update_config) refers to gd32f4xx_timer.o(.text.timer_channel_control_shadow_update_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_struct_para_init) refers to gd32f4xx_timer.o(.text.timer_channel_output_struct_para_init) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_config) refers to gd32f4xx_timer.o(.text.timer_channel_output_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_mode_config) refers to gd32f4xx_timer.o(.text.timer_channel_output_mode_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_pulse_value_config) refers to gd32f4xx_timer.o(.text.timer_channel_output_pulse_value_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_shadow_config) refers to gd32f4xx_timer.o(.text.timer_channel_output_shadow_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_fast_config) refers to gd32f4xx_timer.o(.text.timer_channel_output_fast_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_clear_config) refers to gd32f4xx_timer.o(.text.timer_channel_output_clear_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_polarity_config) refers to gd32f4xx_timer.o(.text.timer_channel_output_polarity_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_complementary_output_polarity_config) refers to gd32f4xx_timer.o(.text.timer_channel_complementary_output_polarity_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_state_config) refers to gd32f4xx_timer.o(.text.timer_channel_output_state_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_complementary_output_state_config) refers to gd32f4xx_timer.o(.text.timer_channel_complementary_output_state_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_input_struct_para_init) refers to gd32f4xx_timer.o(.text.timer_channel_input_struct_para_init) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_input_capture_config) refers to gd32f4xx_timer.o(.text.timer_input_capture_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_input_capture_prescaler_config) refers to gd32f4xx_timer.o(.text.timer_channel_input_capture_prescaler_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_capture_value_register_read) refers to gd32f4xx_timer.o(.text.timer_channel_capture_value_register_read) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_input_pwm_capture_config) refers to gd32f4xx_timer.o(.text.timer_input_pwm_capture_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_hall_mode_config) refers to gd32f4xx_timer.o(.text.timer_hall_mode_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_input_trigger_source_select) refers to gd32f4xx_timer.o(.text.timer_input_trigger_source_select) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_master_output_trigger_source_select) refers to gd32f4xx_timer.o(.text.timer_master_output_trigger_source_select) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_slave_mode_select) refers to gd32f4xx_timer.o(.text.timer_slave_mode_select) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_master_slave_mode_config) refers to gd32f4xx_timer.o(.text.timer_master_slave_mode_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_external_trigger_config) refers to gd32f4xx_timer.o(.text.timer_external_trigger_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_quadrature_decoder_mode_config) refers to gd32f4xx_timer.o(.text.timer_quadrature_decoder_mode_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_internal_clock_config) refers to gd32f4xx_timer.o(.text.timer_internal_clock_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_internal_trigger_as_external_clock_config) refers to gd32f4xx_timer.o(.text.timer_internal_trigger_as_external_clock_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_external_trigger_as_external_clock_config) refers to gd32f4xx_timer.o(.text.timer_external_trigger_as_external_clock_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_external_clock_mode0_config) refers to gd32f4xx_timer.o(.text.timer_external_clock_mode0_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_external_clock_mode1_config) refers to gd32f4xx_timer.o(.text.timer_external_clock_mode1_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_external_clock_mode1_disable) refers to gd32f4xx_timer.o(.text.timer_external_clock_mode1_disable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_remap_config) refers to gd32f4xx_timer.o(.text.timer_channel_remap_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_write_chxval_register_config) refers to gd32f4xx_timer.o(.text.timer_write_chxval_register_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_output_value_selection_config) refers to gd32f4xx_timer.o(.text.timer_output_value_selection_config) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_flag_get) refers to gd32f4xx_timer.o(.text.timer_flag_get) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_flag_clear) refers to gd32f4xx_timer.o(.text.timer_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_interrupt_enable) refers to gd32f4xx_timer.o(.text.timer_interrupt_enable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_interrupt_disable) refers to gd32f4xx_timer.o(.text.timer_interrupt_disable) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_interrupt_flag_get) refers to gd32f4xx_timer.o(.text.timer_interrupt_flag_get) for [Anonymous Symbol]
+    gd32f4xx_timer.o(.ARM.exidx.text.timer_interrupt_flag_clear) refers to gd32f4xx_timer.o(.text.timer_interrupt_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.text.i2c_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_i2c.o(.text.i2c_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_deinit) refers to gd32f4xx_i2c.o(.text.i2c_deinit) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.text.i2c_clock_config) refers to gd32f4xx_rcu.o(.text.rcu_clock_freq_get) for rcu_clock_freq_get
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_clock_config) refers to gd32f4xx_i2c.o(.text.i2c_clock_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_mode_addr_config) refers to gd32f4xx_i2c.o(.text.i2c_mode_addr_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_smbus_type_config) refers to gd32f4xx_i2c.o(.text.i2c_smbus_type_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_ack_config) refers to gd32f4xx_i2c.o(.text.i2c_ack_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_ackpos_config) refers to gd32f4xx_i2c.o(.text.i2c_ackpos_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_master_addressing) refers to gd32f4xx_i2c.o(.text.i2c_master_addressing) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_dualaddr_enable) refers to gd32f4xx_i2c.o(.text.i2c_dualaddr_enable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_dualaddr_disable) refers to gd32f4xx_i2c.o(.text.i2c_dualaddr_disable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_enable) refers to gd32f4xx_i2c.o(.text.i2c_enable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_disable) refers to gd32f4xx_i2c.o(.text.i2c_disable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_start_on_bus) refers to gd32f4xx_i2c.o(.text.i2c_start_on_bus) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_stop_on_bus) refers to gd32f4xx_i2c.o(.text.i2c_stop_on_bus) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_data_transmit) refers to gd32f4xx_i2c.o(.text.i2c_data_transmit) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_data_receive) refers to gd32f4xx_i2c.o(.text.i2c_data_receive) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_dma_config) refers to gd32f4xx_i2c.o(.text.i2c_dma_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_dma_last_transfer_config) refers to gd32f4xx_i2c.o(.text.i2c_dma_last_transfer_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_stretch_scl_low_config) refers to gd32f4xx_i2c.o(.text.i2c_stretch_scl_low_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_slave_response_to_gcall_config) refers to gd32f4xx_i2c.o(.text.i2c_slave_response_to_gcall_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_software_reset_config) refers to gd32f4xx_i2c.o(.text.i2c_software_reset_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_pec_config) refers to gd32f4xx_i2c.o(.text.i2c_pec_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_pec_transfer_config) refers to gd32f4xx_i2c.o(.text.i2c_pec_transfer_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_pec_value_get) refers to gd32f4xx_i2c.o(.text.i2c_pec_value_get) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_smbus_alert_config) refers to gd32f4xx_i2c.o(.text.i2c_smbus_alert_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_smbus_arp_config) refers to gd32f4xx_i2c.o(.text.i2c_smbus_arp_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_analog_noise_filter_disable) refers to gd32f4xx_i2c.o(.text.i2c_analog_noise_filter_disable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_analog_noise_filter_enable) refers to gd32f4xx_i2c.o(.text.i2c_analog_noise_filter_enable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_digital_noise_filter_config) refers to gd32f4xx_i2c.o(.text.i2c_digital_noise_filter_config) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_sam_enable) refers to gd32f4xx_i2c.o(.text.i2c_sam_enable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_sam_disable) refers to gd32f4xx_i2c.o(.text.i2c_sam_disable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_sam_timeout_enable) refers to gd32f4xx_i2c.o(.text.i2c_sam_timeout_enable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_sam_timeout_disable) refers to gd32f4xx_i2c.o(.text.i2c_sam_timeout_disable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_flag_get) refers to gd32f4xx_i2c.o(.text.i2c_flag_get) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_flag_clear) refers to gd32f4xx_i2c.o(.text.i2c_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_interrupt_enable) refers to gd32f4xx_i2c.o(.text.i2c_interrupt_enable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_interrupt_disable) refers to gd32f4xx_i2c.o(.text.i2c_interrupt_disable) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_interrupt_flag_get) refers to gd32f4xx_i2c.o(.text.i2c_interrupt_flag_get) for [Anonymous Symbol]
+    gd32f4xx_i2c.o(.ARM.exidx.text.i2c_interrupt_flag_clear) refers to gd32f4xx_i2c.o(.text.i2c_interrupt_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.text.spi_i2s_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_enable) for rcu_periph_reset_enable
+    gd32f4xx_spi.o(.text.spi_i2s_deinit) refers to gd32f4xx_rcu.o(.text.rcu_periph_reset_disable) for rcu_periph_reset_disable
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_deinit) refers to gd32f4xx_spi.o(.text.spi_i2s_deinit) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_struct_para_init) refers to gd32f4xx_spi.o(.text.spi_struct_para_init) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_init) refers to gd32f4xx_spi.o(.text.spi_init) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_enable) refers to gd32f4xx_spi.o(.text.spi_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_disable) refers to gd32f4xx_spi.o(.text.spi_disable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.i2s_init) refers to gd32f4xx_spi.o(.text.i2s_init) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.text.i2s_psc_config) refers to gd32f4xx_rcu.o(.text.rcu_osci_on) for rcu_osci_on
+    gd32f4xx_spi.o(.text.i2s_psc_config) refers to gd32f4xx_rcu.o(.text.rcu_osci_stab_wait) for rcu_osci_stab_wait
+    gd32f4xx_spi.o(.text.i2s_psc_config) refers to gd32f4xx_rcu.o(.text.rcu_i2s_clock_config) for rcu_i2s_clock_config
+    gd32f4xx_spi.o(.ARM.exidx.text.i2s_psc_config) refers to gd32f4xx_spi.o(.text.i2s_psc_config) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.i2s_enable) refers to gd32f4xx_spi.o(.text.i2s_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.i2s_disable) refers to gd32f4xx_spi.o(.text.i2s_disable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_nss_output_enable) refers to gd32f4xx_spi.o(.text.spi_nss_output_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_nss_output_disable) refers to gd32f4xx_spi.o(.text.spi_nss_output_disable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_nss_internal_high) refers to gd32f4xx_spi.o(.text.spi_nss_internal_high) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_nss_internal_low) refers to gd32f4xx_spi.o(.text.spi_nss_internal_low) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_dma_enable) refers to gd32f4xx_spi.o(.text.spi_dma_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_dma_disable) refers to gd32f4xx_spi.o(.text.spi_dma_disable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_data_frame_format_config) refers to gd32f4xx_spi.o(.text.spi_i2s_data_frame_format_config) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_data_transmit) refers to gd32f4xx_spi.o(.text.spi_i2s_data_transmit) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_data_receive) refers to gd32f4xx_spi.o(.text.spi_i2s_data_receive) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_bidirectional_transfer_config) refers to gd32f4xx_spi.o(.text.spi_bidirectional_transfer_config) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.i2s_full_duplex_mode_config) refers to gd32f4xx_spi.o(.text.i2s_full_duplex_mode_config) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_format_error_clear) refers to gd32f4xx_spi.o(.text.spi_i2s_format_error_clear) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_polynomial_set) refers to gd32f4xx_spi.o(.text.spi_crc_polynomial_set) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_polynomial_get) refers to gd32f4xx_spi.o(.text.spi_crc_polynomial_get) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_on) refers to gd32f4xx_spi.o(.text.spi_crc_on) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_off) refers to gd32f4xx_spi.o(.text.spi_crc_off) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_next) refers to gd32f4xx_spi.o(.text.spi_crc_next) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_get) refers to gd32f4xx_spi.o(.text.spi_crc_get) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_error_clear) refers to gd32f4xx_spi.o(.text.spi_crc_error_clear) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_ti_mode_enable) refers to gd32f4xx_spi.o(.text.spi_ti_mode_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_ti_mode_disable) refers to gd32f4xx_spi.o(.text.spi_ti_mode_disable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_enable) refers to gd32f4xx_spi.o(.text.spi_quad_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_disable) refers to gd32f4xx_spi.o(.text.spi_quad_disable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_write_enable) refers to gd32f4xx_spi.o(.text.spi_quad_write_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_read_enable) refers to gd32f4xx_spi.o(.text.spi_quad_read_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_io23_output_enable) refers to gd32f4xx_spi.o(.text.spi_quad_io23_output_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_io23_output_disable) refers to gd32f4xx_spi.o(.text.spi_quad_io23_output_disable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_flag_get) refers to gd32f4xx_spi.o(.text.spi_i2s_flag_get) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_interrupt_enable) refers to gd32f4xx_spi.o(.text.spi_i2s_interrupt_enable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_interrupt_disable) refers to gd32f4xx_spi.o(.text.spi_i2s_interrupt_disable) for [Anonymous Symbol]
+    gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_interrupt_flag_get) refers to gd32f4xx_spi.o(.text.spi_i2s_interrupt_flag_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_wscnt_set) refers to gd32f4xx_fmc.o(.text.fmc_wscnt_set) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_unlock) refers to gd32f4xx_fmc.o(.text.fmc_unlock) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_lock) refers to gd32f4xx_fmc.o(.text.fmc_lock) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_sector_erase) refers to gd32f4xx_fmc.o(.text.fmc_sector_erase) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_ready_wait) refers to gd32f4xx_fmc.o(.text.fmc_ready_wait) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_mass_erase) refers to gd32f4xx_fmc.o(.text.fmc_mass_erase) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_bank0_erase) refers to gd32f4xx_fmc.o(.text.fmc_bank0_erase) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_bank1_erase) refers to gd32f4xx_fmc.o(.text.fmc_bank1_erase) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_word_program) refers to gd32f4xx_fmc.o(.text.fmc_word_program) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_halfword_program) refers to gd32f4xx_fmc.o(.text.fmc_halfword_program) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_byte_program) refers to gd32f4xx_fmc.o(.text.fmc_byte_program) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_unlock) refers to gd32f4xx_fmc.o(.text.ob_unlock) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_lock) refers to gd32f4xx_fmc.o(.text.ob_lock) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_start) refers to gd32f4xx_fmc.o(.text.ob_start) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_erase) refers to gd32f4xx_fmc.o(.text.ob_erase) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_write_protection_enable) refers to gd32f4xx_fmc.o(.text.ob_write_protection_enable) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_write_protection_disable) refers to gd32f4xx_fmc.o(.text.ob_write_protection_disable) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_drp_enable) refers to gd32f4xx_fmc.o(.text.ob_drp_enable) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_drp_disable) refers to gd32f4xx_fmc.o(.text.ob_drp_disable) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_security_protection_config) refers to gd32f4xx_fmc.o(.text.ob_security_protection_config) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_user_write) refers to gd32f4xx_fmc.o(.text.ob_user_write) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_user_bor_threshold) refers to gd32f4xx_fmc.o(.text.ob_user_bor_threshold) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_boot_mode_config) refers to gd32f4xx_fmc.o(.text.ob_boot_mode_config) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_user_get) refers to gd32f4xx_fmc.o(.text.ob_user_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_write_protection0_get) refers to gd32f4xx_fmc.o(.text.ob_write_protection0_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_write_protection1_get) refers to gd32f4xx_fmc.o(.text.ob_write_protection1_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_drp0_get) refers to gd32f4xx_fmc.o(.text.ob_drp0_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_drp1_get) refers to gd32f4xx_fmc.o(.text.ob_drp1_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_spc_get) refers to gd32f4xx_fmc.o(.text.ob_spc_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.ob_user_bor_threshold_get) refers to gd32f4xx_fmc.o(.text.ob_user_bor_threshold_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_flag_get) refers to gd32f4xx_fmc.o(.text.fmc_flag_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_flag_clear) refers to gd32f4xx_fmc.o(.text.fmc_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_interrupt_enable) refers to gd32f4xx_fmc.o(.text.fmc_interrupt_enable) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_interrupt_disable) refers to gd32f4xx_fmc.o(.text.fmc_interrupt_disable) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_interrupt_flag_get) refers to gd32f4xx_fmc.o(.text.fmc_interrupt_flag_get) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_interrupt_flag_clear) refers to gd32f4xx_fmc.o(.text.fmc_interrupt_flag_clear) for [Anonymous Symbol]
+    gd32f4xx_fmc.o(.ARM.exidx.text.fmc_state_get) refers to gd32f4xx_fmc.o(.text.fmc_state_get) for [Anonymous Symbol]
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry10a.o(.ARM.Collect$$$$0000000D) for __rt_final_cpp
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry11a.o(.ARM.Collect$$$$0000000F) for __rt_final_exit
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry7b.o(.ARM.Collect$$$$00000008) for _main_clock
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry8b.o(.ARM.Collect$$$$0000000A) for _main_cpp_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry9a.o(.ARM.Collect$$$$0000000B) for _main_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry5.o(.ARM.Collect$$$$00000004) for _main_scatterload
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry2.o(.ARM.Collect$$$$00000001) for _main_stk
+    entry2.o(.ARM.Collect$$$$00000001) refers to entry2.o(.ARM.Collect$$$$00002712) for __lit__00000000
+    entry2.o(.ARM.Collect$$$$00002712) refers to startup_gd32f407_427.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to startup_gd32f407_427.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    entry5.o(.ARM.Collect$$$$00000004) refers to init.o(.text) for __scatterload
+    entry9a.o(.ARM.Collect$$$$0000000B) refers to main.o(.text.main) for main
+    entry9b.o(.ARM.Collect$$$$0000000C) refers to main.o(.text.main) for main
+    init.o(.text) refers to entry5.o(.ARM.Collect$$$$00000004) for __main_after_scatterload
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing gd32f4xx_it.o(.text), (0 bytes).
+    Removing gd32f4xx_it.o(.ARM.exidx.text.NMI_Handler), (8 bytes).
+    Removing gd32f4xx_it.o(.ARM.exidx.text.HardFault_Handler), (8 bytes).
+    Removing gd32f4xx_it.o(.ARM.exidx.text.MemManage_Handler), (8 bytes).
+    Removing gd32f4xx_it.o(.ARM.exidx.text.BusFault_Handler), (8 bytes).
+    Removing gd32f4xx_it.o(.ARM.exidx.text.UsageFault_Handler), (8 bytes).
+    Removing gd32f4xx_it.o(.ARM.exidx.text.SVC_Handler), (8 bytes).
+    Removing gd32f4xx_it.o(.ARM.exidx.text.DebugMon_Handler), (8 bytes).
+    Removing gd32f4xx_it.o(.ARM.exidx.text.PendSV_Handler), (8 bytes).
+    Removing gd32f4xx_it.o(.ARM.exidx.text.SysTick_Handler), (8 bytes).
+    Removing systick.o(.text), (0 bytes).
+    Removing systick.o(.ARM.exidx.text.systick_config), (8 bytes).
+    Removing systick.o(.ARM.exidx.text.delay_1ms), (8 bytes).
+    Removing systick.o(.text.delay_1us), (20 bytes).
+    Removing systick.o(.ARM.exidx.text.delay_1us), (8 bytes).
+    Removing systick.o(.ARM.exidx.text.delay_decrement), (8 bytes).
+    Removing main.o(.text), (0 bytes).
+    Removing main.o(.ARM.exidx.text.main), (8 bytes).
+    Removing main.o(.ARM.use_no_argv), (4 bytes).
+    Removing adc_key.o(.text), (0 bytes).
+    Removing adc_key.o(.ARM.exidx.text.adc_key_read_raw), (8 bytes).
+    Removing adc_key.o(.text.adc_key_decode), (44 bytes).
+    Removing adc_key.o(.ARM.exidx.text.adc_key_decode), (8 bytes).
+    Removing adc_key.o(.ARM.exidx.text.adc_key_init), (8 bytes).
+    Removing adc_key.o(.ARM.exidx.text.adc_key_poll), (8 bytes).
+    Removing adc_key.o(.ARM.exidx.text.adc_key_get_state), (8 bytes).
+    Removing adc_key.o(.ARM.exidx.text.adc_key_get_raw), (8 bytes).
+    Removing adc_key_app.o(.text), (0 bytes).
+    Removing adc_key_app.o(.text.adc_key_app_key_name), (32 bytes).
+    Removing adc_key_app.o(.ARM.exidx.text.adc_key_app_key_name), (8 bytes).
+    Removing adc_key_app.o(.ARM.exidx.text.adc_key_app_init), (8 bytes).
+    Removing adc_key_app.o(.ARM.exidx.text.adc_key_app_task), (8 bytes).
+    Removing adc_key_app.o(.text.adc_key_app_get_status), (10 bytes).
+    Removing adc_key_app.o(.ARM.exidx.text.adc_key_app_get_status), (8 bytes).
+    Removing app_demo.o(.text), (0 bytes).
+    Removing app_demo.o(.ARM.exidx.text.app_demo_init), (8 bytes).
+    Removing app_demo.o(.ARM.exidx.text.app_demo_task), (8 bytes).
+    Removing app_demo.o(.ARM.exidx.text.app_demo_loop_period_ms), (8 bytes).
+    Removing log_uart.o(.text), (0 bytes).
+    Removing log_uart.o(.ARM.exidx.text.log_uart_init), (8 bytes).
+    Removing log_uart.o(.text.log_uart_write_char), (36 bytes).
+    Removing log_uart.o(.ARM.exidx.text.log_uart_write_char), (8 bytes).
+    Removing log_uart.o(.ARM.exidx.text.log_uart_write_str), (8 bytes).
+    Removing log_uart.o(.ARM.exidx.text.log_uart_write_u32), (8 bytes).
+    Removing log_uart.o(.ARM.exidx.text.log_uart_write_line), (8 bytes).
+    Removing oled_i2c.o(.text), (0 bytes).
+    Removing oled_i2c.o(.ARM.exidx.text.oled_i2c_fill), (8 bytes).
+    Removing oled_i2c.o(.ARM.exidx.text.oled_i2c_write), (8 bytes).
+    Removing oled_i2c.o(.text.oled_i2c_clear), (6 bytes).
+    Removing oled_i2c.o(.ARM.exidx.text.oled_i2c_clear), (8 bytes).
+    Removing oled_i2c.o(.text.oled_i2c_display_on), (26 bytes).
+    Removing oled_i2c.o(.ARM.exidx.text.oled_i2c_display_on), (8 bytes).
+    Removing oled_i2c.o(.text.oled_i2c_display_off), (26 bytes).
+    Removing oled_i2c.o(.ARM.exidx.text.oled_i2c_display_off), (8 bytes).
+    Removing oled_i2c.o(.ARM.exidx.text.oled_i2c_init), (8 bytes).
+    Removing oled_i2c.o(.ARM.exidx.text.oled_i2c_wait_flag), (8 bytes).
+    Removing startup_gd32f407_427.o(HEAP), (1024 bytes).
+    Removing system_gd32f4xx.o(.text), (0 bytes).
+    Removing system_gd32f4xx.o(.ARM.exidx.text.SystemInit), (8 bytes).
+    Removing system_gd32f4xx.o(.text.SystemCoreClockUpdate), (140 bytes).
+    Removing system_gd32f4xx.o(.ARM.exidx.text.SystemCoreClockUpdate), (8 bytes).
+    Removing gd32f4xx_adc.o(.text), (0 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_deinit), (22 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_deinit), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_clock_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_special_function_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_data_alignment_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_disable), (10 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_disable), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_calibration_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_channel_16_to_18), (72 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_channel_16_to_18), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_resolution_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_oversample_mode_config), (48 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_oversample_mode_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_oversample_mode_enable), (14 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_oversample_mode_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_oversample_mode_disable), (14 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_oversample_mode_disable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_dma_mode_enable), (10 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_dma_mode_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_dma_mode_disable), (10 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_dma_mode_disable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_dma_request_after_last_enable), (10 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_dma_request_after_last_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_dma_request_after_last_disable), (10 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_dma_request_after_last_disable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_discontinuous_mode_config), (66 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_discontinuous_mode_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_channel_length_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_routine_channel_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_inserted_channel_config), (106 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_inserted_channel_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_inserted_channel_offset_config), (26 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_inserted_channel_offset_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_external_trigger_source_config), (34 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_external_trigger_source_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_external_trigger_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_software_trigger_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_end_of_conversion_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_routine_data_read), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_inserted_data_read), (20 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_inserted_data_read), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_watchdog_single_channel_disable), (10 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_single_channel_disable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_watchdog_single_channel_enable), (24 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_single_channel_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_watchdog_sequence_channel_enable), (52 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_sequence_channel_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_watchdog_disable), (36 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_disable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_watchdog_threshold_config), (14 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_watchdog_threshold_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_flag_get), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_flag_clear), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_routine_software_startconv_flag_get), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_routine_software_startconv_flag_get), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_inserted_software_startconv_flag_get), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_inserted_software_startconv_flag_get), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_interrupt_flag_get), (96 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_interrupt_flag_get), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_interrupt_flag_clear), (10 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_interrupt_flag_clear), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_interrupt_enable), (34 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_interrupt_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_interrupt_disable), (36 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_interrupt_disable), (8 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_mode_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_sync_delay_config), (24 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_delay_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_sync_dma_config), (24 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_dma_config), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_sync_dma_request_after_last_enable), (18 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_dma_request_after_last_enable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_sync_dma_request_after_last_disable), (18 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_dma_request_after_last_disable), (8 bytes).
+    Removing gd32f4xx_adc.o(.text.adc_sync_routine_data_read), (12 bytes).
+    Removing gd32f4xx_adc.o(.ARM.exidx.text.adc_sync_routine_data_read), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text), (0 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_deinit), (42 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_deinit), (8 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_mode_set), (8 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_output_options_set), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_bit_set), (4 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_bit_set), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_bit_reset), (4 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_bit_reset), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_bit_write), (12 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_bit_write), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_port_write), (4 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_port_write), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_input_bit_get), (10 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_input_bit_get), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_input_port_get), (6 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_input_port_get), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_output_bit_get), (10 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_output_bit_get), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_output_port_get), (6 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_output_port_get), (8 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_af_set), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_pin_lock), (16 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_pin_lock), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_bit_toggle), (4 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_bit_toggle), (8 bytes).
+    Removing gd32f4xx_gpio.o(.text.gpio_port_toggle), (8 bytes).
+    Removing gd32f4xx_gpio.o(.ARM.exidx.text.gpio_port_toggle), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text), (0 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_deinit), (154 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_deinit), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_osci_stab_wait), (452 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_stab_wait), (8 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_clock_enable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_periph_clock_disable), (32 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_clock_disable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_periph_clock_sleep_enable), (30 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_clock_sleep_enable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_periph_clock_sleep_disable), (32 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_clock_sleep_disable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_reset_enable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_periph_reset_disable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_bkp_reset_enable), (18 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_bkp_reset_enable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_bkp_reset_disable), (18 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_bkp_reset_disable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_system_clock_source_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_system_clock_source_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_system_clock_source_get), (16 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_system_clock_source_get), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_ahb_clock_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_ahb_clock_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_apb1_clock_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_apb1_clock_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_apb2_clock_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_apb2_clock_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_ckout0_config), (22 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_ckout0_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_ckout1_config), (22 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_ckout1_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_pll_config), (142 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_pll_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_plli2s_config), (42 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_plli2s_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_pllsai_config), (114 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_pllsai_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_rtc_clock_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_rtc_clock_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_rtc_div_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_rtc_div_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_i2s_clock_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_i2s_clock_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_ck48m_clock_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_ck48m_clock_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_pll48m_clock_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_pll48m_clock_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_timer_clock_prescaler_config), (34 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_timer_clock_prescaler_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_tli_clock_div_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_tli_clock_div_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_lxtal_drive_capability_config), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_lxtal_drive_capability_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_flag_get), (26 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_flag_get), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_osci_on), (30 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_on), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_osci_off), (32 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_off), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_osci_bypass_mode_enable), (64 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_bypass_mode_enable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_osci_bypass_mode_disable), (64 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_osci_bypass_mode_disable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_irc16m_adjust_value_set), (18 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_irc16m_adjust_value_set), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_spread_spectrum_config), (30 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_spread_spectrum_config), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_spread_spectrum_enable), (18 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_spread_spectrum_enable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_spread_spectrum_disable), (18 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_spread_spectrum_disable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_hxtal_clock_monitor_enable), (18 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_hxtal_clock_monitor_enable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_hxtal_clock_monitor_disable), (18 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_hxtal_clock_monitor_disable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_voltage_key_unlock), (20 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_voltage_key_unlock), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_deepsleep_voltage_set), (16 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_deepsleep_voltage_set), (8 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_clock_freq_get), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_all_reset_flag_clear), (18 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_all_reset_flag_clear), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_interrupt_flag_get), (26 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_interrupt_flag_get), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_interrupt_flag_clear), (30 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_interrupt_flag_clear), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_interrupt_enable), (30 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_interrupt_enable), (8 bytes).
+    Removing gd32f4xx_rcu.o(.text.rcu_interrupt_disable), (32 bytes).
+    Removing gd32f4xx_rcu.o(.ARM.exidx.text.rcu_interrupt_disable), (8 bytes).
+    Removing gd32f4xx_misc.o(.text), (0 bytes).
+    Removing gd32f4xx_misc.o(.text.nvic_priority_group_set), (20 bytes).
+    Removing gd32f4xx_misc.o(.ARM.exidx.text.nvic_priority_group_set), (8 bytes).
+    Removing gd32f4xx_misc.o(.text.nvic_irq_enable), (166 bytes).
+    Removing gd32f4xx_misc.o(.ARM.exidx.text.nvic_irq_enable), (8 bytes).
+    Removing gd32f4xx_misc.o(.text.nvic_irq_disable), (28 bytes).
+    Removing gd32f4xx_misc.o(.ARM.exidx.text.nvic_irq_disable), (8 bytes).
+    Removing gd32f4xx_misc.o(.text.nvic_vector_table_set), (28 bytes).
+    Removing gd32f4xx_misc.o(.ARM.exidx.text.nvic_vector_table_set), (8 bytes).
+    Removing gd32f4xx_misc.o(.text.system_lowpower_set), (16 bytes).
+    Removing gd32f4xx_misc.o(.ARM.exidx.text.system_lowpower_set), (8 bytes).
+    Removing gd32f4xx_misc.o(.text.system_lowpower_reset), (18 bytes).
+    Removing gd32f4xx_misc.o(.ARM.exidx.text.system_lowpower_reset), (8 bytes).
+    Removing gd32f4xx_misc.o(.text.systick_clksource_set), (24 bytes).
+    Removing gd32f4xx_misc.o(.ARM.exidx.text.systick_clksource_set), (8 bytes).
+    Removing gd32f4xx_usart.o(.text), (0 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_deinit), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_baudrate_set), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_parity_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_word_length_set), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_stop_bit_set), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_transmit_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_receive_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_data_first_config), (16 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_data_first_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_invert_config), (100 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_invert_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_oversample_config), (16 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_oversample_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_sample_bit_config), (16 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_sample_bit_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_receiver_timeout_enable), (14 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_receiver_timeout_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_receiver_timeout_disable), (14 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_receiver_timeout_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_receiver_timeout_threshold_config), (24 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_receiver_timeout_threshold_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_data_transmit), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_data_receive), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_data_receive), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_address_config), (20 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_address_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_mute_mode_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_mute_mode_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_mute_mode_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_mute_mode_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_mute_mode_wakeup_config), (16 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_mute_mode_wakeup_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_lin_mode_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_lin_mode_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_lin_mode_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_lin_mode_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_lin_break_detection_length_config), (20 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_lin_break_detection_length_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_send_break), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_send_break), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_halfduplex_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_halfduplex_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_halfduplex_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_halfduplex_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_synchronous_clock_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_synchronous_clock_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_synchronous_clock_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_synchronous_clock_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_synchronous_clock_config), (36 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_synchronous_clock_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_guard_time_config), (18 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_guard_time_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_smartcard_mode_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_mode_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_smartcard_mode_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_mode_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_smartcard_mode_nack_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_mode_nack_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_smartcard_mode_nack_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_mode_nack_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_smartcard_autoretry_config), (30 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_smartcard_autoretry_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_block_length_config), (26 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_block_length_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_irda_mode_enable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_irda_mode_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_irda_mode_disable), (10 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_irda_mode_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_prescaler_config), (16 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_prescaler_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_irda_lowpower_config), (20 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_irda_lowpower_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_hardware_flow_rts_config), (20 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_hardware_flow_rts_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_hardware_flow_cts_config), (20 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_hardware_flow_cts_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_break_frame_coherence_config), (28 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_break_frame_coherence_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_parity_check_coherence_config), (28 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_parity_check_coherence_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_hardware_flow_coherence_config), (28 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_hardware_flow_coherence_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_dma_receive_config), (20 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_dma_receive_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_dma_transmit_config), (20 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_dma_transmit_config), (8 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_flag_get), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_flag_clear), (40 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_flag_clear), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_interrupt_enable), (22 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_interrupt_enable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_interrupt_disable), (24 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_interrupt_disable), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_interrupt_flag_get), (34 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_interrupt_flag_get), (8 bytes).
+    Removing gd32f4xx_usart.o(.text.usart_interrupt_flag_clear), (24 bytes).
+    Removing gd32f4xx_usart.o(.ARM.exidx.text.usart_interrupt_flag_clear), (8 bytes).
+    Removing gd32f4xx_timer.o(.text), (0 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_deinit), (326 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_deinit), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_struct_para_init), (16 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_struct_para_init), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_init), (170 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_init), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_enable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_enable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_disable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_disable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_auto_reload_shadow_enable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_auto_reload_shadow_enable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_auto_reload_shadow_disable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_auto_reload_shadow_disable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_update_event_enable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_update_event_enable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_update_event_disable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_update_event_disable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_counter_alignment), (16 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_alignment), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_counter_up_direction), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_up_direction), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_counter_down_direction), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_down_direction), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_prescaler_config), (18 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_prescaler_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_repetition_value_config), (4 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_repetition_value_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_autoreload_value_config), (4 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_autoreload_value_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_counter_value_config), (4 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_value_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_counter_read), (4 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_counter_read), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_prescaler_read), (6 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_prescaler_read), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_single_pulse_mode_config), (30 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_single_pulse_mode_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_update_source_config), (30 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_update_source_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_dma_enable), (8 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_dma_enable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_dma_disable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_dma_disable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_dma_request_source_select), (30 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_dma_request_source_select), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_dma_transfer_config), (24 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_dma_transfer_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_event_software_generate), (8 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_event_software_generate), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_break_struct_para_init), (12 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_break_struct_para_init), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_break_config), (38 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_break_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_break_enable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_break_enable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_break_disable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_break_disable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_automatic_output_enable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_automatic_output_enable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_automatic_output_disable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_automatic_output_disable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_primary_output_config), (18 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_primary_output_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_control_shadow_config), (16 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_control_shadow_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_control_shadow_update_config), (30 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_control_shadow_update_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_output_struct_para_init), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_struct_para_init), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_output_config), (508 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_output_mode_config), (56 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_mode_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_output_pulse_value_config), (14 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_pulse_value_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_output_shadow_config), (56 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_shadow_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_output_fast_config), (56 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_fast_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_output_clear_config), (56 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_clear_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_output_polarity_config), (68 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_polarity_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_complementary_output_polarity_config), (56 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_complementary_output_polarity_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_output_state_config), (68 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_output_state_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_complementary_output_state_config), (56 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_complementary_output_state_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_input_struct_para_init), (12 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_input_struct_para_init), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_input_capture_config), (344 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_input_capture_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_input_capture_prescaler_config), (56 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_input_capture_prescaler_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_capture_value_register_read), (16 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_capture_value_register_read), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_input_pwm_capture_config), (354 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_input_pwm_capture_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_hall_mode_config), (30 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_hall_mode_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_input_trigger_source_select), (16 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_input_trigger_source_select), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_master_output_trigger_source_select), (16 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_master_output_trigger_source_select), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_slave_mode_select), (16 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_slave_mode_select), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_master_slave_mode_config), (30 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_master_slave_mode_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_external_trigger_config), (34 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_external_trigger_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_quadrature_decoder_mode_config), (78 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_quadrature_decoder_mode_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_internal_clock_config), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_internal_clock_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_internal_trigger_as_external_clock_config), (32 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_internal_trigger_as_external_clock_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_external_trigger_as_external_clock_config), (152 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_external_trigger_as_external_clock_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_external_clock_mode0_config), (50 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_external_clock_mode0_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_external_clock_mode1_config), (42 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_external_clock_mode1_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_external_clock_mode1_disable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_external_clock_mode1_disable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_channel_remap_config), (4 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_channel_remap_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_write_chxval_register_config), (36 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_write_chxval_register_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_output_value_selection_config), (36 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_output_value_selection_config), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_flag_get), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_flag_get), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_flag_clear), (6 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_flag_clear), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_interrupt_enable), (8 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_interrupt_enable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_interrupt_disable), (10 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_interrupt_disable), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_interrupt_flag_get), (22 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_interrupt_flag_get), (8 bytes).
+    Removing gd32f4xx_timer.o(.text.timer_interrupt_flag_clear), (6 bytes).
+    Removing gd32f4xx_timer.o(.ARM.exidx.text.timer_interrupt_flag_clear), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text), (0 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_deinit), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_clock_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_mode_addr_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_smbus_type_config), (16 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_smbus_type_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_ack_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_ackpos_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_ackpos_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_master_addressing), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_dualaddr_enable), (10 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_dualaddr_enable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_dualaddr_disable), (10 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_dualaddr_disable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_enable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_disable), (10 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_disable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_start_on_bus), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_stop_on_bus), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_data_transmit), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_data_receive), (6 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_data_receive), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_dma_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_dma_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_dma_last_transfer_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_dma_last_transfer_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_stretch_scl_low_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_stretch_scl_low_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_slave_response_to_gcall_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_slave_response_to_gcall_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_software_reset_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_software_reset_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_pec_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_pec_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_pec_transfer_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_pec_transfer_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_pec_value_get), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_pec_value_get), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_smbus_alert_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_smbus_alert_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_smbus_arp_config), (12 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_smbus_arp_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_analog_noise_filter_disable), (10 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_analog_noise_filter_disable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_analog_noise_filter_enable), (10 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_analog_noise_filter_enable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_digital_noise_filter_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_digital_noise_filter_config), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_sam_enable), (14 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_sam_enable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_sam_disable), (14 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_sam_disable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_sam_timeout_enable), (14 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_sam_timeout_enable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_sam_timeout_disable), (14 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_sam_timeout_disable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_flag_get), (8 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_flag_clear), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_interrupt_enable), (22 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_interrupt_enable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_interrupt_disable), (24 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_interrupt_disable), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_interrupt_flag_get), (84 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_interrupt_flag_get), (8 bytes).
+    Removing gd32f4xx_i2c.o(.text.i2c_interrupt_flag_clear), (42 bytes).
+    Removing gd32f4xx_i2c.o(.ARM.exidx.text.i2c_interrupt_flag_clear), (8 bytes).
+    Removing gd32f4xx_spi.o(.text), (0 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_i2s_deinit), (140 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_deinit), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_struct_para_init), (18 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_struct_para_init), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_init), (52 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_init), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_enable), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_disable), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_disable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.i2s_init), (30 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.i2s_init), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.i2s_psc_config), (204 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.i2s_psc_config), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.i2s_enable), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.i2s_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.i2s_disable), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.i2s_disable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_nss_output_enable), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_nss_output_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_nss_output_disable), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_nss_output_disable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_nss_internal_high), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_nss_internal_high), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_nss_internal_low), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_nss_internal_low), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_dma_enable), (18 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_dma_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_dma_disable), (22 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_dma_disable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_i2s_data_frame_format_config), (16 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_data_frame_format_config), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_i2s_data_transmit), (4 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_data_transmit), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_i2s_data_receive), (6 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_data_receive), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_bidirectional_transfer_config), (20 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_bidirectional_transfer_config), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.i2s_full_duplex_mode_config), (44 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.i2s_full_duplex_mode_config), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_i2s_format_error_clear), (6 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_format_error_clear), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_crc_polynomial_set), (4 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_polynomial_set), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_crc_polynomial_get), (6 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_polynomial_get), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_crc_on), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_on), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_crc_off), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_off), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_crc_next), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_next), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_crc_get), (14 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_get), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_crc_error_clear), (8 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_crc_error_clear), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_ti_mode_enable), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_ti_mode_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_ti_mode_disable), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_ti_mode_disable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_quad_enable), (14 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_quad_disable), (14 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_disable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_quad_write_enable), (14 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_write_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_quad_read_enable), (14 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_read_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_quad_io23_output_enable), (14 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_io23_output_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_quad_io23_output_disable), (14 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_quad_io23_output_disable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_i2s_flag_get), (10 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_flag_get), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_i2s_interrupt_enable), (32 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_interrupt_enable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_i2s_interrupt_disable), (32 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_interrupt_disable), (8 bytes).
+    Removing gd32f4xx_spi.o(.text.spi_i2s_interrupt_flag_get), (88 bytes).
+    Removing gd32f4xx_spi.o(.ARM.exidx.text.spi_i2s_interrupt_flag_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text), (0 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_wscnt_set), (20 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_wscnt_set), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_unlock), (40 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_unlock), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_lock), (18 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_lock), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_sector_erase), (220 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_sector_erase), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_ready_wait), (84 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_ready_wait), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_mass_erase), (214 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_mass_erase), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_bank0_erase), (212 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_bank0_erase), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_bank1_erase), (212 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_bank1_erase), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_word_program), (228 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_word_program), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_halfword_program), (228 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_halfword_program), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_byte_program), (224 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_byte_program), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_unlock), (38 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_unlock), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_lock), (18 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_lock), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_start), (18 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_start), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_erase), (130 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_erase), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_write_protection_enable), (136 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_write_protection_enable), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_write_protection_disable), (134 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_write_protection_disable), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_drp_enable), (146 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_drp_enable), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_drp_disable), (154 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_drp_disable), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_security_protection_config), (110 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_security_protection_config), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_user_write), (112 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_user_write), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_user_bor_threshold), (20 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_user_bor_threshold), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_boot_mode_config), (20 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_boot_mode_config), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_user_get), (16 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_user_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_write_protection0_get), (16 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_write_protection0_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_write_protection1_get), (16 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_write_protection1_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_drp0_get), (28 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_drp0_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_drp1_get), (28 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_drp1_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_spc_get), (24 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_spc_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.ob_user_bor_threshold_get), (16 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.ob_user_bor_threshold_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_flag_get), (18 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_flag_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_flag_clear), (12 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_flag_clear), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_interrupt_enable), (16 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_interrupt_enable), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_interrupt_disable), (18 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_interrupt_disable), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_interrupt_flag_get), (48 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_interrupt_flag_get), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_interrupt_flag_clear), (12 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_interrupt_flag_clear), (8 bytes).
+    Removing gd32f4xx_fmc.o(.text.fmc_state_get), (58 bytes).
+    Removing gd32f4xx_fmc.o(.ARM.exidx.text.fmc_state_get), (8 bytes).
+
+741 unused section(s) (total 16476 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../Firmware/CMSIS/GD/GD32F4xx/Source/ARM/startup_gd32f407_427.s 0x00000000   Number         0  startup_gd32f407_427.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry2.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    ../clib/microlib/string/memset.c         0x00000000   Number         0  memseta.o ABSOLUTE
+    adc_key.c                                0x00000000   Number         0  adc_key.o ABSOLUTE
+    adc_key_app.c                            0x00000000   Number         0  adc_key_app.o ABSOLUTE
+    app_demo.c                               0x00000000   Number         0  app_demo.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    gd32f4xx_adc.c                           0x00000000   Number         0  gd32f4xx_adc.o ABSOLUTE
+    gd32f4xx_fmc.c                           0x00000000   Number         0  gd32f4xx_fmc.o ABSOLUTE
+    gd32f4xx_gpio.c                          0x00000000   Number         0  gd32f4xx_gpio.o ABSOLUTE
+    gd32f4xx_i2c.c                           0x00000000   Number         0  gd32f4xx_i2c.o ABSOLUTE
+    gd32f4xx_it.c                            0x00000000   Number         0  gd32f4xx_it.o ABSOLUTE
+    gd32f4xx_misc.c                          0x00000000   Number         0  gd32f4xx_misc.o ABSOLUTE
+    gd32f4xx_rcu.c                           0x00000000   Number         0  gd32f4xx_rcu.o ABSOLUTE
+    gd32f4xx_spi.c                           0x00000000   Number         0  gd32f4xx_spi.o ABSOLUTE
+    gd32f4xx_timer.c                         0x00000000   Number         0  gd32f4xx_timer.o ABSOLUTE
+    gd32f4xx_usart.c                         0x00000000   Number         0  gd32f4xx_usart.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    log_uart.c                               0x00000000   Number         0  log_uart.o ABSOLUTE
+    main.c                                   0x00000000   Number         0  main.o ABSOLUTE
+    oled_i2c.c                               0x00000000   Number         0  oled_i2c.o ABSOLUTE
+    system_gd32f4xx.c                        0x00000000   Number         0  system_gd32f4xx.o ABSOLUTE
+    systick.c                                0x00000000   Number         0  systick.o ABSOLUTE
+    RESET                                    0x08000000   Section      392  startup_gd32f407_427.o(RESET)
+    .ARM.Collect$$$$00000000                 0x08000188   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000001                 0x08000188   Section        4  entry2.o(.ARM.Collect$$$$00000001)
+    .ARM.Collect$$$$00000004                 0x0800018c   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x08000190   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x08000190   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x08000190   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    __lit__00000000                          0x08000198   Data           4  entry2.o(.ARM.Collect$$$$00002712)
+    .ARM.Collect$$$$0000000D                 0x08000198   Section        0  entry10a.o(.ARM.Collect$$$$0000000D)
+    .ARM.Collect$$$$0000000F                 0x08000198   Section        0  entry11a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00002712                 0x08000198   Section        4  entry2.o(.ARM.Collect$$$$00002712)
+    $v0                                      0x0800019c   Number         0  startup_gd32f407_427.o(.text)
+    .text                                    0x0800019c   Section       36  startup_gd32f407_427.o(.text)
+    .text                                    0x080001c0   Section        0  memseta.o(.text)
+    .text                                    0x080001e4   Section       48  init.o(.text)
+    [Anonymous Symbol]                       0x08000214   Section        0  gd32f4xx_it.o(.text.BusFault_Handler)
+    [Anonymous Symbol]                       0x08000218   Section        0  gd32f4xx_it.o(.text.DebugMon_Handler)
+    [Anonymous Symbol]                       0x0800021c   Section        0  gd32f4xx_it.o(.text.HardFault_Handler)
+    [Anonymous Symbol]                       0x08000220   Section        0  gd32f4xx_it.o(.text.MemManage_Handler)
+    [Anonymous Symbol]                       0x08000224   Section        0  gd32f4xx_it.o(.text.NMI_Handler)
+    [Anonymous Symbol]                       0x08000228   Section        0  gd32f4xx_it.o(.text.PendSV_Handler)
+    [Anonymous Symbol]                       0x0800022c   Section        0  gd32f4xx_it.o(.text.SVC_Handler)
+    [Anonymous Symbol]                       0x08000230   Section        0  gd32f4xx_it.o(.text.SysTick_Handler)
+    [Anonymous Symbol]                       0x08000234   Section        0  system_gd32f4xx.o(.text.SystemInit)
+    [Anonymous Symbol]                       0x0800038c   Section        0  gd32f4xx_it.o(.text.UsageFault_Handler)
+    [Anonymous Symbol]                       0x08000390   Section        0  gd32f4xx_adc.o(.text.adc_calibration_enable)
+    [Anonymous Symbol]                       0x080003b0   Section        0  gd32f4xx_adc.o(.text.adc_channel_length_config)
+    [Anonymous Symbol]                       0x080003f8   Section        0  gd32f4xx_adc.o(.text.adc_clock_config)
+    [Anonymous Symbol]                       0x08000410   Section        0  gd32f4xx_adc.o(.text.adc_data_alignment_config)
+    [Anonymous Symbol]                       0x08000424   Section        0  gd32f4xx_adc.o(.text.adc_enable)
+    [Anonymous Symbol]                       0x08000438   Section        0  gd32f4xx_adc.o(.text.adc_end_of_conversion_config)
+    [Anonymous Symbol]                       0x08000458   Section        0  gd32f4xx_adc.o(.text.adc_external_trigger_config)
+    [Anonymous Symbol]                       0x08000488   Section        0  gd32f4xx_adc.o(.text.adc_flag_clear)
+    [Anonymous Symbol]                       0x08000494   Section        0  gd32f4xx_adc.o(.text.adc_flag_get)
+    [Anonymous Symbol]                       0x080004a0   Section        0  adc_key_app.o(.text.adc_key_app_init)
+    [Anonymous Symbol]                       0x080005ac   Section        0  adc_key_app.o(.text.adc_key_app_task)
+    [Anonymous Symbol]                       0x08000790   Section        0  adc_key.o(.text.adc_key_get_raw)
+    [Anonymous Symbol]                       0x0800079c   Section        0  adc_key.o(.text.adc_key_get_state)
+    [Anonymous Symbol]                       0x080007a8   Section        0  adc_key.o(.text.adc_key_init)
+    [Anonymous Symbol]                       0x08000940   Section        0  adc_key.o(.text.adc_key_poll)
+    [Anonymous Symbol]                       0x080009e0   Section        0  adc_key.o(.text.adc_key_read_raw)
+    [Anonymous Symbol]                       0x08000a58   Section        0  gd32f4xx_adc.o(.text.adc_resolution_config)
+    [Anonymous Symbol]                       0x08000a68   Section        0  gd32f4xx_adc.o(.text.adc_routine_channel_config)
+    [Anonymous Symbol]                       0x08000adc   Section        0  gd32f4xx_adc.o(.text.adc_routine_data_read)
+    [Anonymous Symbol]                       0x08000ae4   Section        0  gd32f4xx_adc.o(.text.adc_software_trigger_enable)
+    [Anonymous Symbol]                       0x08000b00   Section        0  gd32f4xx_adc.o(.text.adc_special_function_config)
+    [Anonymous Symbol]                       0x08000b5c   Section        0  gd32f4xx_adc.o(.text.adc_sync_mode_config)
+    [Anonymous Symbol]                       0x08000b74   Section        0  app_demo.o(.text.app_demo_init)
+    [Anonymous Symbol]                       0x08000c14   Section        0  app_demo.o(.text.app_demo_loop_period_ms)
+    [Anonymous Symbol]                       0x08000c18   Section        0  app_demo.o(.text.app_demo_task)
+    [Anonymous Symbol]                       0x08000c20   Section        0  systick.o(.text.delay_1ms)
+    [Anonymous Symbol]                       0x08000c38   Section        0  systick.o(.text.delay_decrement)
+    [Anonymous Symbol]                       0x08000c50   Section        0  gd32f4xx_gpio.o(.text.gpio_af_set)
+    [Anonymous Symbol]                       0x08000cc0   Section        0  gd32f4xx_gpio.o(.text.gpio_mode_set)
+    [Anonymous Symbol]                       0x08000d14   Section        0  gd32f4xx_gpio.o(.text.gpio_output_options_set)
+    [Anonymous Symbol]                       0x08000d5c   Section        0  gd32f4xx_i2c.o(.text.i2c_ack_config)
+    [Anonymous Symbol]                       0x08000d68   Section        0  gd32f4xx_i2c.o(.text.i2c_clock_config)
+    [Anonymous Symbol]                       0x08000e40   Section        0  gd32f4xx_i2c.o(.text.i2c_data_transmit)
+    [Anonymous Symbol]                       0x08000e44   Section        0  gd32f4xx_i2c.o(.text.i2c_deinit)
+    [Anonymous Symbol]                       0x08000e8c   Section        0  gd32f4xx_i2c.o(.text.i2c_enable)
+    [Anonymous Symbol]                       0x08000e98   Section        0  gd32f4xx_i2c.o(.text.i2c_flag_clear)
+    [Anonymous Symbol]                       0x08000ec0   Section        0  gd32f4xx_i2c.o(.text.i2c_flag_get)
+    [Anonymous Symbol]                       0x08000ed0   Section        0  gd32f4xx_i2c.o(.text.i2c_master_addressing)
+    [Anonymous Symbol]                       0x08000ee0   Section        0  gd32f4xx_i2c.o(.text.i2c_mode_addr_config)
+    [Anonymous Symbol]                       0x08000efc   Section        0  gd32f4xx_i2c.o(.text.i2c_start_on_bus)
+    [Anonymous Symbol]                       0x08000f08   Section        0  gd32f4xx_i2c.o(.text.i2c_stop_on_bus)
+    [Anonymous Symbol]                       0x08000f14   Section        0  log_uart.o(.text.log_uart_init)
+    [Anonymous Symbol]                       0x08000fa8   Section        0  log_uart.o(.text.log_uart_write_line)
+    [Anonymous Symbol]                       0x08001038   Section        0  log_uart.o(.text.log_uart_write_str)
+    [Anonymous Symbol]                       0x08001090   Section        0  log_uart.o(.text.log_uart_write_u32)
+    [Anonymous Symbol]                       0x0800110c   Section        0  main.o(.text.main)
+    [Anonymous Symbol]                       0x0800112c   Section        0  oled_i2c.o(.text.oled_i2c_fill)
+    [Anonymous Symbol]                       0x0800119c   Section        0  oled_i2c.o(.text.oled_i2c_init)
+    oled_i2c_init.init_cmds                  0x0800124c   Number         0  oled_i2c.o(.text.oled_i2c_init)
+    oled_i2c_wait_flag                       0x08001269   Thumb Code   164  oled_i2c.o(.text.oled_i2c_wait_flag)
+    [Anonymous Symbol]                       0x08001268   Section        0  oled_i2c.o(.text.oled_i2c_wait_flag)
+    oled_i2c_write                           0x0800130d   Thumb Code   186  oled_i2c.o(.text.oled_i2c_write)
+    [Anonymous Symbol]                       0x0800130c   Section        0  oled_i2c.o(.text.oled_i2c_write)
+    [Anonymous Symbol]                       0x080013c8   Section        0  gd32f4xx_rcu.o(.text.rcu_clock_freq_get)
+    [Anonymous Symbol]                       0x08001484   Section        0  gd32f4xx_rcu.o(.text.rcu_periph_clock_enable)
+    [Anonymous Symbol]                       0x080014a4   Section        0  gd32f4xx_rcu.o(.text.rcu_periph_reset_disable)
+    [Anonymous Symbol]                       0x080014c4   Section        0  gd32f4xx_rcu.o(.text.rcu_periph_reset_enable)
+    [Anonymous Symbol]                       0x080014e4   Section        0  systick.o(.text.systick_config)
+    [Anonymous Symbol]                       0x08001530   Section        0  gd32f4xx_usart.o(.text.usart_baudrate_set)
+    [Anonymous Symbol]                       0x080015f0   Section        0  gd32f4xx_usart.o(.text.usart_data_transmit)
+    [Anonymous Symbol]                       0x080015f8   Section        0  gd32f4xx_usart.o(.text.usart_deinit)
+    [Anonymous Symbol]                       0x080016c0   Section        0  gd32f4xx_usart.o(.text.usart_enable)
+    [Anonymous Symbol]                       0x080016cc   Section        0  gd32f4xx_usart.o(.text.usart_flag_get)
+    [Anonymous Symbol]                       0x080016dc   Section        0  gd32f4xx_usart.o(.text.usart_parity_config)
+    [Anonymous Symbol]                       0x080016ec   Section        0  gd32f4xx_usart.o(.text.usart_receive_config)
+    [Anonymous Symbol]                       0x080016f8   Section        0  gd32f4xx_usart.o(.text.usart_stop_bit_set)
+    [Anonymous Symbol]                       0x08001708   Section        0  gd32f4xx_usart.o(.text.usart_transmit_config)
+    [Anonymous Symbol]                       0x08001714   Section        0  gd32f4xx_usart.o(.text.usart_word_length_set)
+    i.__scatterload_copy                     0x08001724   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x08001732   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x08001734   Section       14  handlers.o(i.__scatterload_zeroinit)
+    .Lswitch.table.adc_key_app_task.16       0x08001744   Data          12  adc_key_app.o(.rodata..Lswitch.table.adc_key_app_task.16)
+    .L__const.rcu_clock_freq_get.apb2_exp    0x08001750   Data           8  gd32f4xx_rcu.o(.rodata.cst8)
+    s_adc_key_config                         0x08001758   Data          44  adc_key_app.o(.rodata.s_adc_key_config)
+    [Anonymous Symbol]                       0x08001758   Section        0  adc_key_app.o(.rodata.s_adc_key_config)
+    s_adc_key_thresholds                     0x08001784   Data           6  adc_key_app.o(.rodata.s_adc_key_thresholds)
+    [Anonymous Symbol]                       0x08001784   Section        0  adc_key_app.o(.rodata.s_adc_key_thresholds)
+    .L.str.13                                0x0800178a   Data           3  adc_key_app.o(.rodata.str1.1)
+    [Anonymous Symbol]                       0x0800178a   Section        0  adc_key_app.o(.rodata.str1.1)
+    .L.str.12                                0x08001799   Data           6  adc_key_app.o(.rodata.str1.1)
+    .L.str.11                                0x0800179f   Data           6  adc_key_app.o(.rodata.str1.1)
+    .L.str.3                                 0x080017a5   Data           5  adc_key_app.o(.rodata.str1.1)
+    delay                                    0x20000008   Data           4  systick.o(.bss.delay)
+    [Anonymous Symbol]                       0x20000008   Section        0  systick.o(.bss.delay)
+    s_adc_key_handle                         0x20000014   Data          52  adc_key_app.o(.bss.s_adc_key_handle)
+    [Anonymous Symbol]                       0x20000014   Section        0  adc_key_app.o(.bss.s_adc_key_handle)
+    s_last_state                             0x20000048   Data           1  adc_key_app.o(.bss.s_last_state)
+    [Anonymous Symbol]                       0x20000048   Section        0  adc_key_app.o(.bss.s_last_state)
+    s_log_elapsed_ms                         0x2000004c   Data           4  adc_key_app.o(.bss.s_log_elapsed_ms)
+    [Anonymous Symbol]                       0x2000004c   Section        0  adc_key_app.o(.bss.s_log_elapsed_ms)
+    STACK                                    0x20000050   Section     1024  startup_gd32f407_427.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$E$P$D$K$B$S$7EM$VFPi3$EXTD16$VFPS$VFMA$PE$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$~IW$USESV6$~STKCKD$USESV7$~SHL$OTIME$EBA8$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __decompress                              - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    __Vectors_Size                           0x00000188   Number         0  startup_gd32f407_427.o ABSOLUTE
+    __Vectors                                0x08000000   Data           4  startup_gd32f407_427.o(RESET)
+    __Vectors_End                            0x08000188   Data           0  startup_gd32f407_427.o(RESET)
+    __main                                   0x08000189   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x08000189   Thumb Code     0  entry2.o(.ARM.Collect$$$$00000001)
+    _main_scatterload                        0x0800018d   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x08000191   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x08000191   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x08000191   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x08000191   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_final_cpp                           0x08000199   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000D)
+    __rt_final_exit                          0x08000199   Thumb Code     0  entry11a.o(.ARM.Collect$$$$0000000F)
+    Reset_Handler                            0x0800019d   Thumb Code     8  startup_gd32f407_427.o(.text)
+    ADC_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN0_EWMC_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN0_RX0_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN0_RX1_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN0_TX_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN1_EWMC_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN1_RX0_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN1_RX1_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    CAN1_TX_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DCI_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel0_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel1_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel2_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel3_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel4_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel5_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel6_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA0_Channel7_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel0_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel1_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel2_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel3_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel4_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel5_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel6_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    DMA1_Channel7_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    ENET_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    ENET_WKUP_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXMC_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI0_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI10_15_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI1_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI2_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI3_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI4_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    EXTI5_9_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    FMC_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    FPU_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C0_ER_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C0_EV_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C1_ER_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C1_EV_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C2_ER_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    I2C2_EV_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    LVD_IRQHandler                           0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    RCU_CTC_IRQHandler                       0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    RTC_Alarm_IRQHandler                     0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    RTC_WKUP_IRQHandler                      0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    SDIO_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    SPI0_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    SPI1_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    SPI2_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TAMPER_STAMP_IRQHandler                  0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER0_BRK_TIMER8_IRQHandler             0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER0_Channel_IRQHandler                0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER0_TRG_CMT_TIMER10_IRQHandler        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER0_UP_TIMER9_IRQHandler              0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER1_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER2_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER3_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER4_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER5_DAC_IRQHandler                    0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER6_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER7_BRK_TIMER11_IRQHandler            0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER7_Channel_IRQHandler                0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER7_TRG_CMT_TIMER13_IRQHandler        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TIMER7_UP_TIMER12_IRQHandler             0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    TRNG_IRQHandler                          0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    UART3_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    UART4_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USART0_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USART1_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USART2_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USART5_IRQHandler                        0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBFS_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBFS_WKUP_IRQHandler                    0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBHS_EP1_In_IRQHandler                  0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBHS_EP1_Out_IRQHandler                 0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBHS_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    USBHS_WKUP_IRQHandler                    0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    WWDGT_IRQHandler                         0x080001b7   Thumb Code     0  startup_gd32f407_427.o(.text)
+    __aeabi_memset                           0x080001c1   Thumb Code    14  memseta.o(.text)
+    __aeabi_memset4                          0x080001c1   Thumb Code     0  memseta.o(.text)
+    __aeabi_memset8                          0x080001c1   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr                           0x080001cf   Thumb Code     4  memseta.o(.text)
+    __aeabi_memclr4                          0x080001cf   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr8                          0x080001cf   Thumb Code     0  memseta.o(.text)
+    _memset$wrapper                          0x080001d3   Thumb Code    18  memseta.o(.text)
+    __scatterload                            0x080001e5   Thumb Code    38  init.o(.text)
+    __scatterload_rt2                        0x080001e5   Thumb Code     0  init.o(.text)
+    BusFault_Handler                         0x08000215   Thumb Code     2  gd32f4xx_it.o(.text.BusFault_Handler)
+    DebugMon_Handler                         0x08000219   Thumb Code     2  gd32f4xx_it.o(.text.DebugMon_Handler)
+    HardFault_Handler                        0x0800021d   Thumb Code     2  gd32f4xx_it.o(.text.HardFault_Handler)
+    MemManage_Handler                        0x08000221   Thumb Code     2  gd32f4xx_it.o(.text.MemManage_Handler)
+    NMI_Handler                              0x08000225   Thumb Code     2  gd32f4xx_it.o(.text.NMI_Handler)
+    PendSV_Handler                           0x08000229   Thumb Code     2  gd32f4xx_it.o(.text.PendSV_Handler)
+    SVC_Handler                              0x0800022d   Thumb Code     2  gd32f4xx_it.o(.text.SVC_Handler)
+    SysTick_Handler                          0x08000231   Thumb Code     4  gd32f4xx_it.o(.text.SysTick_Handler)
+    SystemInit                               0x08000235   Thumb Code   342  system_gd32f4xx.o(.text.SystemInit)
+    UsageFault_Handler                       0x0800038d   Thumb Code     2  gd32f4xx_it.o(.text.UsageFault_Handler)
+    adc_calibration_enable                   0x08000391   Thumb Code    32  gd32f4xx_adc.o(.text.adc_calibration_enable)
+    adc_channel_length_config                0x080003b1   Thumb Code    70  gd32f4xx_adc.o(.text.adc_channel_length_config)
+    adc_clock_config                         0x080003f9   Thumb Code    24  gd32f4xx_adc.o(.text.adc_clock_config)
+    adc_data_alignment_config                0x08000411   Thumb Code    18  gd32f4xx_adc.o(.text.adc_data_alignment_config)
+    adc_enable                               0x08000425   Thumb Code    18  gd32f4xx_adc.o(.text.adc_enable)
+    adc_end_of_conversion_config             0x08000439   Thumb Code    30  gd32f4xx_adc.o(.text.adc_end_of_conversion_config)
+    adc_external_trigger_config              0x08000459   Thumb Code    46  gd32f4xx_adc.o(.text.adc_external_trigger_config)
+    adc_flag_clear                           0x08000489   Thumb Code    10  gd32f4xx_adc.o(.text.adc_flag_clear)
+    adc_flag_get                             0x08000495   Thumb Code    10  gd32f4xx_adc.o(.text.adc_flag_get)
+    adc_key_app_init                         0x080004a1   Thumb Code   204  adc_key_app.o(.text.adc_key_app_init)
+    adc_key_app_task                         0x080005ad   Thumb Code   456  adc_key_app.o(.text.adc_key_app_task)
+    adc_key_get_raw                          0x08000791   Thumb Code    12  adc_key.o(.text.adc_key_get_raw)
+    adc_key_get_state                        0x0800079d   Thumb Code    12  adc_key.o(.text.adc_key_get_state)
+    adc_key_init                             0x080007a9   Thumb Code   406  adc_key.o(.text.adc_key_init)
+    adc_key_poll                             0x08000941   Thumb Code   160  adc_key.o(.text.adc_key_poll)
+    adc_key_read_raw                         0x080009e1   Thumb Code   118  adc_key.o(.text.adc_key_read_raw)
+    adc_resolution_config                    0x08000a59   Thumb Code    16  gd32f4xx_adc.o(.text.adc_resolution_config)
+    adc_routine_channel_config               0x08000a69   Thumb Code   116  gd32f4xx_adc.o(.text.adc_routine_channel_config)
+    adc_routine_data_read                    0x08000add   Thumb Code     6  gd32f4xx_adc.o(.text.adc_routine_data_read)
+    adc_software_trigger_enable              0x08000ae5   Thumb Code    28  gd32f4xx_adc.o(.text.adc_software_trigger_enable)
+    adc_special_function_config              0x08000b01   Thumb Code    90  gd32f4xx_adc.o(.text.adc_special_function_config)
+    adc_sync_mode_config                     0x08000b5d   Thumb Code    24  gd32f4xx_adc.o(.text.adc_sync_mode_config)
+    app_demo_init                            0x08000b75   Thumb Code    64  app_demo.o(.text.app_demo_init)
+    app_demo_loop_period_ms                  0x08000c15   Thumb Code     4  app_demo.o(.text.app_demo_loop_period_ms)
+    app_demo_task                            0x08000c19   Thumb Code     6  app_demo.o(.text.app_demo_task)
+    delay_1ms                                0x08000c21   Thumb Code    24  systick.o(.text.delay_1ms)
+    delay_decrement                          0x08000c39   Thumb Code    24  systick.o(.text.delay_decrement)
+    gpio_af_set                              0x08000c51   Thumb Code   110  gd32f4xx_gpio.o(.text.gpio_af_set)
+    gpio_mode_set                            0x08000cc1   Thumb Code    84  gd32f4xx_gpio.o(.text.gpio_mode_set)
+    gpio_output_options_set                  0x08000d15   Thumb Code    70  gd32f4xx_gpio.o(.text.gpio_output_options_set)
+    i2c_ack_config                           0x08000d5d   Thumb Code    12  gd32f4xx_i2c.o(.text.i2c_ack_config)
+    i2c_clock_config                         0x08000d69   Thumb Code   214  gd32f4xx_i2c.o(.text.i2c_clock_config)
+    i2c_data_transmit                        0x08000e41   Thumb Code     4  gd32f4xx_i2c.o(.text.i2c_data_transmit)
+    i2c_deinit                               0x08000e45   Thumb Code    72  gd32f4xx_i2c.o(.text.i2c_deinit)
+    i2c_enable                               0x08000e8d   Thumb Code    10  gd32f4xx_i2c.o(.text.i2c_enable)
+    i2c_flag_clear                           0x08000e99   Thumb Code    38  gd32f4xx_i2c.o(.text.i2c_flag_clear)
+    i2c_flag_get                             0x08000ec1   Thumb Code    16  gd32f4xx_i2c.o(.text.i2c_flag_get)
+    i2c_master_addressing                    0x08000ed1   Thumb Code    14  gd32f4xx_i2c.o(.text.i2c_master_addressing)
+    i2c_mode_addr_config                     0x08000ee1   Thumb Code    26  gd32f4xx_i2c.o(.text.i2c_mode_addr_config)
+    i2c_start_on_bus                         0x08000efd   Thumb Code    10  gd32f4xx_i2c.o(.text.i2c_start_on_bus)
+    i2c_stop_on_bus                          0x08000f09   Thumb Code    10  gd32f4xx_i2c.o(.text.i2c_stop_on_bus)
+    log_uart_init                            0x08000f15   Thumb Code   148  log_uart.o(.text.log_uart_init)
+    log_uart_write_line                      0x08000fa9   Thumb Code   140  log_uart.o(.text.log_uart_write_line)
+    log_uart_write_str                       0x08001039   Thumb Code    86  log_uart.o(.text.log_uart_write_str)
+    log_uart_write_u32                       0x08001091   Thumb Code   122  log_uart.o(.text.log_uart_write_u32)
+    main                                     0x0800110d   Thumb Code    30  main.o(.text.main)
+    oled_i2c_fill                            0x0800112d   Thumb Code   112  oled_i2c.o(.text.oled_i2c_fill)
+    oled_i2c_init                            0x0800119d   Thumb Code   176  oled_i2c.o(.text.oled_i2c_init)
+    rcu_clock_freq_get                       0x080013c9   Thumb Code   172  gd32f4xx_rcu.o(.text.rcu_clock_freq_get)
+    rcu_periph_clock_enable                  0x08001485   Thumb Code    30  gd32f4xx_rcu.o(.text.rcu_periph_clock_enable)
+    rcu_periph_reset_disable                 0x080014a5   Thumb Code    32  gd32f4xx_rcu.o(.text.rcu_periph_reset_disable)
+    rcu_periph_reset_enable                  0x080014c5   Thumb Code    30  gd32f4xx_rcu.o(.text.rcu_periph_reset_enable)
+    systick_config                           0x080014e5   Thumb Code    74  systick.o(.text.systick_config)
+    usart_baudrate_set                       0x08001531   Thumb Code   190  gd32f4xx_usart.o(.text.usart_baudrate_set)
+    usart_data_transmit                      0x080015f1   Thumb Code     8  gd32f4xx_usart.o(.text.usart_data_transmit)
+    usart_deinit                             0x080015f9   Thumb Code   200  gd32f4xx_usart.o(.text.usart_deinit)
+    usart_enable                             0x080016c1   Thumb Code    10  gd32f4xx_usart.o(.text.usart_enable)
+    usart_flag_get                           0x080016cd   Thumb Code    16  gd32f4xx_usart.o(.text.usart_flag_get)
+    usart_parity_config                      0x080016dd   Thumb Code    16  gd32f4xx_usart.o(.text.usart_parity_config)
+    usart_receive_config                     0x080016ed   Thumb Code    12  gd32f4xx_usart.o(.text.usart_receive_config)
+    usart_stop_bit_set                       0x080016f9   Thumb Code    16  gd32f4xx_usart.o(.text.usart_stop_bit_set)
+    usart_transmit_config                    0x08001709   Thumb Code    12  gd32f4xx_usart.o(.text.usart_transmit_config)
+    usart_word_length_set                    0x08001715   Thumb Code    16  gd32f4xx_usart.o(.text.usart_word_length_set)
+    __scatterload_copy                       0x08001725   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x08001733   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x08001735   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    Region$$Table$$Base                      0x080017ac   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x080017cc   Number         0  anon$$obj.o(Region$$Table)
+    SystemCoreClock                          0x20000000   Data           4  system_gd32f4xx.o(.data.SystemCoreClock)
+    g_adc_key_app_status                     0x2000000c   Data           6  adc_key_app.o(.bss.g_adc_key_app_status)
+    __initial_sp                             0x20000450   Data           0  startup_gd32f407_427.o(STACK)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x08000189
+
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x000017d8, Max: 0x00060000, ABSOLUTE)
+
+    Execution Region ER_IROM1 (Exec base: 0x08000000, Load base: 0x08000000, Size: 0x000017cc, Max: 0x00060000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x08000000   0x08000000   0x00000188   Data   RO          152    RESET               startup_gd32f407_427.o
+    0x08000188   0x08000188   0x00000000   Code   RO          959  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x08000188   0x08000188   0x00000004   Code   RO          964    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x0800018c   0x0800018c   0x00000004   Code   RO          967    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x08000190   0x08000190   0x00000000   Code   RO          969    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x08000190   0x08000190   0x00000000   Code   RO          971    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x08000190   0x08000190   0x00000008   Code   RO          972    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x08000198   0x08000198   0x00000000   Code   RO          974    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
+    0x08000198   0x08000198   0x00000000   Code   RO          976    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
+    0x08000198   0x08000198   0x00000004   Code   RO          965    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x0800019c   0x0800019c   0x00000024   Code   RO          153    .text               startup_gd32f407_427.o
+    0x080001c0   0x080001c0   0x00000024   Code   RO          962    .text               mc_w.l(memseta.o)
+    0x080001e4   0x080001e4   0x00000030   Code   RO          978    .text               mc_w.l(init.o)
+    0x08000214   0x08000214   0x00000002   Code   RO            8    .text.BusFault_Handler  gd32f4xx_it.o
+    0x08000216   0x08000216   0x00000002   PAD
+    0x08000218   0x08000218   0x00000002   Code   RO           14    .text.DebugMon_Handler  gd32f4xx_it.o
+    0x0800021a   0x0800021a   0x00000002   PAD
+    0x0800021c   0x0800021c   0x00000002   Code   RO            4    .text.HardFault_Handler  gd32f4xx_it.o
+    0x0800021e   0x0800021e   0x00000002   PAD
+    0x08000220   0x08000220   0x00000002   Code   RO            6    .text.MemManage_Handler  gd32f4xx_it.o
+    0x08000222   0x08000222   0x00000002   PAD
+    0x08000224   0x08000224   0x00000002   Code   RO            2    .text.NMI_Handler   gd32f4xx_it.o
+    0x08000226   0x08000226   0x00000002   PAD
+    0x08000228   0x08000228   0x00000002   Code   RO           16    .text.PendSV_Handler  gd32f4xx_it.o
+    0x0800022a   0x0800022a   0x00000002   PAD
+    0x0800022c   0x0800022c   0x00000002   Code   RO           12    .text.SVC_Handler   gd32f4xx_it.o
+    0x0800022e   0x0800022e   0x00000002   PAD
+    0x08000230   0x08000230   0x00000004   Code   RO           18    .text.SysTick_Handler  gd32f4xx_it.o
+    0x08000234   0x08000234   0x00000156   Code   RO          160    .text.SystemInit    system_gd32f4xx.o
+    0x0800038a   0x0800038a   0x00000002   PAD
+    0x0800038c   0x0800038c   0x00000002   Code   RO           10    .text.UsageFault_Handler  gd32f4xx_it.o
+    0x0800038e   0x0800038e   0x00000002   PAD
+    0x08000390   0x08000390   0x00000020   Code   RO          185    .text.adc_calibration_enable  gd32f4xx_adc.o
+    0x080003b0   0x080003b0   0x00000046   Code   RO          207    .text.adc_channel_length_config  gd32f4xx_adc.o
+    0x080003f6   0x080003f6   0x00000002   PAD
+    0x080003f8   0x080003f8   0x00000018   Code   RO          175    .text.adc_clock_config  gd32f4xx_adc.o
+    0x08000410   0x08000410   0x00000012   Code   RO          179    .text.adc_data_alignment_config  gd32f4xx_adc.o
+    0x08000422   0x08000422   0x00000002   PAD
+    0x08000424   0x08000424   0x00000012   Code   RO          181    .text.adc_enable    gd32f4xx_adc.o
+    0x08000436   0x08000436   0x00000002   PAD
+    0x08000438   0x08000438   0x0000001e   Code   RO          221    .text.adc_end_of_conversion_config  gd32f4xx_adc.o
+    0x08000456   0x08000456   0x00000002   PAD
+    0x08000458   0x08000458   0x0000002e   Code   RO          217    .text.adc_external_trigger_config  gd32f4xx_adc.o
+    0x08000486   0x08000486   0x00000002   PAD
+    0x08000488   0x08000488   0x0000000a   Code   RO          239    .text.adc_flag_clear  gd32f4xx_adc.o
+    0x08000492   0x08000492   0x00000002   PAD
+    0x08000494   0x08000494   0x0000000a   Code   RO          237    .text.adc_flag_get  gd32f4xx_adc.o
+    0x0800049e   0x0800049e   0x00000002   PAD
+    0x080004a0   0x080004a0   0x0000010c   Code   RO           75    .text.adc_key_app_init  adc_key_app.o
+    0x080005ac   0x080005ac   0x000001e4   Code   RO           77    .text.adc_key_app_task  adc_key_app.o
+    0x08000790   0x08000790   0x0000000c   Code   RO           63    .text.adc_key_get_raw  adc_key.o
+    0x0800079c   0x0800079c   0x0000000c   Code   RO           61    .text.adc_key_get_state  adc_key.o
+    0x080007a8   0x080007a8   0x00000196   Code   RO           57    .text.adc_key_init  adc_key.o
+    0x0800093e   0x0800093e   0x00000002   PAD
+    0x08000940   0x08000940   0x000000a0   Code   RO           59    .text.adc_key_poll  adc_key.o
+    0x080009e0   0x080009e0   0x00000076   Code   RO           53    .text.adc_key_read_raw  adc_key.o
+    0x08000a56   0x08000a56   0x00000002   PAD
+    0x08000a58   0x08000a58   0x00000010   Code   RO          189    .text.adc_resolution_config  gd32f4xx_adc.o
+    0x08000a68   0x08000a68   0x00000074   Code   RO          209    .text.adc_routine_channel_config  gd32f4xx_adc.o
+    0x08000adc   0x08000adc   0x00000006   Code   RO          223    .text.adc_routine_data_read  gd32f4xx_adc.o
+    0x08000ae2   0x08000ae2   0x00000002   PAD
+    0x08000ae4   0x08000ae4   0x0000001c   Code   RO          219    .text.adc_software_trigger_enable  gd32f4xx_adc.o
+    0x08000b00   0x08000b00   0x0000005a   Code   RO          177    .text.adc_special_function_config  gd32f4xx_adc.o
+    0x08000b5a   0x08000b5a   0x00000002   PAD
+    0x08000b5c   0x08000b5c   0x00000018   Code   RO          253    .text.adc_sync_mode_config  gd32f4xx_adc.o
+    0x08000b74   0x08000b74   0x000000a0   Code   RO           97    .text.app_demo_init  app_demo.o
+    0x08000c14   0x08000c14   0x00000004   Code   RO          101    .text.app_demo_loop_period_ms  app_demo.o
+    0x08000c18   0x08000c18   0x00000006   Code   RO           99    .text.app_demo_task  app_demo.o
+    0x08000c1e   0x08000c1e   0x00000002   PAD
+    0x08000c20   0x08000c20   0x00000018   Code   RO           29    .text.delay_1ms     systick.o
+    0x08000c38   0x08000c38   0x00000018   Code   RO           33    .text.delay_decrement  systick.o
+    0x08000c50   0x08000c50   0x0000006e   Code   RO          295    .text.gpio_af_set   gd32f4xx_gpio.o
+    0x08000cbe   0x08000cbe   0x00000002   PAD
+    0x08000cc0   0x08000cc0   0x00000054   Code   RO          275    .text.gpio_mode_set  gd32f4xx_gpio.o
+    0x08000d14   0x08000d14   0x00000046   Code   RO          277    .text.gpio_output_options_set  gd32f4xx_gpio.o
+    0x08000d5a   0x08000d5a   0x00000002   PAD
+    0x08000d5c   0x08000d5c   0x0000000c   Code   RO          714    .text.i2c_ack_config  gd32f4xx_i2c.o
+    0x08000d68   0x08000d68   0x000000d6   Code   RO          708    .text.i2c_clock_config  gd32f4xx_i2c.o
+    0x08000e3e   0x08000e3e   0x00000002   PAD
+    0x08000e40   0x08000e40   0x00000004   Code   RO          732    .text.i2c_data_transmit  gd32f4xx_i2c.o
+    0x08000e44   0x08000e44   0x00000048   Code   RO          706    .text.i2c_deinit    gd32f4xx_i2c.o
+    0x08000e8c   0x08000e8c   0x0000000a   Code   RO          724    .text.i2c_enable    gd32f4xx_i2c.o
+    0x08000e96   0x08000e96   0x00000002   PAD
+    0x08000e98   0x08000e98   0x00000026   Code   RO          772    .text.i2c_flag_clear  gd32f4xx_i2c.o
+    0x08000ebe   0x08000ebe   0x00000002   PAD
+    0x08000ec0   0x08000ec0   0x00000010   Code   RO          770    .text.i2c_flag_get  gd32f4xx_i2c.o
+    0x08000ed0   0x08000ed0   0x0000000e   Code   RO          718    .text.i2c_master_addressing  gd32f4xx_i2c.o
+    0x08000ede   0x08000ede   0x00000002   PAD
+    0x08000ee0   0x08000ee0   0x0000001a   Code   RO          710    .text.i2c_mode_addr_config  gd32f4xx_i2c.o
+    0x08000efa   0x08000efa   0x00000002   PAD
+    0x08000efc   0x08000efc   0x0000000a   Code   RO          728    .text.i2c_start_on_bus  gd32f4xx_i2c.o
+    0x08000f06   0x08000f06   0x00000002   PAD
+    0x08000f08   0x08000f08   0x0000000a   Code   RO          730    .text.i2c_stop_on_bus  gd32f4xx_i2c.o
+    0x08000f12   0x08000f12   0x00000002   PAD
+    0x08000f14   0x08000f14   0x00000094   Code   RO          111    .text.log_uart_init  log_uart.o
+    0x08000fa8   0x08000fa8   0x00000090   Code   RO          119    .text.log_uart_write_line  log_uart.o
+    0x08001038   0x08001038   0x00000056   Code   RO          115    .text.log_uart_write_str  log_uart.o
+    0x0800108e   0x0800108e   0x00000002   PAD
+    0x08001090   0x08001090   0x0000007a   Code   RO          117    .text.log_uart_write_u32  log_uart.o
+    0x0800110a   0x0800110a   0x00000002   PAD
+    0x0800110c   0x0800110c   0x0000001e   Code   RO           44    .text.main          main.o
+    0x0800112a   0x0800112a   0x00000002   PAD
+    0x0800112c   0x0800112c   0x00000070   Code   RO          129    .text.oled_i2c_fill  oled_i2c.o
+    0x0800119c   0x0800119c   0x000000cc   Code   RO          139    .text.oled_i2c_init  oled_i2c.o
+    0x08001268   0x08001268   0x000000a4   Code   RO          141    .text.oled_i2c_wait_flag  oled_i2c.o
+    0x0800130c   0x0800130c   0x000000ba   Code   RO          131    .text.oled_i2c_write  oled_i2c.o
+    0x080013c6   0x080013c6   0x00000002   PAD
+    0x080013c8   0x080013c8   0x000000bc   Code   RO          393    .text.rcu_clock_freq_get  gd32f4xx_rcu.o
+    0x08001484   0x08001484   0x0000001e   Code   RO          315    .text.rcu_periph_clock_enable  gd32f4xx_rcu.o
+    0x080014a2   0x080014a2   0x00000002   PAD
+    0x080014a4   0x080014a4   0x00000020   Code   RO          325    .text.rcu_periph_reset_disable  gd32f4xx_rcu.o
+    0x080014c4   0x080014c4   0x0000001e   Code   RO          323    .text.rcu_periph_reset_enable  gd32f4xx_rcu.o
+    0x080014e2   0x080014e2   0x00000002   PAD
+    0x080014e4   0x080014e4   0x0000004a   Code   RO           27    .text.systick_config  systick.o
+    0x0800152e   0x0800152e   0x00000002   PAD
+    0x08001530   0x08001530   0x000000be   Code   RO          438    .text.usart_baudrate_set  gd32f4xx_usart.o
+    0x080015ee   0x080015ee   0x00000002   PAD
+    0x080015f0   0x080015f0   0x00000008   Code   RO          468    .text.usart_data_transmit  gd32f4xx_usart.o
+    0x080015f8   0x080015f8   0x000000c8   Code   RO          436    .text.usart_deinit  gd32f4xx_usart.o
+    0x080016c0   0x080016c0   0x0000000a   Code   RO          446    .text.usart_enable  gd32f4xx_usart.o
+    0x080016ca   0x080016ca   0x00000002   PAD
+    0x080016cc   0x080016cc   0x00000010   Code   RO          534    .text.usart_flag_get  gd32f4xx_usart.o
+    0x080016dc   0x080016dc   0x00000010   Code   RO          440    .text.usart_parity_config  gd32f4xx_usart.o
+    0x080016ec   0x080016ec   0x0000000c   Code   RO          452    .text.usart_receive_config  gd32f4xx_usart.o
+    0x080016f8   0x080016f8   0x00000010   Code   RO          444    .text.usart_stop_bit_set  gd32f4xx_usart.o
+    0x08001708   0x08001708   0x0000000c   Code   RO          450    .text.usart_transmit_config  gd32f4xx_usart.o
+    0x08001714   0x08001714   0x00000010   Code   RO          442    .text.usart_word_length_set  gd32f4xx_usart.o
+    0x08001724   0x08001724   0x0000000e   Code   RO          982    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x08001732   0x08001732   0x00000002   Code   RO          983    i.__scatterload_null  mc_w.l(handlers.o)
+    0x08001734   0x08001734   0x0000000e   Code   RO          984    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x08001742   0x08001742   0x00000002   PAD
+    0x08001744   0x08001744   0x0000000c   Data   RO           88    .rodata..Lswitch.table.adc_key_app_task.16  adc_key_app.o
+    0x08001750   0x08001750   0x00000008   Data   RO          405    .rodata.cst8        gd32f4xx_rcu.o
+    0x08001758   0x08001758   0x0000002c   Data   RO           84    .rodata.s_adc_key_config  adc_key_app.o
+    0x08001784   0x08001784   0x00000006   Data   RO           87    .rodata.s_adc_key_thresholds  adc_key_app.o
+    0x0800178a   0x0800178a   0x00000020   Data   RO           82    .rodata.str1.1      adc_key_app.o
+    0x080017aa   0x080017aa   0x00000002   PAD
+    0x080017ac   0x080017ac   0x00000020   Data   RO          981    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x080017d0, Size: 0x00000450, Max: 0x00020000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x080017d0   0x00000004   Data   RW          164    .data.SystemCoreClock  system_gd32f4xx.o
+    0x20000004   0x080017d4   0x00000004   PAD
+    0x20000008        -       0x00000004   Zero   RW           35    .bss.delay          systick.o
+    0x2000000c        -       0x00000006   Zero   RW           81    .bss.g_adc_key_app_status  adc_key_app.o
+    0x20000012   0x080017d4   0x00000002   PAD
+    0x20000014        -       0x00000034   Zero   RW           83    .bss.s_adc_key_handle  adc_key_app.o
+    0x20000048        -       0x00000001   Zero   RW           85    .bss.s_last_state   adc_key_app.o
+    0x20000049   0x080017d4   0x00000003   PAD
+    0x2000004c        -       0x00000004   Zero   RW           86    .bss.s_log_elapsed_ms  adc_key_app.o
+    0x20000050        -       0x00000400   Zero   RW          150    STACK               startup_gd32f407_427.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+       708          0          0          0          0       5935   adc_key.o
+       752         92         94          0         63       3595   adc_key_app.o
+       170         96          0          0          0       1175   app_demo.o
+       538          0          0          0          0      11880   gd32f4xx_adc.o
+       264          0          0          0          0       5340   gd32f4xx_gpio.o
+       426          0          0          0          0      11744   gd32f4xx_i2c.o
+        20          0          0          0          0       1077   gd32f4xx_it.o
+       280         20          8          0          0      18844   gd32f4xx_rcu.o
+       496          0          0          0          0      13444   gd32f4xx_usart.o
+       500          4          0          0          0       4105   log_uart.o
+        30          0          0          0          0        377   main.o
+       666         28          0          0          0       5546   oled_i2c.o
+        36          8        392          0       1024        908   startup_gd32f407_427.o
+       342          0          0          4          0       2449   system_gd32f4xx.o
+       122          0          0          0          4       4467   systick.o
+
+    ----------------------------------------------------------------------
+      5428        248        528          4       1100      90886   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+        78          0          2          0          9          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         0          0          0          0          0          0   entry.o
+         0          0          0          0          0          0   entry10a.o
+         0          0          0          0          0          0   entry11a.o
+         8          4          0          0          0          0   entry2.o
+         4          0          0          0          0          0   entry5.o
+         0          0          0          0          0          0   entry7b.o
+         0          0          0          0          0          0   entry8b.o
+         8          4          0          0          0          0   entry9a.o
+        30          0          0          0          0          0   handlers.o
+        48         10          0          0          0         68   init.o
+        36          0          0          0          0        108   memseta.o
+
+    ----------------------------------------------------------------------
+       136         18          0          0          0        176   Library Totals
+         2          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+       134         18          0          0          0        176   mc_w.l
+
+    ----------------------------------------------------------------------
+       136         18          0          0          0        176   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+      5564        266        528          4       1100      91006   Grand Totals
+      5564        266        528          4       1100      91006   ELF Image Totals
+      5564        266        528          4          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                 6092 (   5.95kB)
+    Total RW  Size (RW Data + ZI Data)              1104 (   1.08kB)
+    Total ROM Size (Code + RO Data + RW Data)       6096 (   5.95kB)
+
+==============================================================================
+
