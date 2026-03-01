@@ -12,7 +12,7 @@ int main(void)
 
     while(1) {
         app_demo_task();
- app_demo_task();
+
         delay_1ms(app_demo_loop_period_ms());
     }
 }
