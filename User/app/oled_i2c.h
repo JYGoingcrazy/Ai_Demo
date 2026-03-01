@@ -54,5 +54,6 @@ int32_t oled_i2c_fill(uint8_t value);
 int32_t oled_i2c_clear(void);
 int32_t oled_i2c_display_on(void);
 int32_t oled_i2c_display_off(void);
+int32_t oled_i2c_draw_text_line(uint8_t line, const char *text);
 
 #endif /* OLED_I2C_H */

@@ -4,6 +4,7 @@
 #define OLED_CTRL_CMD 0x00U
 #define OLED_CTRL_DATA 0x40U
 #define OLED_PAGES (OLED_HEIGHT / 8U)
+#define OLED_FONT_WIDTH 5U
 
 static void oled_i2c_busy_delay(uint32_t count)
 {
@@ -101,6 +102,102 @@ static int32_t oled_i2c_write_cmd(uint8_t cmd)
     return oled_i2c_write(OLED_CTRL_CMD, &cmd, 1U);
 }
 
+static int32_t oled_i2c_set_cursor(uint8_t page, uint8_t column)
+{
+    int32_t ret;
+
+    if((page >= OLED_PAGES) || (column >= OLED_WIDTH)) {
+        return -3;
+    }
+
+    ret = oled_i2c_write_cmd((uint8_t)(0xB0U + page));
+    if(ret != 0) {
+        return ret;
+    }
+    ret = oled_i2c_write_cmd((uint8_t)(0x00U + (column & 0x0FU)));
+    if(ret != 0) {
+        return ret;
+    }
+    ret = oled_i2c_write_cmd((uint8_t)(0x10U + ((column >> 4U) & 0x0FU)));
+    if(ret != 0) {
+        return ret;
+    }
+
+    return 0;
+}
+
+static const uint8_t *oled_i2c_font5x7_get(char ch)
+{
+    static const uint8_t glyph_space[OLED_FONT_WIDTH] = {0x00U, 0x00U, 0x00U, 0x00U, 0x00U};
+    static const uint8_t glyph_colon[OLED_FONT_WIDTH] = {0x00U, 0x36U, 0x36U, 0x00U, 0x00U};
+    static const uint8_t glyph_dash[OLED_FONT_WIDTH] = {0x08U, 0x08U, 0x08U, 0x08U, 0x08U};
+    static const uint8_t glyph_question[OLED_FONT_WIDTH] = {0x02U, 0x01U, 0x51U, 0x09U, 0x06U};
+
+    static const uint8_t glyph_digit[10][OLED_FONT_WIDTH] = {
+        {0x3EU, 0x51U, 0x49U, 0x45U, 0x3EU}, /* 0 */
+        {0x00U, 0x42U, 0x7FU, 0x40U, 0x00U}, /* 1 */
+        {0x42U, 0x61U, 0x51U, 0x49U, 0x46U}, /* 2 */
+        {0x21U, 0x41U, 0x45U, 0x4BU, 0x31U}, /* 3 */
+        {0x18U, 0x14U, 0x12U, 0x7FU, 0x10U}, /* 4 */
+        {0x27U, 0x45U, 0x45U, 0x45U, 0x39U}, /* 5 */
+        {0x3CU, 0x4AU, 0x49U, 0x49U, 0x30U}, /* 6 */
+        {0x01U, 0x71U, 0x09U, 0x05U, 0x03U}, /* 7 */
+        {0x36U, 0x49U, 0x49U, 0x49U, 0x36U}, /* 8 */
+        {0x06U, 0x49U, 0x49U, 0x29U, 0x1EU}  /* 9 */
+    };
+
+    static const uint8_t glyph_upper[26][OLED_FONT_WIDTH] = {
+        {0x7EU, 0x11U, 0x11U, 0x11U, 0x7EU}, /* A */
+        {0x7FU, 0x49U, 0x49U, 0x49U, 0x36U}, /* B */
+        {0x3EU, 0x41U, 0x41U, 0x41U, 0x22U}, /* C */
+        {0x7FU, 0x41U, 0x41U, 0x22U, 0x1CU}, /* D */
+        {0x7FU, 0x49U, 0x49U, 0x49U, 0x41U}, /* E */
+        {0x7FU, 0x09U, 0x09U, 0x09U, 0x01U}, /* F */
+        {0x3EU, 0x41U, 0x49U, 0x49U, 0x7AU}, /* G */
+        {0x7FU, 0x08U, 0x08U, 0x08U, 0x7FU}, /* H */
+        {0x00U, 0x41U, 0x7FU, 0x41U, 0x00U}, /* I */
+        {0x20U, 0x40U, 0x41U, 0x3FU, 0x01U}, /* J */
+        {0x7FU, 0x08U, 0x14U, 0x22U, 0x41U}, /* K */
+        {0x7FU, 0x40U, 0x40U, 0x40U, 0x40U}, /* L */
+        {0x7FU, 0x02U, 0x0CU, 0x02U, 0x7FU}, /* M */
+        {0x7FU, 0x04U, 0x08U, 0x10U, 0x7FU}, /* N */
+        {0x3EU, 0x41U, 0x41U, 0x41U, 0x3EU}, /* O */
+        {0x7FU, 0x09U, 0x09U, 0x09U, 0x06U}, /* P */
+        {0x3EU, 0x41U, 0x51U, 0x21U, 0x5EU}, /* Q */
+        {0x7FU, 0x09U, 0x19U, 0x29U, 0x46U}, /* R */
+        {0x46U, 0x49U, 0x49U, 0x49U, 0x31U}, /* S */
+        {0x01U, 0x01U, 0x7FU, 0x01U, 0x01U}, /* T */
+        {0x3FU, 0x40U, 0x40U, 0x40U, 0x3FU}, /* U */
+        {0x1FU, 0x20U, 0x40U, 0x20U, 0x1FU}, /* V */
+        {0x3FU, 0x40U, 0x38U, 0x40U, 0x3FU}, /* W */
+        {0x63U, 0x14U, 0x08U, 0x14U, 0x63U}, /* X */
+        {0x07U, 0x08U, 0x70U, 0x08U, 0x07U}, /* Y */
+        {0x61U, 0x51U, 0x49U, 0x45U, 0x43U}  /* Z */
+    };
+
+    if((ch >= 'a') && (ch <= 'z')) {
+        ch = (char)(ch - ('a' - 'A'));
+    }
+
+    if(ch == ' ') {
+        return glyph_space;
+    }
+    if(ch == ':') {
+        return glyph_colon;
+    }
+    if(ch == '-') {
+        return glyph_dash;
+    }
+    if((ch >= '0') && (ch <= '9')) {
+        return glyph_digit[(uint8_t)(ch - '0')];
+    }
+    if((ch >= 'A') && (ch <= 'Z')) {
+        return glyph_upper[(uint8_t)(ch - 'A')];
+    }
+
+    return glyph_question;
+}
+
 int32_t oled_i2c_fill(uint8_t value)
 {
     uint8_t page = 0U;
@@ -147,6 +244,47 @@ int32_t oled_i2c_display_on(void)
 int32_t oled_i2c_display_off(void)
 {
     return oled_i2c_write_cmd(0xAEU);
+}
+
+int32_t oled_i2c_draw_text_line(uint8_t line, const char *text)
+{
+    uint8_t line_buf[OLED_WIDTH];
+    uint16_t col = 0U;
+    int32_t ret;
+
+    if((line >= OLED_PAGES) || (NULL == text)) {
+        return -1;
+    }
+
+    for(col = 0U; col < OLED_WIDTH; col++) {
+        line_buf[col] = 0x00U;
+    }
+
+    col = 0U;
+    while((*text != '\0') && (col < OLED_WIDTH)) {
+        uint8_t i;
+        const uint8_t *glyph = oled_i2c_font5x7_get(*text);
+
+        for(i = 0U; i < OLED_FONT_WIDTH; i++) {
+            if(col >= OLED_WIDTH) {
+                break;
+            }
+            line_buf[col++] = glyph[i];
+        }
+
+        if(col < OLED_WIDTH) {
+            line_buf[col++] = 0x00U;
+        }
+
+        text++;
+    }
+
+    ret = oled_i2c_set_cursor(line, 0U);
+    if(ret != 0) {
+        return ret;
+    }
+
+    return oled_i2c_write(OLED_CTRL_DATA, line_buf, OLED_WIDTH);
 }
 
 int32_t oled_i2c_init(void)

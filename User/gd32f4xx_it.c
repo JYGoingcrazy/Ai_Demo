@@ -34,6 +34,12 @@ OF SUCH DAMAGE.
 
 #include "gd32f4xx_it.h"
 #include "systick.h"
+#include "FreeRTOS.h"
+#include "task.h"
+
+extern void vPortSVCHandler(void);
+extern void xPortPendSVHandler(void);
+extern void xPortSysTickHandler(void);
 
 /*!
     \brief      this function handles NMI exception
@@ -108,9 +114,7 @@ void UsageFault_Handler(void)
 */
 void SVC_Handler(void)
 {
-    /* if SVC exception occurs, go to infinite loop */
-    while(1) {
-    }
+    vPortSVCHandler();
 }
 
 /*!
@@ -134,9 +138,7 @@ void DebugMon_Handler(void)
 */
 void PendSV_Handler(void)
 {
-    /* if PendSV exception occurs, go to infinite loop */
-    while(1) {
-    }
+    xPortPendSVHandler();
 }
 
 /*!
@@ -147,5 +149,9 @@ void PendSV_Handler(void)
 */
 void SysTick_Handler(void)
 {
-    delay_decrement();
+    if(taskSCHEDULER_NOT_STARTED == xTaskGetSchedulerState()) {
+        delay_decrement();
+    } else {
+        xPortSysTickHandler();
+    }
 }

@@ -340,7 +340,7 @@
               <MiscControls></MiscControls>
               <Define>USE_STDPERIPH_DRIVER,GD32F407</Define>
               <Undefine></Undefine>
-              <IncludePath>..\User;..\User\app;..\Firmware\CMSIS\GD\GD32F4xx\Include;..\Firmware\GD32F4xx_standard_peripheral\Include;..\Firmware\CMSIS</IncludePath>
+              <IncludePath>..\User;..\User\app;..\Firmware\CMSIS\GD\GD32F4xx\Include;..\Firmware\GD32F4xx_standard_peripheral\Include;..\Firmware\CMSIS;..\FreeRTOSv202411.00\FreeRTOS\Source\include;..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F;..\FreeRTOSv202411.00\FreeRTOS\Source\portable\MemMang</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -382,7 +382,7 @@
       </TargetOption>
       <Groups>
         <Group>
-          <GroupName>User</GroupName>
+          <GroupName>User_Core</GroupName>
           <Files>
             <File>
               <FileName>gd32f4xx_it.c</FileName>
@@ -399,6 +399,11 @@
               <FileType>1</FileType>
               <FilePath>..\User\main.c</FilePath>
             </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>User_App</GroupName>
+          <Files>
             <File>
               <FileName>adc_key.c</FileName>
               <FileType>1</FileType>
@@ -413,6 +418,11 @@
               <FileName>app_demo.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\User\app\app_demo.c</FilePath>
+            </File>
+            <File>
+              <FileName>gun_module.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\app\gun_module.c</FilePath>
             </File>
             <File>
               <FileName>log_uart.c</FileName>
@@ -493,6 +503,41 @@
         </Group>
         <Group>
           <GroupName>Hardware</GroupName>
+        </Group>
+        <Group>
+          <GroupName>FreeRTOS_Kernel</GroupName>
+          <Files>
+            <File>
+              <FileName>tasks.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\FreeRTOSv202411.00\FreeRTOS\Source\tasks.c</FilePath>
+            </File>
+            <File>
+              <FileName>queue.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\FreeRTOSv202411.00\FreeRTOS\Source\queue.c</FilePath>
+            </File>
+            <File>
+              <FileName>list.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\FreeRTOSv202411.00\FreeRTOS\Source\list.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>FreeRTOS_Port</GroupName>
+          <Files>
+            <File>
+              <FileName>port.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\port.c</FilePath>
+            </File>
+            <File>
+              <FileName>heap_4.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\FreeRTOSv202411.00\FreeRTOS\Source\portable\MemMang\heap_4.c</FilePath>
+            </File>
+          </Files>
         </Group>
         <Group>
           <GroupName>Doc</GroupName>

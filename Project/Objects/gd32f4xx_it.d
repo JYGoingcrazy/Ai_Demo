@@ -31,4 +31,13 @@
   ..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h \
   ..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_enet.h \
   ..\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_exmc.h \
-  ..\User\systick.h
+  ..\User\systick.h \
+  ..\FreeRTOSv202411.00\FreeRTOS\Source\include\FreeRTOS.h \
+  ..\User\FreeRTOSConfig.h \
+  ..\FreeRTOSv202411.00\FreeRTOS\Source\include\projdefs.h \
+  ..\FreeRTOSv202411.00\FreeRTOS\Source\include\portable.h \
+  ..\FreeRTOSv202411.00\FreeRTOS\Source\include\deprecated_definitions.h \
+  ..\FreeRTOSv202411.00\FreeRTOS\Source\portable\GCC\ARM_CM4F\portmacro.h \
+  ..\FreeRTOSv202411.00\FreeRTOS\Source\include\mpu_wrappers.h \
+  ..\FreeRTOSv202411.00\FreeRTOS\Source\include\task.h \
+  ..\FreeRTOSv202411.00\FreeRTOS\Source\include\list.h

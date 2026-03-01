@@ -12,6 +12,10 @@
 #endif
 
 /* Feature switches. */
+#ifndef APP_ENABLE_GUN_MODULE
+#define APP_ENABLE_GUN_MODULE 0U
+#endif
+
 #ifndef APP_ENABLE_ADC_KEY
 #define APP_ENABLE_ADC_KEY APP_ENABLE_BIZ_A
 #endif
@@ -27,6 +31,20 @@
 /* OLED boot behavior. */
 #ifndef APP_OLED_FILL_WHITE_ON_BOOT
 #define APP_OLED_FILL_WHITE_ON_BOOT 1U
+#endif
+
+/* Massage-gun behavior. */
+#ifndef APP_GUN_MODE_COUNT
+#define APP_GUN_MODE_COUNT 3U
+#endif
+
+#ifndef APP_GUN_INTENSITY_COUNT
+#define APP_GUN_INTENSITY_COUNT 3U
+#endif
+
+/* Countdown duration shown in RUN/PAUSE states. */
+#ifndef APP_GUN_SESSION_SECONDS
+#define APP_GUN_SESSION_SECONDS 600U
 #endif
 
 #endif /* APP_CONFIG_H */
